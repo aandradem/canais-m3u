@@ -1,3 +1,10 @@
+@Corpo Humano: Nosso Mundo Interior
+1	1	dub	19:125027/1/1,23:109209,27:109209,33:137536,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843658.mp4
+1	2	dub	19:125027/1/2,23:109210,27:109210,33:137537,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843659.mp4
+1	3	dub	19:125027/1/3,23:109211,27:109211,33:137538,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843660.mp4
+1	4	dub	19:125027/1/4,23:109212,27:109212,33:137539,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843661.mp4
+1	5	dub	19:125027/1/5,23:109213,27:109213,33:137540,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843662.mp4
+1	6	dub	19:125027/1/6,23:109214,27:109214,33:137541,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843663.mp4
 @Corpos	2023
 1	1	dub	19:233629/1/1,21:310364,23:223815,27:223815,33:137550,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843729.mp4
 1	2	dub	19:233629/1/2,21:310365,23:223816,27:223816,33:137551,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843730.mp4
@@ -478,7 +485,7 @@
 1	13	dub	19:86838/1/13
 1	14	dub	19:86838/1/14
 @Council of Dads: Lembranças do Meu Pai
-1	1	dub	23:88001,27:88001,33:207802,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934240.mp4
+1	1	dub	23:88001,27:88001,33:207802
 @Counterpart: Mundo Paralelo
 1	1	dub	19:63646/1/1,23:48528,27:48528,33:207782,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934241.mp4
 1	2	dub	19:63646/1/2,23:48529,27:48529,33:207783,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934242.mp4
@@ -2294,8 +2301,3 @@
 1	6	dub	21:229934
 1	7	dub	21:229939
 1	8	dub	21:229935
-@Crisálida
-1	1	dub	23:361401,23:360875,27:361401,27:360875,33:246131,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993164.mp4
-1	2	dub	23:361402,23:360876,27:361402,27:360876,33:246132,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993165.mp4
-1	3	dub	23:361403,23:360877,27:361403,27:360877,33:246133,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993166.mp4
-1	4	dub	23:361404,23:360878,27:361404,27:360878,33:246134,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993167.mp4

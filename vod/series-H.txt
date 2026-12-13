@@ -19,8 +19,7 @@ Hairstyle The Talent Show Brasil		0	6
 Haiyore Nyaruko san		0	12
 Haja Coração		0	176
 Hajime no Ippo		0	129
-Hajime no Ippo	2000	0	126
-Hajime no Ippo: The Fighting!		0	114
+Hajime no Ippo	2000	0	124
 Hakenshimasu!		0	12
 Hakkenden: Eight Dogs of the East		0	13
 Hakozume: Kouban Joshi no Gyakushuu		0	13
@@ -35,7 +34,7 @@ Hamtaro	2000	0	63
 Hana Kimi		0	25
 Hana-Kimi	2026	0	24
 Hanabi-chan wa Okuregachi	2022	0	12
-Hanako-kun Depois da Escola (2023)		0	8
+Hanako-kun Depois da Escola		0	8
 Hanako kun e os Misterios do Colegio Kamome		0	36
 Hanaori-san Still Wants to Fight in the Next Life		0	9
 Hanaori-san Still Wants to Fight in the Next Life	2026	0	12
@@ -43,7 +42,6 @@ Hanbun no Tsuki ga Noboru Sora		0	6
 Handa-kun		0	12
 Hands off Sawaranaide Kotesashi kun		0	12
 Handyman Saitou in another world		0	12
-Hangyakusei Million Arthur		0	10
 Hanna		0	22
 Hannah Montana	2006	0	101
 Hannibal	2013	0	39
@@ -98,8 +96,8 @@ Hayat Bazen Tatlıdır	2016	0	26
 Hayate No Gotoku		0	46
 He-Man e Os Defensores do Universo		0	130
 He-Man e Os Defensores do Universo	1983	0	130
-He-Man e os Mestres do Universo	2002	1	26
-Headhunted to Another World From Salaryman to Big Four		1	12
+He-Man e os Mestres do Universo	2002	0	26
+Headhunted to Another World From Salaryman to Big Four		0	12
 Headspace - Guia para Dormir Melhor		1	7
 Headspace - Guia para Dormir Melhor	2021	1	7
 Headspace Meditação Guiada		1	8
@@ -192,13 +190,14 @@ Hidan No Aria		1	12
 Hidan no Aria AA		1	12
 Hierarchy	2024	1	7
 Hierarquia		1	10
+Higashi No Eden		1	11
 HIGH CARD		1	37
 High: Confissões de uma Traficante		1	4
 High Fidelity		1	10
 High Guardian Spice (2021)		1	12
 High Maintenance		1	25
 High School DxD	2012	1	53
-High School Musical: A Série: O Musical	2019	2	38
+High School Musical: A Série: O Musical	2019	1	38
 High School Musical: A Série: O Musical: Cante Com A Gente		2	10
 High School of the Dead	2010	2	10
 High Score		2	6
@@ -216,7 +215,6 @@ Hillsong: O Escândalo por Trás da Megaigreja		2	4
 Hillsong: O Escândalo por Trás da Megaigreja	2022	2	4
 Himegoto		2	13
 Himouto! Umaru-chan		2	17
-Hinomaruzumou		2	22
 Hip Hop Uncovered		2	6
 Hip Hop Uncovered	2021	2	6
 Hipertensão		2	167
@@ -298,8 +296,8 @@ Homem de Ferro e seus Amigos Incríveis		2	7
 Homem de Ferro e seus Amigos Incríveis	2025	2	7
 Homem de Ferro: Série Animada		2	52
 Homem do Lixo - Cop Adam		2	30
-Homem em Chamas	2026	3	7
-Homem Formiga Curtas		3	6
+Homem em Chamas	2026	2	7
+Homem Formiga Curtas		2	6
 Homem Interior		3	4
 Homem-Pipa: Já É!	2024	3	10
 Homem x Abelha: A Batalha		3	9
@@ -398,8 +396,8 @@ House of Hammer: Segredos de Família		3	3
 House of Lies		3	58
 House of Lies Casa de Mentiras		3	58
 House of Ninjas		3	8
-House of Ninjas	2024	4	8
-House of the Owl		4	7
+House of Ninjas	2024	3	8
+House of the Owl		3	7
 House of the Owl	2024	4	5
 HouseBroken		4	30
 Houseki no Kuni		4	9

@@ -1214,12 +1214,23 @@
 1	8	dub	33:264133
 1	8	leg	33:264133
 @Confie em Mim
-1	1	dub	19:158155/1/1,23:159142,27:159142,33:137455,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843575.mp4
-1	2	dub	19:158155/1/2,23:159143,27:159143,33:137456,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843576.mp4
-1	3	dub	19:158155/1/3,23:159144,27:159144,33:137457,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843577.mp4
-1	4	dub	19:158155/1/4,23:159145,27:159145,33:137458,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843578.mp4
-1	5	dub	19:158155/1/5,23:159146,27:159146,33:137459,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843579.mp4
-1	6	dub	19:158155/1/6,23:159147,27:159147,33:137460,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843580.mp4
+1	1	dub	19:158155/1/1,33:137455,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843575.mp4
+1	2	dub	19:158155/1/2,33:137456,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843576.mp4
+1	3	dub	19:158155/1/3,33:137457,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843577.mp4
+1	4	dub	19:158155/1/4,33:137458,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843578.mp4
+1	5	dub	19:158155/1/5,33:137459,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843579.mp4
+1	6	dub	19:158155/1/6,33:137460,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843580.mp4
+@Confie em Mim [73199]
+1	1	dub	19:73199/1/1,23:159142,27:159142,33:137455
+1	2	dub	19:73199/1/2,23:159143,27:159143,33:137456
+1	3	dub	19:73199/1/3,23:159144,27:159144,33:137457
+1	4	dub	19:73199/1/4,23:159145,27:159145,33:137458
+1	5	dub	23:159146,27:159146,33:137459
+1	6	dub	23:159147,27:159147,33:137460
+2	1	dub	19:73199/2/1
+2	2	dub	19:73199/2/2
+2	3	dub	19:73199/2/3
+2	4	dub	19:73199/2/4
 @Confie em Mim	2022
 1	1	dub	21:272502
 1	2	dub	21:272503
@@ -1235,7 +1246,7 @@
 1	3	dub	19:316898/1/3,23:373506,27:373506,33:252017,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026037.mp4
 1	4	dub	19:316898/1/4,23:373507,27:373507,33:252018,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026038.mp4
 @Confinada
-1	1	dub	19:333631/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2809544.mp4
+1	1	dub	19:333631/1/1
 @Confinada	2026
 1	1	dub	21:307622,23:399044,27:399044
 1	2	dub	21:307623,23:399050,27:399050
@@ -1309,8 +1320,8 @@
 2	5	dub	19:80099/2/5,23:255870,27:255870,33:119236,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960938.mp4
 2	6	dub	19:80099/2/6,23:255871,27:255871,33:119237,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960939.mp4
 @Confissões do Assassino da Times Square
-1	1	dub	23:236244,27:236244,33:207568,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2933961.mp4
-1	2	dub	23:236245,27:236245,33:207569,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2933962.mp4
+1	1	dub	23:236244,27:236244,33:207568
+1	2	dub	23:236245,27:236245,33:207569
 @Conflict
 1	1	dub	23:304596,27:304596
 1	2	dub	23:304947,27:304947
@@ -1613,7 +1624,7 @@
 1	2	dub	21:259777
 1	3	dub	21:259776
 @Congresso Bitcoin
-1	1	dub	19:315654/1/1,33:248838,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3024801.mp4
+1	1	dub	19:315654/1/1,33:248838
 1	2	dub	33:248839
 1	3	dub	33:248840
 @Congresso Bitcoin	2026
@@ -1801,12 +1812,3 @@
 1	11	dub	19:60743/1/11,21:56420,23:44291,27:44291,33:119248,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960950.mp4
 1	12	dub	19:60743/1/12,21:56421,23:44292,27:44292,33:119249,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960951.mp4
 1	13	dub	19:60743/1/13,21:56422,23:44293,27:44293,33:119250,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960952.mp4
-@Constelação	2024
-1	1	dub	19:197125/1/1,21:221522,23:249326,27:249326,33:28725,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916067.mp4
-1	2	dub	19:197125/1/2,21:221523,23:249327,27:249327,33:28726,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916068.mp4
-1	3	dub	19:197125/1/3,21:221524,23:249328,27:249328,33:28727,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916069.mp4
-1	4	dub	19:197125/1/4,21:226203,23:250630,27:250630,33:28729,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916070.mp4
-1	5	dub	19:197125/1/5,21:226204,23:251935,27:251935,33:28730,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916071.mp4
-1	6	dub	19:197125/1/6,21:226205,23:252850,27:252850,33:28731,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916072.mp4
-1	7	dub	19:197125/1/7,23:253685,27:253685,33:28732,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916073.mp4
-1	8	dub	19:197125/1/8,23:254691,27:254691,33:28734,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2916074.mp4

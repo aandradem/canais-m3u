@@ -178,7 +178,6 @@ Julia		1	16
 Julia	2022	1	8
 Julie and the Phantoms		1	9
 Julie e os Fantasmas		1	9
-Juliet no Internato		1	12
 Julio & Verne		1	13
 Jun e Jun		1	8
 JUNI TAISEN: ZODIAC WAR		1	10
@@ -198,7 +197,7 @@ Just Beyond / A Escola do Além		1	8
 Justiça	2016	1	48
 Justica 2		1	28
 Justiça Criminal: Estados Unidos		1	6
-Justiça Implacável		2	26
+Justiça Implacável		1	26
 Justiça Jovem		2	98
 Justiça por Malik Oussekine		2	4
 Justiça por Malik Oussekine	2022	2	4
