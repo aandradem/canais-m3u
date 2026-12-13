@@ -11,7 +11,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 3060.0,
+        "latencia_ms": 897.9,
         "ativo": true
       }
     ]
@@ -28,7 +28,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.5,
+        "latencia_ms": 152.0,
         "ativo": true
       }
     ]
@@ -45,7 +45,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 130.9,
+        "latencia_ms": 132.8,
         "ativo": true
       }
     ]
@@ -62,7 +62,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 127.7,
+        "latencia_ms": 123.9,
         "ativo": true
       }
     ]
@@ -79,7 +79,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 196.0,
+        "latencia_ms": 137.4,
         "ativo": true
       }
     ]
@@ -96,7 +96,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.0,
+        "latencia_ms": 155.1,
         "ativo": true
       }
     ]
@@ -113,7 +113,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.1,
+        "latencia_ms": 111.4,
         "ativo": true
       },
       {
@@ -122,16 +122,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.8,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 629.8,
+        "latencia_ms": 147.6,
         "ativo": true
       },
       {
@@ -140,7 +131,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 649.6,
+        "latencia_ms": 657.3,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 1799.8,
         "ativo": true
       }
     ]
@@ -157,7 +157,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.9,
+        "latencia_ms": 157.8,
         "ativo": true
       }
     ]
@@ -174,7 +174,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 157.2,
+        "latencia_ms": 132.0,
         "ativo": true
       }
     ]
@@ -186,12 +186,12 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.5,
+        "latencia_ms": 127.2,
         "ativo": true
       },
       {
@@ -200,7 +200,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.2,
+        "latencia_ms": 128.3,
         "ativo": true
       },
       {
@@ -209,25 +209,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 160.4,
+        "latencia_ms": 138.6,
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 160.7,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 582.2,
+        "latencia_ms": 167.0,
         "ativo": true
       },
       {
@@ -236,7 +227,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 674.2,
+        "latencia_ms": 363.0,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 492.8,
         "ativo": true
       }
     ]
@@ -253,7 +253,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.0,
+        "latencia_ms": 151.9,
         "ativo": true
       }
     ]
@@ -270,7 +270,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.0,
+        "latencia_ms": 153.9,
         "ativo": true
       },
       {
@@ -279,7 +279,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 894.1,
+        "latencia_ms": 663.6,
         "ativo": true
       },
       {
@@ -288,7 +288,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 990.2,
+        "latencia_ms": 1160.7,
         "ativo": true
       }
     ]
@@ -305,7 +305,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.8,
+        "latencia_ms": 154.3,
         "ativo": true
       },
       {
@@ -314,7 +314,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 317.3,
+        "latencia_ms": 298.4,
         "ativo": true
       }
     ]
@@ -331,7 +331,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 969.8,
+        "latencia_ms": 950.8,
         "ativo": true
       }
     ]
@@ -348,7 +348,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 636.0,
+        "latencia_ms": 658.3,
         "ativo": true
       }
     ]
@@ -365,7 +365,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.8,
+        "latencia_ms": 138.5,
         "ativo": true
       }
     ]
@@ -382,7 +382,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.3,
+        "latencia_ms": 155.1,
         "ativo": true
       },
       {
@@ -391,7 +391,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 382.9,
+        "latencia_ms": 380.4,
         "ativo": true
       }
     ]
@@ -408,7 +408,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.4,
+        "latencia_ms": 128.9,
         "ativo": true
       },
       {
@@ -417,7 +417,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 164.2,
+        "latencia_ms": 140.5,
         "ativo": true
       }
     ]
@@ -434,7 +434,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 83.6,
+        "latencia_ms": 81.0,
         "ativo": true
       },
       {
@@ -443,7 +443,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.2,
+        "latencia_ms": 160.6,
         "ativo": true
       },
       {
@@ -452,7 +452,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 384.5,
+        "latencia_ms": 417.6,
         "ativo": true
       }
     ]
@@ -469,7 +469,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.9,
+        "latencia_ms": 149.2,
         "ativo": true
       },
       {
@@ -478,7 +478,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 715.1,
+        "latencia_ms": 384.2,
         "ativo": true
       }
     ]
@@ -495,7 +495,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.3,
+        "latencia_ms": 154.0,
         "ativo": true
       },
       {
@@ -504,7 +504,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 169.0,
+        "latencia_ms": 172.2,
         "ativo": true
       }
     ]
@@ -521,7 +521,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 122.3,
+        "latencia_ms": 148.7,
         "ativo": true
       }
     ]
@@ -538,7 +538,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.4,
+        "latencia_ms": 144.5,
         "ativo": true
       }
     ]
@@ -550,21 +550,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 140.6,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.8,
+        "latencia_ms": 145.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 155.8,
         "ativo": true
       }
     ]
@@ -581,7 +581,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.4,
+        "latencia_ms": 119.8,
         "ativo": true
       },
       {
@@ -590,7 +590,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 686.6,
+        "latencia_ms": 371.0,
         "ativo": true
       }
     ]
@@ -607,7 +607,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.1,
+        "latencia_ms": 139.2,
         "ativo": true
       },
       {
@@ -616,7 +616,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 371.8,
+        "latencia_ms": 656.4,
         "ativo": true
       }
     ]
@@ -633,7 +633,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.0,
+        "latencia_ms": 140.1,
         "ativo": true
       }
     ]
@@ -645,21 +645,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 139.7,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.4,
+        "latencia_ms": 135.6,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 165.6,
         "ativo": true
       }
     ]
@@ -676,7 +676,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.1,
+        "latencia_ms": 140.2,
         "ativo": true
       }
     ]
@@ -693,7 +693,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 130.0,
+        "latencia_ms": 145.7,
         "ativo": true
       }
     ]
@@ -710,16 +710,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.6,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 145.8,
+        "latencia_ms": 134.8,
         "ativo": true
       },
       {
@@ -728,7 +719,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.8,
+        "latencia_ms": 139.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 166.8,
         "ativo": true
       },
       {
@@ -737,7 +737,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 367.8,
+        "latencia_ms": 365.1,
         "ativo": true
       }
     ]
@@ -754,7 +754,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.9,
+        "latencia_ms": 137.8,
         "ativo": true
       }
     ]
@@ -771,7 +771,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 67.7,
+        "latencia_ms": 72.0,
         "ativo": true
       }
     ]
@@ -788,7 +788,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 83.2,
+        "latencia_ms": 83.3,
         "ativo": true
       },
       {
@@ -797,7 +797,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 170.7,
+        "latencia_ms": 129.1,
         "ativo": true
       }
     ]
@@ -809,21 +809,12 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 129.7,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.0,
+        "latencia_ms": 138.8,
         "ativo": true
       },
       {
@@ -832,7 +823,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.7,
+        "latencia_ms": 146.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 165.4,
         "ativo": true
       },
       {
@@ -841,7 +841,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 689.3,
+        "latencia_ms": 353.8,
         "ativo": true
       }
     ]
@@ -858,7 +858,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.6,
+        "latencia_ms": 142.4,
         "ativo": true
       }
     ]
@@ -875,7 +875,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.3,
+        "latencia_ms": 146.9,
         "ativo": true
       }
     ]
@@ -892,7 +892,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 167.9,
+        "latencia_ms": 145.5,
         "ativo": true
       }
     ]
@@ -904,21 +904,12 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 150.4,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 157.7,
+        "latencia_ms": 127.8,
         "ativo": true
       },
       {
@@ -927,7 +918,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.6,
+        "latencia_ms": 127.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 158.9,
         "ativo": true
       },
       {
@@ -936,7 +936,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 180.7,
+        "latencia_ms": 167.8,
         "ativo": true
       },
       {
@@ -945,7 +945,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 687.3,
+        "latencia_ms": 378.7,
         "ativo": true
       },
       {
@@ -954,7 +954,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1694.4,
+        "latencia_ms": 1295.4,
         "ativo": true
       },
       {
@@ -963,7 +963,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 649.6,
+        "latencia_ms": 693.5,
         "ativo": true
       }
     ]
@@ -980,7 +980,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 69.6,
+        "latencia_ms": 70.4,
         "ativo": true
       },
       {
@@ -989,16 +989,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 91.2,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/RPC%20Curitiba%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 135.4,
+        "latencia_ms": 76.0,
         "ativo": true
       },
       {
@@ -1007,7 +998,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 165.0,
+        "latencia_ms": 122.5,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/RPC%20Curitiba%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 142.9,
         "ativo": true
       }
     ]
@@ -1024,7 +1024,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.8,
+        "latencia_ms": 132.8,
         "ativo": true
       }
     ]
@@ -1041,7 +1041,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.5,
+        "latencia_ms": 175.0,
         "ativo": true
       }
     ]
@@ -1058,7 +1058,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.1,
+        "latencia_ms": 117.1,
         "ativo": true
       },
       {
@@ -1067,7 +1067,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 164.6,
+        "latencia_ms": 125.6,
         "ativo": true
       },
       {
@@ -1076,7 +1076,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 171.6,
+        "latencia_ms": 143.4,
         "ativo": true
       },
       {
@@ -1085,7 +1085,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 666.4,
+        "latencia_ms": 416.9,
         "ativo": true
       }
     ]
@@ -1102,7 +1102,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.8,
+        "latencia_ms": 127.3,
         "ativo": true
       },
       {
@@ -1111,7 +1111,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 177.9,
+        "latencia_ms": 134.8,
         "ativo": true
       },
       {
@@ -1120,7 +1120,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 183.4,
+        "latencia_ms": 140.1,
         "ativo": true
       },
       {
@@ -1129,7 +1129,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 398.2,
+        "latencia_ms": 666.0,
         "ativo": true
       }
     ]
@@ -1146,7 +1146,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.9,
+        "latencia_ms": 126.8,
         "ativo": true
       }
     ]
@@ -1163,7 +1163,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.3,
+        "latencia_ms": 135.8,
         "ativo": true
       }
     ]
@@ -1175,21 +1175,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 131.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.3,
+        "latencia_ms": 152.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 173.0,
         "ativo": true
       }
     ]
@@ -1206,7 +1206,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 175.0,
+        "latencia_ms": 154.3,
         "ativo": true
       }
     ]
@@ -1223,7 +1223,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.4,
+        "latencia_ms": 134.5,
         "ativo": true
       }
     ]
@@ -1240,7 +1240,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 131.5,
+        "latencia_ms": 141.8,
         "ativo": true
       },
       {
@@ -1249,7 +1249,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.2,
+        "latencia_ms": 148.3,
         "ativo": true
       }
     ]
@@ -1266,7 +1266,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.9,
+        "latencia_ms": 163.7,
         "ativo": true
       }
     ]
@@ -1283,7 +1283,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 166.8,
+        "latencia_ms": 145.9,
         "ativo": true
       }
     ]
@@ -1300,7 +1300,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 168.2,
+        "latencia_ms": 137.5,
         "ativo": true
       }
     ]
@@ -1317,7 +1317,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 163.6,
+        "latencia_ms": 153.4,
         "ativo": true
       }
     ]
@@ -1334,7 +1334,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 183.4,
+        "latencia_ms": 145.6,
         "ativo": true
       }
     ]
@@ -1351,7 +1351,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.2,
+        "latencia_ms": 126.4,
         "ativo": true
       }
     ]
@@ -1368,7 +1368,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 710.3,
+        "latencia_ms": 707.9,
         "ativo": true
       }
     ]
@@ -1385,7 +1385,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 64.2,
+        "latencia_ms": 74.9,
         "ativo": true
       },
       {
@@ -1394,7 +1394,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 698.5,
+        "latencia_ms": 859.2,
         "ativo": true
       }
     ]
@@ -1411,7 +1411,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.1,
+        "latencia_ms": 138.8,
         "ativo": true
       }
     ]
@@ -1428,7 +1428,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.1,
+        "latencia_ms": 137.5,
         "ativo": true
       }
     ]
@@ -1445,7 +1445,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 413.9,
+        "latencia_ms": 358.9,
         "ativo": true
       },
       {
@@ -1454,7 +1454,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 641.5,
+        "latencia_ms": 883.4,
         "ativo": true
       }
     ]
@@ -1466,21 +1466,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 68.1,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/Record%20TV%20ITAPOAN%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 69.6,
+        "latencia_ms": 57.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 63.8,
         "ativo": true
       }
     ]
@@ -1497,7 +1497,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.9,
+        "latencia_ms": 142.6,
         "ativo": true
       }
     ]
@@ -1509,21 +1509,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 64.0,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 95.8,
+        "latencia_ms": 51.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 71.3,
         "ativo": true
       }
     ]
@@ -1540,7 +1540,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 660.3,
+        "latencia_ms": 535.5,
         "ativo": true
       }
     ]
@@ -1557,7 +1557,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.4,
+        "latencia_ms": 168.3,
         "ativo": true
       }
     ]
@@ -1574,7 +1574,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.0,
+        "latencia_ms": 151.8,
         "ativo": true
       }
     ]
@@ -1591,7 +1591,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.7,
+        "latencia_ms": 133.8,
         "ativo": true
       },
       {
@@ -1600,7 +1600,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 170.8,
+        "latencia_ms": 151.2,
         "ativo": true
       },
       {
@@ -1609,7 +1609,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 387.3,
+        "latencia_ms": 368.2,
         "ativo": true
       }
     ]
@@ -1626,7 +1626,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.9,
+        "latencia_ms": 138.3,
         "ativo": true
       },
       {
@@ -1635,7 +1635,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.5,
+        "latencia_ms": 138.8,
         "ativo": true
       }
     ]
@@ -1652,7 +1652,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 69.8,
+        "latencia_ms": 64.0,
         "ativo": true
       },
       {
@@ -1661,7 +1661,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 671.1,
+        "latencia_ms": 354.2,
         "ativo": true
       }
     ]
@@ -1678,7 +1678,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 76.0,
+        "latencia_ms": 62.5,
         "ativo": true
       }
     ]
@@ -1695,7 +1695,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 77.6,
+        "latencia_ms": 91.4,
         "ativo": true
       },
       {
@@ -1704,7 +1704,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.1,
+        "latencia_ms": 129.7,
         "ativo": true
       },
       {
@@ -1713,16 +1713,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.0,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 139.0,
+        "latencia_ms": 131.1,
         "ativo": true
       },
       {
@@ -1731,7 +1722,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.5,
+        "latencia_ms": 141.3,
         "ativo": true
       },
       {
@@ -1740,7 +1731,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.4,
+        "latencia_ms": 147.8,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 150.4,
         "ativo": true
       },
       {
@@ -1749,16 +1749,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 383.0,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 567.5,
+        "latencia_ms": 375.2,
         "ativo": true
       },
       {
@@ -1767,7 +1758,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 641.5,
+        "latencia_ms": 883.4,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 1093.8,
         "ativo": true
       }
     ]
@@ -1784,7 +1784,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 176.8,
+        "latencia_ms": 140.2,
         "ativo": true
       }
     ]
@@ -1801,7 +1801,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.0,
+        "latencia_ms": 136.6,
         "ativo": true
       }
     ]
@@ -1818,7 +1818,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.8,
+        "latencia_ms": 134.7,
         "ativo": true
       }
     ]
@@ -1835,7 +1835,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.0,
+        "latencia_ms": 129.4,
         "ativo": true
       },
       {
@@ -1844,7 +1844,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.0,
+        "latencia_ms": 136.6,
         "ativo": true
       },
       {
@@ -1853,7 +1853,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 571.8,
+        "latencia_ms": 633.3,
         "ativo": true
       }
     ]
@@ -1870,7 +1870,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.1,
+        "latencia_ms": 125.4,
         "ativo": true
       }
     ]
@@ -1887,7 +1887,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.3,
+        "latencia_ms": 147.4,
         "ativo": true
       }
     ]
@@ -1899,21 +1899,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 83.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 96.3,
+        "latencia_ms": 59.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 64.9,
         "ativo": true
       },
       {
@@ -1922,7 +1922,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.8,
+        "latencia_ms": 134.5,
         "ativo": true
       },
       {
@@ -1931,7 +1931,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 389.0,
+        "latencia_ms": 663.9,
         "ativo": true
       }
     ]
@@ -1948,7 +1948,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 179.6,
+        "latencia_ms": 139.5,
         "ativo": true
       },
       {
@@ -1957,7 +1957,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 248.6,
+        "latencia_ms": 266.6,
         "ativo": true
       }
     ]
@@ -1974,7 +1974,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.7,
+        "latencia_ms": 123.1,
         "ativo": true
       }
     ]
@@ -1991,7 +1991,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.5,
+        "latencia_ms": 131.2,
         "ativo": true
       }
     ]
@@ -2008,7 +2008,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.0,
+        "latencia_ms": 129.8,
         "ativo": true
       }
     ]
@@ -2025,7 +2025,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.5,
+        "latencia_ms": 164.1,
         "ativo": true
       }
     ]
@@ -2042,7 +2042,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 169.6,
+        "latencia_ms": 127.9,
         "ativo": true
       }
     ]
@@ -2054,21 +2054,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 140.4,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g5/SBT%20RJ%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.7,
+        "latencia_ms": 127.6,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 133.4,
         "ativo": true
       },
       {
@@ -2077,7 +2077,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 373.0,
+        "latencia_ms": 700.3,
         "ativo": true
       }
     ]
@@ -2094,7 +2094,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.2,
+        "latencia_ms": 134.0,
         "ativo": true
       }
     ]
@@ -2111,7 +2111,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.7,
+        "latencia_ms": 159.9,
         "ativo": true
       }
     ]
@@ -2128,7 +2128,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 131.9,
+        "latencia_ms": 167.6,
         "ativo": true
       }
     ]
@@ -2145,7 +2145,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.0,
+        "latencia_ms": 136.9,
         "ativo": true
       },
       {
@@ -2154,7 +2154,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.1,
+        "latencia_ms": 151.8,
         "ativo": true
       },
       {
@@ -2163,7 +2163,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.5,
+        "latencia_ms": 180.6,
         "ativo": true
       },
       {
@@ -2172,7 +2172,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 372.1,
+        "latencia_ms": 358.6,
         "ativo": true
       }
     ]
@@ -2189,7 +2189,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.3,
+        "latencia_ms": 133.0,
         "ativo": true
       }
     ]
@@ -2206,7 +2206,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.8,
+        "latencia_ms": 125.9,
         "ativo": true
       },
       {
@@ -2215,7 +2215,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.1,
+        "latencia_ms": 134.7,
         "ativo": true
       }
     ]
@@ -2232,7 +2232,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.5,
+        "latencia_ms": 145.7,
         "ativo": true
       },
       {
@@ -2241,7 +2241,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 255.5,
+        "latencia_ms": 285.2,
         "ativo": true
       }
     ]
@@ -2258,7 +2258,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 122.5,
+        "latencia_ms": 161.9,
         "ativo": true
       }
     ]
@@ -2275,7 +2275,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.7,
+        "latencia_ms": 160.2,
         "ativo": true
       }
     ]
@@ -2292,7 +2292,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 161.3,
+        "latencia_ms": 125.4,
         "ativo": true
       }
     ]
@@ -2309,7 +2309,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1021.6,
+        "latencia_ms": 712.1,
         "ativo": true
       }
     ]
@@ -2326,7 +2326,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.9,
+        "latencia_ms": 137.9,
         "ativo": true
       }
     ]
@@ -2343,7 +2343,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.2,
+        "latencia_ms": 146.2,
         "ativo": true
       },
       {
@@ -2352,7 +2352,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1032.0,
+        "latencia_ms": 785.5,
         "ativo": true
       }
     ]
@@ -2369,7 +2369,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.6,
+        "latencia_ms": 153.1,
         "ativo": true
       }
     ]
@@ -2386,16 +2386,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.3,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD · 1280x720",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 525.0,
+        "latencia_ms": 144.4,
         "ativo": true
       },
       {
@@ -2404,7 +2395,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 662.8,
+        "latencia_ms": 695.6,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 880.7,
         "ativo": true
       },
       {
@@ -2413,7 +2413,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 979.0,
+        "latencia_ms": 984.4,
         "ativo": true
       },
       {
@@ -2422,7 +2422,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1520.4,
+        "latencia_ms": 1213.7,
         "ativo": true
       }
     ]
@@ -2439,7 +2439,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.0,
+        "latencia_ms": 127.2,
         "ativo": true
       }
     ]
@@ -2451,21 +2451,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/TV%20Diario%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 132.1,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.1,
+        "latencia_ms": 124.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/TV%20Diario%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 166.6,
         "ativo": true
       }
     ]
@@ -2477,21 +2477,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 130.4,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.6,
+        "latencia_ms": 135.3,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 138.6,
         "ativo": true
       },
       {
@@ -2500,7 +2500,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 636.2,
+        "latencia_ms": 721.5,
         "ativo": true
       },
       {
@@ -2509,7 +2509,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 726.5,
+        "latencia_ms": 731.5,
         "ativo": true
       }
     ]
@@ -2521,21 +2521,21 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 145.8,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.4,
+        "latencia_ms": 128.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 141.1,
         "ativo": true
       },
       {
@@ -2544,7 +2544,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1510.0,
+        "latencia_ms": 895.9,
         "ativo": true
       }
     ]
@@ -2561,7 +2561,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.1,
+        "latencia_ms": 151.4,
         "ativo": true
       },
       {
@@ -2570,7 +2570,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.5,
+        "latencia_ms": 164.6,
         "ativo": true
       },
       {
@@ -2579,7 +2579,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 638.8,
+        "latencia_ms": 1030.9,
         "ativo": true
       }
     ]
@@ -2596,7 +2596,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.7,
+        "latencia_ms": 133.6,
         "ativo": true
       }
     ]
@@ -2613,7 +2613,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.2,
+        "latencia_ms": 131.7,
         "ativo": true
       }
     ]
@@ -2630,7 +2630,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.3,
+        "latencia_ms": 145.8,
         "ativo": true
       }
     ]
@@ -2647,7 +2647,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 84.6,
+        "latencia_ms": 66.6,
         "ativo": true
       },
       {
@@ -2656,7 +2656,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 161.5,
+        "latencia_ms": 131.6,
         "ativo": true
       }
     ]
@@ -2673,7 +2673,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.1,
+        "latencia_ms": 138.1,
         "ativo": true
       }
     ]
@@ -2690,7 +2690,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 684.4,
+        "latencia_ms": 646.9,
         "ativo": true
       }
     ]
@@ -2707,7 +2707,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 635.8,
+        "latencia_ms": 356.8,
         "ativo": true
       }
     ]
@@ -2724,7 +2724,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 433.8,
+        "latencia_ms": 426.7,
         "ativo": true
       }
     ]
@@ -2741,7 +2741,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.2,
+        "latencia_ms": 118.2,
         "ativo": true
       },
       {
@@ -2750,7 +2750,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.0,
+        "latencia_ms": 125.3,
         "ativo": true
       },
       {
@@ -2759,7 +2759,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 410.0,
+        "latencia_ms": 423.5,
         "ativo": true
       }
     ]
@@ -2776,16 +2776,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 125.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 144.1,
+        "latencia_ms": 130.0,
         "ativo": true
       },
       {
@@ -2794,7 +2785,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.3,
+        "latencia_ms": 150.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 161.8,
         "ativo": true
       },
       {
@@ -2803,7 +2803,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 408.7,
+        "latencia_ms": 381.9,
         "ativo": true
       },
       {
@@ -2812,7 +2812,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 629.5,
+        "latencia_ms": 648.7,
         "ativo": true
       },
       {
@@ -2821,7 +2821,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 717.0,
+        "latencia_ms": 681.1,
         "ativo": true
       }
     ]
@@ -2833,21 +2833,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 145.1,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 169.8,
+        "latencia_ms": 149.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 160.8,
         "ativo": true
       }
     ]
@@ -2864,7 +2864,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 62.4,
+        "latencia_ms": 78.8,
         "ativo": true
       },
       {
@@ -2873,7 +2873,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 121.6,
+        "latencia_ms": 174.7,
         "ativo": true
       },
       {
@@ -2882,7 +2882,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 674.7,
+        "latencia_ms": 392.0,
         "ativo": true
       }
     ]
@@ -2899,7 +2899,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.9,
+        "latencia_ms": 162.2,
         "ativo": true
       }
     ]
@@ -2916,16 +2916,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 130.7,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 133.5,
+        "latencia_ms": 138.2,
         "ativo": true
       },
       {
@@ -2934,7 +2925,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.7,
+        "latencia_ms": 147.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 161.3,
         "ativo": true
       },
       {
@@ -2943,7 +2943,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.7,
+        "latencia_ms": 176.0,
         "ativo": true
       },
       {
@@ -2952,7 +2952,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 328.7,
+        "latencia_ms": 210.2,
         "ativo": true
       },
       {
@@ -2961,7 +2961,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 375.9,
+        "latencia_ms": 358.0,
         "ativo": true
       }
     ]
@@ -2973,12 +2973,12 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 118.7,
+        "latencia_ms": 139.8,
         "ativo": true
       },
       {
@@ -2987,16 +2987,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 123.9,
+        "latencia_ms": 154.9,
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.7,
+        "latencia_ms": 156.2,
         "ativo": true
       },
       {
@@ -3005,7 +3005,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 417.5,
+        "latencia_ms": 424.8,
         "ativo": true
       }
     ]
@@ -3017,30 +3017,12 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g8/HBO%20FAMILY%20UHD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 125.5,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 144.5,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/HBO%20FAMILY%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.6,
+        "latencia_ms": 130.2,
         "ativo": true
       },
       {
@@ -3049,7 +3031,25 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.2,
+        "latencia_ms": 156.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g8/HBO%20FAMILY%20UHD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 166.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 183.3,
         "ativo": true
       },
       {
@@ -3058,16 +3058,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 395.4,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 691.3,
+        "latencia_ms": 412.5,
         "ativo": true
       },
       {
@@ -3076,7 +3067,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 932.2,
+        "latencia_ms": 935.8,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 1688.5,
         "ativo": true
       }
     ]
@@ -3088,21 +3088,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 147.6,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.5,
+        "latencia_ms": 138.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 148.1,
         "ativo": true
       },
       {
@@ -3111,7 +3111,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 187.7,
+        "latencia_ms": 171.7,
         "ativo": true
       },
       {
@@ -3120,7 +3120,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 659.0,
+        "latencia_ms": 380.2,
         "ativo": true
       },
       {
@@ -3129,7 +3129,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 603.3,
+        "latencia_ms": 603.2,
         "ativo": true
       }
     ]
@@ -3146,16 +3146,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 154.3,
+        "latencia_ms": 146.6,
         "ativo": true
       },
       {
@@ -3164,7 +3155,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.0,
+        "latencia_ms": 150.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 164.5,
         "ativo": true
       },
       {
@@ -3173,7 +3173,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 663.9,
+        "latencia_ms": 369.6,
         "ativo": true
       },
       {
@@ -3182,7 +3182,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 547.7,
+        "latencia_ms": 1248.4,
         "ativo": true
       }
     ]
@@ -3199,16 +3199,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.6,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 139.7,
+        "latencia_ms": 142.6,
         "ativo": true
       },
       {
@@ -3217,7 +3208,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 172.4,
+        "latencia_ms": 148.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 159.3,
         "ativo": true
       },
       {
@@ -3226,7 +3226,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 515.0,
+        "latencia_ms": 713.7,
         "ativo": true
       },
       {
@@ -3235,7 +3235,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 656.7,
+        "latencia_ms": 610.3,
         "ativo": true
       }
     ]
@@ -3247,21 +3247,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g8/HBO%20SIGNATURE%20UHD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 144.1,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.7,
+        "latencia_ms": 133.3,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g8/HBO%20SIGNATURE%20UHD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 137.3,
         "ativo": true
       },
       {
@@ -3270,7 +3270,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.2,
+        "latencia_ms": 137.3,
         "ativo": true
       },
       {
@@ -3279,7 +3279,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.0,
+        "latencia_ms": 157.6,
         "ativo": true
       },
       {
@@ -3288,7 +3288,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 724.2,
+        "latencia_ms": 719.9,
         "ativo": true
       },
       {
@@ -3297,7 +3297,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 731.9,
+        "latencia_ms": 1960.9,
         "ativo": true
       },
       {
@@ -3306,7 +3306,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 701.6,
+        "latencia_ms": 679.5,
         "ativo": true
       }
     ]
@@ -3323,7 +3323,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 96.7,
+        "latencia_ms": 77.9,
         "ativo": true
       },
       {
@@ -3332,7 +3332,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 103.7,
+        "latencia_ms": 120.0,
         "ativo": true
       },
       {
@@ -3341,7 +3341,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.4,
+        "latencia_ms": 129.4,
         "ativo": true
       },
       {
@@ -3350,7 +3350,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.8,
+        "latencia_ms": 137.3,
         "ativo": true
       },
       {
@@ -3359,7 +3359,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 665.9,
+        "latencia_ms": 373.7,
         "ativo": true
       }
     ]
@@ -3371,30 +3371,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 137.3,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 143.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.7,
+        "latencia_ms": 118.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 138.2,
         "ativo": true
       },
       {
@@ -3403,7 +3394,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.9,
+        "latencia_ms": 140.5,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 158.2,
         "ativo": true
       },
       {
@@ -3412,7 +3412,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 382.5,
+        "latencia_ms": 357.4,
         "ativo": true
       },
       {
@@ -3421,7 +3421,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 666.9,
+        "latencia_ms": 695.7,
         "ativo": true
       }
     ]
@@ -3438,7 +3438,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 571.4,
+        "latencia_ms": 3214.5,
         "ativo": true
       }
     ]
@@ -3455,7 +3455,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.5,
+        "latencia_ms": 128.1,
         "ativo": true
       },
       {
@@ -3464,7 +3464,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.5,
+        "latencia_ms": 146.0,
         "ativo": true
       }
     ]
@@ -3481,7 +3481,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.3,
+        "latencia_ms": 125.5,
         "ativo": true
       },
       {
@@ -3490,7 +3490,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 383.7,
+        "latencia_ms": 648.7,
         "ativo": true
       }
     ]
@@ -3507,7 +3507,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.5,
+        "latencia_ms": 132.2,
         "ativo": true
       },
       {
@@ -3516,7 +3516,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 675.1,
+        "latencia_ms": 358.2,
         "ativo": true
       }
     ]
@@ -3528,30 +3528,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 124.8,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 131.1,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.0,
+        "latencia_ms": 132.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 136.7,
         "ativo": true
       },
       {
@@ -3560,7 +3551,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.8,
+        "latencia_ms": 146.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 147.8,
         "ativo": true
       },
       {
@@ -3569,7 +3569,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 270.6,
+        "latencia_ms": 210.0,
         "ativo": true
       },
       {
@@ -3578,7 +3578,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 393.1,
+        "latencia_ms": 369.4,
         "ativo": true
       }
     ]
@@ -3590,21 +3590,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 149.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 167.5,
+        "latencia_ms": 137.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 138.8,
         "ativo": true
       }
     ]
@@ -3621,7 +3621,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.2,
+        "latencia_ms": 144.7,
         "ativo": true
       }
     ]
@@ -3638,7 +3638,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.6,
+        "latencia_ms": 210.9,
         "ativo": true
       }
     ]
@@ -3650,21 +3650,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 132.5,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.1,
+        "latencia_ms": 126.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 154.6,
         "ativo": true
       },
       {
@@ -3673,7 +3673,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 400.2,
+        "latencia_ms": 381.7,
         "ativo": true
       }
     ]
@@ -3690,7 +3690,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1519.1,
+        "latencia_ms": 694.1,
         "ativo": true
       }
     ]
@@ -3707,7 +3707,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 127.1,
+        "latencia_ms": 110.0,
         "ativo": true
       },
       {
@@ -3716,7 +3716,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.3,
+        "latencia_ms": 136.3,
         "ativo": true
       },
       {
@@ -3725,7 +3725,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.1,
+        "latencia_ms": 147.0,
         "ativo": true
       },
       {
@@ -3734,7 +3734,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 377.3,
+        "latencia_ms": 375.3,
         "ativo": true
       }
     ]
@@ -3751,7 +3751,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 71.3,
+        "latencia_ms": 82.4,
         "ativo": true
       },
       {
@@ -3760,7 +3760,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 119.6,
+        "latencia_ms": 126.4,
         "ativo": true
       },
       {
@@ -3769,7 +3769,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 659.1,
+        "latencia_ms": 637.0,
         "ativo": true
       }
     ]
@@ -3786,7 +3786,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.1,
+        "latencia_ms": 120.1,
         "ativo": true
       },
       {
@@ -3795,7 +3795,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.6,
+        "latencia_ms": 121.7,
         "ativo": true
       },
       {
@@ -3804,7 +3804,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 699.5,
+        "latencia_ms": 700.2,
         "ativo": true
       }
     ]
@@ -3816,12 +3816,12 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.4,
+        "latencia_ms": 146.3,
         "ativo": true
       },
       {
@@ -3830,16 +3830,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.9,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 161.7,
+        "latencia_ms": 148.1,
         "ativo": true
       },
       {
@@ -3848,7 +3839,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 161.9,
+        "latencia_ms": 152.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 170.6,
         "ativo": true
       },
       {
@@ -3857,7 +3857,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 380.5,
+        "latencia_ms": 515.7,
         "ativo": true
       }
     ]
@@ -3874,7 +3874,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 78.6,
+        "latencia_ms": 78.8,
         "ativo": true
       },
       {
@@ -3883,16 +3883,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 127.2,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 140.4,
+        "latencia_ms": 117.3,
         "ativo": true
       },
       {
@@ -3901,7 +3892,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.3,
+        "latencia_ms": 134.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 141.1,
         "ativo": true
       },
       {
@@ -3910,7 +3910,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 685.8,
+        "latencia_ms": 480.7,
         "ativo": true
       }
     ]
@@ -3922,12 +3922,12 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 126.9,
+        "latencia_ms": 134.5,
         "ativo": true
       },
       {
@@ -3936,16 +3936,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.9,
+        "latencia_ms": 148.2,
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 174.7,
+        "latencia_ms": 176.8,
         "ativo": true
       },
       {
@@ -3954,7 +3954,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 415.6,
+        "latencia_ms": 704.7,
         "ativo": true
       }
     ]
@@ -3971,25 +3971,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.6,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 139.8,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 141.4,
+        "latencia_ms": 125.8,
         "ativo": true
       },
       {
@@ -3998,7 +3980,25 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.3,
+        "latencia_ms": 132.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 133.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 146.6,
         "ativo": true
       },
       {
@@ -4007,7 +4007,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 370.4,
+        "latencia_ms": 396.2,
         "ativo": true
       }
     ]
@@ -4024,25 +4024,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 124.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 130.6,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 141.3,
+        "latencia_ms": 115.3,
         "ativo": true
       },
       {
@@ -4051,7 +4033,25 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.1,
+        "latencia_ms": 136.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 138.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 139.3,
         "ativo": true
       },
       {
@@ -4060,7 +4060,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 381.1,
+        "latencia_ms": 531.3,
         "ativo": true
       }
     ]
@@ -4072,30 +4072,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g8/Telecine%20Touch%20UHD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 128.5,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 133.0,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 136.6,
+        "latencia_ms": 132.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g8/Telecine%20Touch%20UHD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 136.9,
         "ativo": true
       },
       {
@@ -4104,7 +4095,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 169.0,
+        "latencia_ms": 149.3,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 151.0,
         "ativo": true
       },
       {
@@ -4113,7 +4113,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 677.7,
+        "latencia_ms": 727.8,
         "ativo": true
       }
     ]
@@ -4130,7 +4130,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 67.6,
+        "latencia_ms": 78.8,
         "ativo": true
       },
       {
@@ -4139,7 +4139,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.6,
+        "latencia_ms": 146.9,
         "ativo": true
       },
       {
@@ -4148,7 +4148,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.8,
+        "latencia_ms": 150.4,
         "ativo": true
       },
       {
@@ -4157,7 +4157,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 374.1,
+        "latencia_ms": 396.2,
         "ativo": true
       },
       {
@@ -4166,7 +4166,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 685.8,
+        "latencia_ms": 560.3,
         "ativo": true
       },
       {
@@ -4175,7 +4175,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 688.6,
+        "latencia_ms": 679.3,
         "ativo": true
       }
     ]
@@ -4187,21 +4187,21 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 135.0,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 179.4,
+        "latencia_ms": 134.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 147.5,
         "ativo": true
       },
       {
@@ -4210,7 +4210,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 381.1,
+        "latencia_ms": 396.8,
         "ativo": true
       },
       {
@@ -4219,7 +4219,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1041.1,
+        "latencia_ms": 658.7,
         "ativo": true
       }
     ]
@@ -4236,7 +4236,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 70.5,
+        "latencia_ms": 78.2,
         "ativo": true
       },
       {
@@ -4245,7 +4245,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 119.5,
+        "latencia_ms": 134.4,
         "ativo": true
       },
       {
@@ -4254,7 +4254,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.3,
+        "latencia_ms": 137.9,
         "ativo": true
       },
       {
@@ -4263,7 +4263,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 166.2,
+        "latencia_ms": 141.4,
         "ativo": true
       },
       {
@@ -4272,7 +4272,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 668.6,
+        "latencia_ms": 380.8,
         "ativo": true
       }
     ]
@@ -4289,7 +4289,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 178.2,
+        "latencia_ms": 140.2,
         "ativo": true
       }
     ]
@@ -4306,7 +4306,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 157.2,
+        "latencia_ms": 158.4,
         "ativo": true
       }
     ]
@@ -4323,7 +4323,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.5,
+        "latencia_ms": 152.6,
         "ativo": true
       }
     ]
@@ -4340,7 +4340,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.1,
+        "latencia_ms": 145.1,
         "ativo": true
       }
     ]
@@ -4357,7 +4357,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 64.5,
+        "latencia_ms": 64.9,
         "ativo": true
       },
       {
@@ -4375,7 +4375,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 93.3,
+        "latencia_ms": 80.1,
         "ativo": true
       },
       {
@@ -4384,7 +4384,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 108.7,
+        "latencia_ms": 108.8,
         "ativo": true
       },
       {
@@ -4393,7 +4393,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 390.2,
+        "latencia_ms": 356.5,
         "ativo": true
       }
     ]
@@ -4410,7 +4410,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.9,
+        "latencia_ms": 128.5,
         "ativo": true
       }
     ]
@@ -4427,7 +4427,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 73.3,
+        "latencia_ms": 39.7,
         "ativo": true
       },
       {
@@ -4436,7 +4436,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 74.8,
+        "latencia_ms": 77.3,
         "ativo": true
       },
       {
@@ -4445,7 +4445,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.7,
+        "latencia_ms": 135.8,
         "ativo": true
       },
       {
@@ -4454,7 +4454,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 373.8,
+        "latencia_ms": 396.6,
         "ativo": true
       }
     ]
@@ -4471,7 +4471,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 395.2,
+        "latencia_ms": 376.5,
         "ativo": true
       }
     ]
@@ -4488,7 +4488,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 64.3,
+        "latencia_ms": 75.9,
         "ativo": true
       },
       {
@@ -4497,7 +4497,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.9,
+        "latencia_ms": 104.8,
         "ativo": true
       },
       {
@@ -4506,7 +4506,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 381.8,
+        "latencia_ms": 352.5,
         "ativo": true
       }
     ]
@@ -4523,7 +4523,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 165.2,
+        "latencia_ms": 120.4,
         "ativo": true
       },
       {
@@ -4532,7 +4532,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 171.5,
+        "latencia_ms": 123.0,
         "ativo": true
       },
       {
@@ -4541,7 +4541,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 423.8,
+        "latencia_ms": 381.5,
         "ativo": true
       }
     ]
@@ -4558,7 +4558,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.2,
+        "latencia_ms": 134.1,
         "ativo": true
       },
       {
@@ -4567,7 +4567,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.7,
+        "latencia_ms": 139.7,
         "ativo": true
       }
     ]
@@ -4584,7 +4584,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.8,
+        "latencia_ms": 162.2,
         "ativo": true
       }
     ]
@@ -4601,7 +4601,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 138.8,
+        "latencia_ms": 151.4,
         "ativo": true
       }
     ]
@@ -4613,12 +4613,12 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 136.5,
+        "latencia_ms": 145.4,
         "ativo": true
       },
       {
@@ -4627,16 +4627,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.8,
+        "latencia_ms": 160.9,
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 155.8,
+        "latencia_ms": 173.1,
         "ativo": true
       },
       {
@@ -4645,7 +4645,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 666.7,
+        "latencia_ms": 367.7,
         "ativo": true
       },
       {
@@ -4654,7 +4654,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1010.8,
+        "latencia_ms": 892.7,
         "ativo": true
       }
     ]
@@ -4671,7 +4671,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.1,
+        "latencia_ms": 167.6,
         "ativo": true
       }
     ]
@@ -4688,7 +4688,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 72.4,
+        "latencia_ms": 68.4,
         "ativo": true
       },
       {
@@ -4697,7 +4697,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 73.0,
+        "latencia_ms": 70.6,
         "ativo": true
       },
       {
@@ -4706,7 +4706,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 842.6,
+        "latencia_ms": 380.9,
         "ativo": true
       }
     ]
@@ -4723,7 +4723,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 263.6,
+        "latencia_ms": 261.6,
         "ativo": true
       },
       {
@@ -4732,7 +4732,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 590.4,
+        "latencia_ms": 512.2,
         "ativo": true
       }
     ]
@@ -4749,7 +4749,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.6,
+        "latencia_ms": 130.9,
         "ativo": true
       },
       {
@@ -4758,7 +4758,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 473.5,
+        "latencia_ms": 688.7,
         "ativo": true
       }
     ]
@@ -4775,7 +4775,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.8,
+        "latencia_ms": 147.2,
         "ativo": true
       }
     ]
@@ -4792,7 +4792,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.8,
+        "latencia_ms": 153.5,
         "ativo": true
       }
     ]
@@ -4809,7 +4809,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 530.7,
+        "latencia_ms": 373.9,
         "ativo": true
       },
       {
@@ -4818,7 +4818,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 685.5,
+        "latencia_ms": 1251.0,
         "ativo": true
       }
     ]
@@ -4835,7 +4835,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 432.6,
+        "latencia_ms": 368.7,
         "ativo": true
       },
       {
@@ -4844,7 +4844,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 667.0,
+        "latencia_ms": 2872.4,
         "ativo": true
       }
     ]
@@ -4861,7 +4861,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 652.0,
+        "latencia_ms": 671.8,
         "ativo": true
       },
       {
@@ -4870,7 +4870,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1357.5,
+        "latencia_ms": 704.8,
         "ativo": true
       }
     ]
@@ -4882,21 +4882,21 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://18c304456d483981f29d036661925bf5.sv-nl-07-cloudfront-net.lat/stream/042b82c6e4619ee9b0146e1f6240c166/error.txt",
-        "nome": "HD · 1280x720",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 430.3,
-        "ativo": true
-      },
-      {
         "url": "https://grupoa.satlabscloud.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 761.5,
+        "latencia_ms": 627.0,
+        "ativo": true
+      },
+      {
+        "url": "https://18c304456d483981f29d036661925bf5.sv-nl-07-cloudfront-net.lat/stream/042b82c6e4619ee9b0146e1f6240c166/error.txt",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 683.1,
         "ativo": true
       }
     ]
@@ -4913,7 +4913,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.4,
+        "latencia_ms": 154.1,
         "ativo": true
       }
     ]
@@ -4930,7 +4930,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.2,
+        "latencia_ms": 150.1,
         "ativo": true
       }
     ]
@@ -4947,7 +4947,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.8,
+        "latencia_ms": 127.0,
         "ativo": true
       }
     ]
@@ -4964,7 +4964,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.6,
+        "latencia_ms": 153.4,
         "ativo": true
       },
       {
@@ -4973,7 +4973,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 638.5,
+        "latencia_ms": 889.3,
         "ativo": true
       }
     ]
@@ -4990,7 +4990,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.0,
+        "latencia_ms": 128.5,
         "ativo": true
       }
     ]
@@ -5007,7 +5007,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.2,
+        "latencia_ms": 173.2,
         "ativo": true
       }
     ]
@@ -5024,7 +5024,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.5,
+        "latencia_ms": 137.8,
         "ativo": true
       }
     ]
@@ -5041,7 +5041,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.4,
+        "latencia_ms": 151.7,
         "ativo": true
       }
     ]
@@ -5058,7 +5058,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 136.4,
+        "latencia_ms": 137.0,
         "ativo": true
       }
     ]
@@ -5075,7 +5075,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 86.2,
+        "latencia_ms": 83.6,
         "ativo": true
       }
     ]
@@ -5092,7 +5092,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 737.9,
+        "latencia_ms": 928.9,
         "ativo": true
       }
     ]
@@ -5109,7 +5109,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 72.2,
+        "latencia_ms": 72.0,
         "ativo": true
       }
     ]
@@ -5126,7 +5126,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 119.5,
+        "latencia_ms": 156.7,
         "ativo": true
       },
       {
@@ -5135,7 +5135,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 432.5,
+        "latencia_ms": 379.0,
         "ativo": true
       }
     ]
@@ -5152,7 +5152,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.4,
+        "latencia_ms": 144.8,
         "ativo": true
       },
       {
@@ -5161,7 +5161,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 410.6,
+        "latencia_ms": 480.5,
         "ativo": true
       }
     ]
@@ -5178,7 +5178,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.6,
+        "latencia_ms": 133.7,
         "ativo": true
       }
     ]
@@ -5195,7 +5195,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 80.2,
+        "latencia_ms": 58.9,
         "ativo": true
       }
     ]
@@ -5212,7 +5212,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 66.3,
+        "latencia_ms": 62.0,
         "ativo": true
       },
       {
@@ -5221,7 +5221,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 81.9,
+        "latencia_ms": 71.1,
         "ativo": true
       },
       {
@@ -5230,7 +5230,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 167.7,
+        "latencia_ms": 134.0,
         "ativo": true
       },
       {
@@ -5239,7 +5239,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 637.8,
+        "latencia_ms": 685.7,
         "ativo": true
       }
     ]
@@ -5256,7 +5256,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 57.5,
+        "latencia_ms": 67.7,
         "ativo": true
       },
       {
@@ -5265,7 +5265,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 61.6,
+        "latencia_ms": 79.8,
         "ativo": true
       },
       {
@@ -5274,7 +5274,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 157.5,
+        "latencia_ms": 150.8,
         "ativo": true
       },
       {
@@ -5283,7 +5283,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 317.9,
+        "latencia_ms": 257.2,
         "ativo": true
       },
       {
@@ -5292,7 +5292,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 684.7,
+        "latencia_ms": 698.9,
         "ativo": true
       }
     ]
@@ -5304,21 +5304,12 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 65.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 74.0,
+        "latencia_ms": 61.8,
         "ativo": true
       },
       {
@@ -5327,7 +5318,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 94.3,
+        "latencia_ms": 68.6,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 68.7,
         "ativo": true
       },
       {
@@ -5336,7 +5336,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 308.6,
+        "latencia_ms": 181.5,
         "ativo": true
       },
       {
@@ -5345,7 +5345,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 843.9,
+        "latencia_ms": 1004.8,
         "ativo": true
       }
     ]
@@ -5362,7 +5362,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 57.6,
+        "latencia_ms": 70.3,
         "ativo": true
       },
       {
@@ -5371,16 +5371,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.9,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 149.8,
+        "latencia_ms": 125.0,
         "ativo": true
       },
       {
@@ -5389,7 +5380,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.7,
+        "latencia_ms": 137.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 147.0,
         "ativo": true
       },
       {
@@ -5398,7 +5398,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 557.9,
+        "latencia_ms": 227.0,
         "ativo": true
       },
       {
@@ -5407,7 +5407,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 763.8,
+        "latencia_ms": 819.4,
         "ativo": true
       }
     ]
@@ -5424,25 +5424,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 67.0,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 143.8,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g7/PREMIERE%206%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 153.5,
+        "latencia_ms": 63.4,
         "ativo": true
       },
       {
@@ -5451,7 +5433,25 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 161.0,
+        "latencia_ms": 126.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g7/PREMIERE%206%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 137.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 142.9,
         "ativo": true
       },
       {
@@ -5460,7 +5460,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 198.5,
+        "latencia_ms": 313.3,
         "ativo": true
       },
       {
@@ -5469,7 +5469,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 652.0,
+        "latencia_ms": 438.9,
         "ativo": true
       }
     ]
@@ -5481,21 +5481,21 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%207%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 163.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g7/PREMIERE%207%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 166.8,
+        "latencia_ms": 158.6,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%207%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 160.4,
         "ativo": true
       },
       {
@@ -5504,7 +5504,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 303.7,
+        "latencia_ms": 292.4,
         "ativo": true
       },
       {
@@ -5513,7 +5513,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 418.4,
+        "latencia_ms": 678.9,
         "ativo": true
       }
     ]
@@ -5530,7 +5530,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 75.8,
+        "latencia_ms": 78.2,
         "ativo": true
       },
       {
@@ -5539,7 +5539,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 196.9,
+        "latencia_ms": 272.4,
         "ativo": true
       }
     ]
@@ -5556,7 +5556,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 63.0,
+        "latencia_ms": 71.8,
         "ativo": true
       },
       {
@@ -5565,7 +5565,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.0,
+        "latencia_ms": 154.4,
         "ativo": true
       },
       {
@@ -5574,7 +5574,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 165.9,
+        "latencia_ms": 179.3,
         "ativo": true
       },
       {
@@ -5583,7 +5583,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 254.5,
+        "latencia_ms": 238.0,
         "ativo": true
       },
       {
@@ -5592,7 +5592,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 414.0,
+        "latencia_ms": 377.7,
         "ativo": true
       }
     ]
@@ -5609,7 +5609,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 194.9,
+        "latencia_ms": 162.0,
         "ativo": true
       }
     ]
@@ -5626,7 +5626,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.6,
+        "latencia_ms": 132.3,
         "ativo": true
       }
     ]
@@ -5643,7 +5643,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.5,
+        "latencia_ms": 143.6,
         "ativo": true
       }
     ]
@@ -5660,7 +5660,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.6,
+        "latencia_ms": 159.9,
         "ativo": true
       }
     ]
@@ -5677,7 +5677,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.7,
+        "latencia_ms": 145.6,
         "ativo": true
       }
     ]
@@ -5694,7 +5694,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.6,
+        "latencia_ms": 137.7,
         "ativo": true
       }
     ]
@@ -5711,7 +5711,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 170.5,
+        "latencia_ms": 165.0,
         "ativo": true
       }
     ]
@@ -5728,7 +5728,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 62.3,
+        "latencia_ms": 68.6,
         "ativo": true
       },
       {
@@ -5737,16 +5737,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 96.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 161.5,
+        "latencia_ms": 70.7,
         "ativo": true
       },
       {
@@ -5755,7 +5746,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 175.6,
+        "latencia_ms": 142.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 144.9,
         "ativo": true
       },
       {
@@ -5764,7 +5764,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 375.6,
+        "latencia_ms": 361.3,
         "ativo": true
       }
     ]
@@ -5776,12 +5776,21 @@
     "categoria": "Esportes",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/SporTV2%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 137.1,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.3,
+        "latencia_ms": 150.2,
         "ativo": true
       },
       {
@@ -5790,25 +5799,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.6,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/SporTV2%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 161.8,
-        "ativo": true
-      },
-      {
-        "url": "https://18c304456d483981f29d036661925bf5.sv-nl-07-cloudfront-net.lat/stream/42ba9180b50db4b586f6761d0baac5e7/error.txt",
-        "nome": "HD · 1280x720",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 388.9,
+        "latencia_ms": 174.4,
         "ativo": true
       },
       {
@@ -5817,7 +5808,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 450.8,
+        "latencia_ms": 193.2,
+        "ativo": true
+      },
+      {
+        "url": "https://18c304456d483981f29d036661925bf5.sv-nl-07-cloudfront-net.lat/stream/42ba9180b50db4b586f6761d0baac5e7/error.txt",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 414.3,
         "ativo": true
       }
     ]
@@ -5834,7 +5834,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 59.1,
+        "latencia_ms": 77.0,
         "ativo": true
       },
       {
@@ -5843,7 +5843,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.5,
+        "latencia_ms": 137.7,
         "ativo": true
       },
       {
@@ -5852,7 +5852,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.1,
+        "latencia_ms": 179.4,
         "ativo": true
       },
       {
@@ -5861,7 +5861,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 180.4,
+        "latencia_ms": 228.2,
         "ativo": true
       },
       {
@@ -5870,7 +5870,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 449.3,
+        "latencia_ms": 371.1,
         "ativo": true
       }
     ]
@@ -5887,7 +5887,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.9,
+        "latencia_ms": 128.8,
         "ativo": true
       },
       {
@@ -5896,7 +5896,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.6,
+        "latencia_ms": 135.8,
         "ativo": true
       },
       {
@@ -5905,7 +5905,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.9,
+        "latencia_ms": 142.7,
         "ativo": true
       },
       {
@@ -5914,7 +5914,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 677.1,
+        "latencia_ms": 383.6,
         "ativo": true
       }
     ]
@@ -5931,7 +5931,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.4,
+        "latencia_ms": 136.0,
         "ativo": true
       }
     ]
@@ -5948,7 +5948,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.1,
+        "latencia_ms": 160.1,
         "ativo": true
       }
     ]
@@ -5965,7 +5965,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 172.5,
+        "latencia_ms": 137.9,
         "ativo": true
       }
     ]
@@ -5982,7 +5982,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 120.5,
+        "latencia_ms": 130.9,
         "ativo": true
       },
       {
@@ -5991,7 +5991,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 126.0,
+        "latencia_ms": 143.0,
         "ativo": true
       }
     ]
@@ -6008,7 +6008,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.2,
+        "latencia_ms": 129.9,
         "ativo": true
       },
       {
@@ -6017,7 +6017,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 546.5,
+        "latencia_ms": 641.7,
         "ativo": true
       }
     ]
@@ -6034,7 +6034,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 411.2,
+        "latencia_ms": 398.0,
         "ativo": true
       }
     ]
@@ -6051,7 +6051,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 386.0,
+        "latencia_ms": 682.3,
         "ativo": true
       }
     ]
@@ -6068,7 +6068,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 378.4,
+        "latencia_ms": 660.9,
         "ativo": true
       }
     ]
@@ -6085,7 +6085,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 375.8,
+        "latencia_ms": 383.5,
         "ativo": true
       }
     ]
@@ -6102,7 +6102,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 397.6,
+        "latencia_ms": 423.3,
         "ativo": true
       }
     ]
@@ -6119,7 +6119,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.0,
+        "latencia_ms": 174.2,
         "ativo": true
       }
     ]
@@ -6136,7 +6136,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.1,
+        "latencia_ms": 140.1,
         "ativo": true
       }
     ]
@@ -6153,7 +6153,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.6,
+        "latencia_ms": 129.8,
         "ativo": true
       }
     ]
@@ -6170,7 +6170,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.6,
+        "latencia_ms": 130.9,
         "ativo": true
       }
     ]
@@ -6187,7 +6187,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.0,
+        "latencia_ms": 156.6,
         "ativo": true
       }
     ]
@@ -6204,7 +6204,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 142.0,
+        "latencia_ms": 139.7,
         "ativo": true
       }
     ]
@@ -6221,7 +6221,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.2,
+        "latencia_ms": 138.8,
         "ativo": true
       }
     ]
@@ -6233,30 +6233,21 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g7/COMBATE%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 134.2,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 135.8,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.9,
+        "latencia_ms": 130.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g7/COMBATE%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 141.8,
         "ativo": true
       },
       {
@@ -6265,7 +6256,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.8,
+        "latencia_ms": 144.5,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 144.9,
         "ativo": true
       },
       {
@@ -6274,7 +6274,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 462.5,
+        "latencia_ms": 732.0,
         "ativo": true
       }
     ]
@@ -6291,7 +6291,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 84.6,
+        "latencia_ms": 106.6,
         "ativo": true
       },
       {
@@ -6300,7 +6300,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 458.7,
+        "latencia_ms": 456.3,
         "ativo": true
       }
     ]
@@ -6317,7 +6317,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 84.7,
+        "latencia_ms": 66.0,
         "ativo": true
       }
     ]
@@ -6334,7 +6334,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 458.3,
+        "latencia_ms": 448.6,
         "ativo": true
       }
     ]
@@ -6351,7 +6351,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 461.8,
+        "latencia_ms": 455.9,
         "ativo": true
       }
     ]
@@ -6368,7 +6368,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 735.5,
+        "latencia_ms": 707.5,
         "ativo": true
       }
     ]
@@ -6385,7 +6385,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 775.1,
+        "latencia_ms": 419.5,
         "ativo": true
       }
     ]
@@ -6402,7 +6402,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 721.1,
+        "latencia_ms": 719.8,
         "ativo": true
       }
     ]
@@ -6419,7 +6419,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 250.7,
+        "latencia_ms": 286.1,
         "ativo": true
       }
     ]
@@ -6436,7 +6436,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 264.2,
+        "latencia_ms": 297.8,
         "ativo": true
       }
     ]
@@ -6453,7 +6453,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 254.0,
+        "latencia_ms": 295.9,
         "ativo": true
       }
     ]
@@ -6470,7 +6470,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 238.7,
+        "latencia_ms": 275.6,
         "ativo": true
       },
       {
@@ -6479,7 +6479,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 520.7,
+        "latencia_ms": 649.0,
         "ativo": true
       }
     ]
@@ -6496,7 +6496,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 526.8,
+        "latencia_ms": 675.3,
         "ativo": true
       }
     ]
@@ -6513,7 +6513,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 805.4,
+        "latencia_ms": 675.0,
         "ativo": true
       }
     ]
@@ -6530,7 +6530,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 517.3,
+        "latencia_ms": 659.2,
         "ativo": true
       }
     ]
@@ -6547,7 +6547,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.8,
+        "latencia_ms": 124.4,
         "ativo": true
       },
       {
@@ -6556,7 +6556,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 160.6,
+        "latencia_ms": 137.8,
         "ativo": true
       },
       {
@@ -6565,7 +6565,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 173.4,
+        "latencia_ms": 147.9,
         "ativo": true
       },
       {
@@ -6574,7 +6574,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 357.1,
+        "latencia_ms": 360.1,
         "ativo": true
       }
     ]
@@ -6591,7 +6591,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.4,
+        "latencia_ms": 125.1,
         "ativo": true
       },
       {
@@ -6600,7 +6600,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 392.0,
+        "latencia_ms": 369.3,
         "ativo": true
       }
     ]
@@ -6612,21 +6612,21 @@
     "categoria": "Infantil",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 137.6,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 147.0,
+        "latencia_ms": 116.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 133.2,
         "ativo": true
       },
       {
@@ -6635,7 +6635,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 155.8,
+        "latencia_ms": 136.6,
         "ativo": true
       },
       {
@@ -6644,7 +6644,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 160.9,
+        "latencia_ms": 154.3,
         "ativo": true
       },
       {
@@ -6653,7 +6653,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 383.3,
+        "latencia_ms": 660.8,
         "ativo": true
       },
       {
@@ -6662,7 +6662,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 633.6,
+        "latencia_ms": 704.4,
         "ativo": true
       }
     ]
@@ -6679,7 +6679,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.7,
+        "latencia_ms": 144.0,
         "ativo": true
       }
     ]
@@ -6696,7 +6696,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 155.4,
+        "latencia_ms": 150.5,
         "ativo": true
       }
     ]
@@ -6713,7 +6713,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.2,
+        "latencia_ms": 169.4,
         "ativo": true
       },
       {
@@ -6722,7 +6722,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 290.6,
+        "latencia_ms": 318.0,
         "ativo": true
       }
     ]
@@ -6734,21 +6734,21 @@
     "categoria": "Infantil",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/GLOOB%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 154.4,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/GLOOB%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.3,
+        "latencia_ms": 125.0,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/GLOOB%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 162.8,
         "ativo": true
       },
       {
@@ -6757,7 +6757,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 384.8,
+        "latencia_ms": 650.7,
         "ativo": true
       }
     ]
@@ -6769,21 +6769,21 @@
     "categoria": "Infantil",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/GLOOBINHO%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 145.6,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g8/GLOOBINHO%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.3,
+        "latencia_ms": 152.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/GLOOBINHO%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 157.9,
         "ativo": true
       }
     ]
@@ -6795,21 +6795,21 @@
     "categoria": "Infantil",
     "fontes": [
       {
-        "url": "https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 495.1,
-        "ativo": true
-      },
-      {
         "url": "https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1039.0,
+        "latencia_ms": 937.1,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 2845.0,
         "ativo": true
       }
     ]
@@ -6826,7 +6826,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 452.4,
+        "latencia_ms": 683.8,
         "ativo": true
       }
     ]
@@ -6843,7 +6843,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 293.8,
+        "latencia_ms": 258.5,
         "ativo": true
       }
     ]
@@ -6860,7 +6860,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 72.8,
+        "latencia_ms": 83.8,
         "ativo": true
       },
       {
@@ -6869,7 +6869,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 132.5,
+        "latencia_ms": 123.8,
         "ativo": true
       },
       {
@@ -6878,7 +6878,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 894.2,
+        "latencia_ms": 829.9,
         "ativo": true
       }
     ]
@@ -6895,7 +6895,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.4,
+        "latencia_ms": 157.6,
         "ativo": true
       },
       {
@@ -6904,7 +6904,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 888.2,
+        "latencia_ms": 804.9,
         "ativo": true
       }
     ]
@@ -6916,21 +6916,21 @@
     "categoria": "Documentários",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/A%26E%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 131.0,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/A%26E%2B%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 135.7,
+        "latencia_ms": 137.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/A%26E%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 189.6,
         "ativo": true
       },
       {
@@ -6939,7 +6939,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 725.0,
+        "latencia_ms": 689.3,
         "ativo": true
       }
     ]
@@ -6956,7 +6956,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.8,
+        "latencia_ms": 137.9,
         "ativo": true
       },
       {
@@ -6965,7 +6965,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 421.8,
+        "latencia_ms": 419.0,
         "ativo": true
       }
     ]
@@ -6982,7 +6982,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 136.4,
+        "latencia_ms": 149.5,
         "ativo": true
       },
       {
@@ -6991,7 +6991,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 715.3,
+        "latencia_ms": 709.1,
         "ativo": true
       }
     ]
@@ -7008,7 +7008,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.0,
+        "latencia_ms": 153.7,
         "ativo": true
       },
       {
@@ -7017,7 +7017,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 399.7,
+        "latencia_ms": 403.3,
         "ativo": true
       }
     ]
@@ -7034,7 +7034,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 140.2,
+        "latencia_ms": 158.1,
         "ativo": true
       },
       {
@@ -7043,7 +7043,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 406.5,
+        "latencia_ms": 398.9,
         "ativo": true
       },
       {
@@ -7052,7 +7052,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 1029.2,
+        "latencia_ms": 894.5,
         "ativo": true
       }
     ]
@@ -7069,7 +7069,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.0,
+        "latencia_ms": 123.0,
         "ativo": true
       },
       {
@@ -7078,7 +7078,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 367.7,
+        "latencia_ms": 399.1,
         "ativo": true
       }
     ]
@@ -7095,7 +7095,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.7,
+        "latencia_ms": 131.2,
         "ativo": true
       },
       {
@@ -7104,7 +7104,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 422.0,
+        "latencia_ms": 376.6,
         "ativo": true
       },
       {
@@ -7113,7 +7113,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 2031.5,
+        "latencia_ms": 878.2,
         "ativo": true
       }
     ]
@@ -7130,7 +7130,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 113.5,
+        "latencia_ms": 112.8,
         "ativo": true
       },
       {
@@ -7139,16 +7139,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 122.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 136.5,
+        "latencia_ms": 131.2,
         "ativo": true
       },
       {
@@ -7157,7 +7148,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.9,
+        "latencia_ms": 143.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 160.4,
         "ativo": true
       },
       {
@@ -7166,7 +7166,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 380.7,
+        "latencia_ms": 690.9,
         "ativo": true
       },
       {
@@ -7175,7 +7175,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 977.1,
+        "latencia_ms": 816.3,
         "ativo": true
       }
     ]
@@ -7192,7 +7192,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.2,
+        "latencia_ms": 144.7,
         "ativo": true
       },
       {
@@ -7201,16 +7201,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 424.1,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 652.9,
+        "latencia_ms": 426.0,
         "ativo": true
       },
       {
@@ -7219,7 +7210,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 939.8,
+        "latencia_ms": 759.0,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 3078.5,
         "ativo": true
       }
     ]
@@ -7236,7 +7236,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 415.3,
+        "latencia_ms": 660.0,
         "ativo": true
       },
       {
@@ -7245,7 +7245,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 591.4,
+        "latencia_ms": 2319.0,
         "ativo": true
       }
     ]
@@ -7262,16 +7262,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 63.4,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 149.3,
+        "latencia_ms": 71.7,
         "ativo": true
       },
       {
@@ -7280,7 +7271,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 173.2,
+        "latencia_ms": 133.3,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 154.7,
         "ativo": true
       },
       {
@@ -7289,7 +7289,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 411.2,
+        "latencia_ms": 378.8,
         "ativo": true
       },
       {
@@ -7298,7 +7298,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 509.8,
+        "latencia_ms": 696.6,
         "ativo": true
       }
     ]
@@ -7315,7 +7315,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.1,
+        "latencia_ms": 119.8,
         "ativo": true
       },
       {
@@ -7324,7 +7324,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.4,
+        "latencia_ms": 134.2,
         "ativo": true
       },
       {
@@ -7333,7 +7333,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.2,
+        "latencia_ms": 147.9,
         "ativo": true
       },
       {
@@ -7342,7 +7342,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 430.3,
+        "latencia_ms": 402.6,
         "ativo": true
       }
     ]
@@ -7359,16 +7359,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 73.0,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 132.2,
+        "latencia_ms": 69.0,
         "ativo": true
       },
       {
@@ -7377,7 +7368,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.6,
+        "latencia_ms": 125.9,
         "ativo": true
       },
       {
@@ -7386,7 +7377,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.5,
+        "latencia_ms": 136.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 148.3,
         "ativo": true
       },
       {
@@ -7395,7 +7395,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 376.9,
+        "latencia_ms": 452.3,
         "ativo": true
       },
       {
@@ -7404,7 +7404,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 925.9,
+        "latencia_ms": 899.6,
         "ativo": true
       }
     ]
@@ -7421,7 +7421,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.7,
+        "latencia_ms": 143.0,
         "ativo": true
       }
     ]
@@ -7438,7 +7438,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.7,
+        "latencia_ms": 147.5,
         "ativo": true
       }
     ]
@@ -7450,21 +7450,21 @@
     "categoria": "Notícias",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 137.9,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/CNBC%20Brasil%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.1,
+        "latencia_ms": 137.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 142.0,
         "ativo": true
       }
     ]
@@ -7481,7 +7481,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 148.0,
+        "latencia_ms": 142.8,
         "ativo": true
       },
       {
@@ -7490,7 +7490,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 156.3,
+        "latencia_ms": 145.9,
         "ativo": true
       },
       {
@@ -7499,7 +7499,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 394.0,
+        "latencia_ms": 708.8,
         "ativo": true
       }
     ]
@@ -7516,7 +7516,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.9,
+        "latencia_ms": 133.9,
         "ativo": true
       }
     ]
@@ -7533,7 +7533,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 863.7,
+        "latencia_ms": 841.9,
         "ativo": true
       }
     ]
@@ -7550,7 +7550,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 130.9,
+        "latencia_ms": 137.9,
         "ativo": true
       },
       {
@@ -7559,7 +7559,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.1,
+        "latencia_ms": 156.5,
         "ativo": true
       },
       {
@@ -7568,7 +7568,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.0,
+        "latencia_ms": 161.6,
         "ativo": true
       },
       {
@@ -7577,7 +7577,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 165.0,
+        "latencia_ms": 176.6,
         "ativo": true
       },
       {
@@ -7586,7 +7586,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 217.9,
+        "latencia_ms": 204.5,
         "ativo": true
       },
       {
@@ -7595,7 +7595,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 666.7,
+        "latencia_ms": 358.5,
         "ativo": true
       }
     ]
@@ -7612,7 +7612,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 76.6,
+        "latencia_ms": 54.8,
         "ativo": true
       },
       {
@@ -7621,7 +7621,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.5,
+        "latencia_ms": 116.2,
         "ativo": true
       },
       {
@@ -7630,7 +7630,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 522.4,
+        "latencia_ms": 206.7,
         "ativo": true
       }
     ]
@@ -7647,7 +7647,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.1,
+        "latencia_ms": 143.5,
         "ativo": true
       }
     ]
@@ -7659,12 +7659,12 @@
     "categoria": "Notícias",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Record%20News%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g1/Record%20News%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.8,
+        "latencia_ms": 125.9,
         "ativo": true
       },
       {
@@ -7673,16 +7673,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.2,
+        "latencia_ms": 128.9,
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g1/Record%20News%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/Record%20News%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 166.2,
+        "latencia_ms": 149.5,
         "ativo": true
       },
       {
@@ -7691,7 +7691,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 217.5,
+        "latencia_ms": 245.6,
         "ativo": true
       },
       {
@@ -7700,7 +7700,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 392.5,
+        "latencia_ms": 661.0,
         "ativo": true
       }
     ]
@@ -7712,48 +7712,12 @@
     "categoria": "Notícias",
     "fontes": [
       {
-        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 121.3,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.0,
-        "ativo": true
-      },
-      {
-        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 136.3,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 141.9,
-        "ativo": true
-      },
-      {
-        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 143.1,
+        "latencia_ms": 132.7,
         "ativo": true
       },
       {
@@ -7762,7 +7726,43 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.0,
+        "latencia_ms": 142.7,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 149.3,
+        "ativo": true
+      },
+      {
+        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 165.0,
+        "ativo": true
+      },
+      {
+        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 169.5,
+        "ativo": true
+      },
+      {
+        "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 171.4,
         "ativo": true
       },
       {
@@ -7771,7 +7771,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 348.8,
+        "latencia_ms": 248.1,
         "ativo": true
       },
       {
@@ -7780,7 +7780,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 262.7,
+        "latencia_ms": 123.9,
         "ativo": true
       }
     ]
@@ -7797,7 +7797,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 913.4,
+        "latencia_ms": 644.9,
         "ativo": true
       }
     ]
@@ -7814,7 +7814,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 158.1,
+        "latencia_ms": 152.9,
         "ativo": true
       },
       {
@@ -7823,7 +7823,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.0,
+        "latencia_ms": 154.3,
         "ativo": true
       }
     ]
@@ -7840,7 +7840,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 131.0,
+        "latencia_ms": 131.5,
         "ativo": true
       }
     ]
@@ -7857,7 +7857,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 131.2,
+        "latencia_ms": 137.4,
         "ativo": true
       },
       {
@@ -7866,7 +7866,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.6,
+        "latencia_ms": 144.0,
         "ativo": true
       }
     ]
@@ -7883,7 +7883,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 180.0,
+        "latencia_ms": 144.3,
         "ativo": true
       },
       {
@@ -7892,7 +7892,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 192.9,
+        "latencia_ms": 148.9,
         "ativo": true
       },
       {
@@ -7901,7 +7901,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 300.2,
+        "latencia_ms": 297.6,
         "ativo": true
       },
       {
@@ -7910,7 +7910,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 667.6,
+        "latencia_ms": 653.1,
         "ativo": true
       }
     ]
@@ -7927,16 +7927,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 128.8,
-        "ativo": true
-      },
-      {
-        "url": "https://eitvplay.appmembers.com.br/event139/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-        "nome": "HD · 1280x720",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 693.1,
+        "latencia_ms": 143.4,
         "ativo": true
       },
       {
@@ -7945,7 +7936,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 753.8,
+        "latencia_ms": 644.7,
+        "ativo": true
+      },
+      {
+        "url": "https://eitvplay.appmembers.com.br/event139/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 1096.8,
         "ativo": true
       },
       {
@@ -7954,7 +7954,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 659.9,
+        "latencia_ms": 631.3,
         "ativo": true
       }
     ]
@@ -7971,7 +7971,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.8,
+        "latencia_ms": 144.9,
         "ativo": true
       },
       {
@@ -7980,7 +7980,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 374.1,
+        "latencia_ms": 376.8,
         "ativo": true
       }
     ]
@@ -7997,7 +7997,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 126.0,
+        "latencia_ms": 132.7,
         "ativo": true
       },
       {
@@ -8006,7 +8006,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 128.3,
+        "latencia_ms": 143.8,
         "ativo": true
       }
     ]
@@ -8023,7 +8023,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.2,
+        "latencia_ms": 133.6,
         "ativo": true
       },
       {
@@ -8032,7 +8032,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.4,
+        "latencia_ms": 137.7,
         "ativo": true
       },
       {
@@ -8041,7 +8041,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 630.6,
+        "latencia_ms": 969.7,
         "ativo": true
       }
     ]
@@ -8058,7 +8058,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.8,
+        "latencia_ms": 125.7,
         "ativo": true
       },
       {
@@ -8067,7 +8067,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.8,
+        "latencia_ms": 143.4,
         "ativo": true
       },
       {
@@ -8076,7 +8076,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 394.7,
+        "latencia_ms": 378.6,
         "ativo": true
       },
       {
@@ -8085,7 +8085,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 660.3,
+        "latencia_ms": 928.7,
         "ativo": true
       }
     ]
@@ -8102,7 +8102,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.8,
+        "latencia_ms": 130.9,
         "ativo": true
       },
       {
@@ -8111,7 +8111,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.1,
+        "latencia_ms": 134.2,
         "ativo": true
       },
       {
@@ -8120,7 +8120,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 630.7,
+        "latencia_ms": 635.4,
         "ativo": true
       }
     ]
@@ -8132,21 +8132,21 @@
     "categoria": "Músicas",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 128.0,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g3/MULTISHOW%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 141.1,
+        "latencia_ms": 124.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 126.7,
         "ativo": true
       },
       {
@@ -8155,7 +8155,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 152.8,
+        "latencia_ms": 135.0,
         "ativo": true
       },
       {
@@ -8164,7 +8164,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 154.5,
+        "latencia_ms": 136.9,
         "ativo": true
       },
       {
@@ -8173,7 +8173,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 404.6,
+        "latencia_ms": 627.9,
         "ativo": true
       }
     ]
@@ -8190,7 +8190,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 78.4,
+        "latencia_ms": 83.0,
         "ativo": true
       }
     ]
@@ -8207,7 +8207,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 703.3,
+        "latencia_ms": 647.9,
         "ativo": true
       }
     ]
@@ -8219,21 +8219,21 @@
     "categoria": "Variedades",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 161.5,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 162.9,
+        "latencia_ms": 138.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 142.9,
         "ativo": true
       },
       {
@@ -8242,7 +8242,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 388.6,
+        "latencia_ms": 686.1,
         "ativo": true
       }
     ]
@@ -8259,7 +8259,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 143.5,
+        "latencia_ms": 152.7,
         "ativo": true
       },
       {
@@ -8268,7 +8268,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 165.2,
+        "latencia_ms": 155.4,
         "ativo": true
       }
     ]
@@ -8285,16 +8285,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.9,
-        "ativo": true
-      },
-      {
-        "url": "https://grupoa.satlabscloud.com.br/ARTE_1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 642.9,
+        "latencia_ms": 142.4,
         "ativo": true
       },
       {
@@ -8303,7 +8294,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 700.1,
+        "latencia_ms": 684.0,
+        "ativo": true
+      },
+      {
+        "url": "https://grupoa.satlabscloud.com.br/ARTE_1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 2136.4,
         "ativo": true
       }
     ]
@@ -8320,7 +8320,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 150.6,
+        "latencia_ms": 150.7,
         "ativo": true
       }
     ]
@@ -8337,7 +8337,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 144.1,
+        "latencia_ms": 151.4,
         "ativo": true
       },
       {
@@ -8346,7 +8346,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 302.9,
+        "latencia_ms": 296.2,
         "ativo": true
       }
     ]
@@ -8363,7 +8363,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 886.0,
+        "latencia_ms": 906.8,
         "ativo": true
       }
     ]
@@ -8380,7 +8380,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 64.5,
+        "latencia_ms": 78.9,
         "ativo": true
       }
     ]
@@ -8392,21 +8392,21 @@
     "categoria": "Variedades",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/E!%20TV/index.m3u8",
-        "nome": "HD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 152.5,
-        "ativo": true
-      },
-      {
         "url": "https://live.lixe.net/hls/g5/E%21%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.2,
+        "latencia_ms": 143.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/E!%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 152.3,
         "ativo": true
       }
     ]
@@ -8423,7 +8423,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 133.6,
+        "latencia_ms": 142.4,
         "ativo": true
       },
       {
@@ -8432,7 +8432,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.8,
+        "latencia_ms": 142.8,
         "ativo": true
       },
       {
@@ -8441,7 +8441,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 775.4,
+        "latencia_ms": 789.4,
         "ativo": true
       }
     ]
@@ -8458,7 +8458,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 114.6,
+        "latencia_ms": 128.7,
         "ativo": true
       },
       {
@@ -8467,7 +8467,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.4,
+        "latencia_ms": 135.3,
         "ativo": true
       },
       {
@@ -8476,7 +8476,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 693.5,
+        "latencia_ms": 642.9,
         "ativo": true
       },
       {
@@ -8485,7 +8485,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 733.1,
+        "latencia_ms": 724.3,
         "ativo": true
       }
     ]
@@ -8502,16 +8502,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 128.5,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 140.9,
+        "latencia_ms": 130.9,
         "ativo": true
       },
       {
@@ -8520,7 +8511,16 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 146.8,
+        "latencia_ms": 132.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 146.3,
         "ativo": true
       },
       {
@@ -8529,7 +8529,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 364.8,
+        "latencia_ms": 340.3,
         "ativo": true
       },
       {
@@ -8538,7 +8538,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 370.3,
+        "latencia_ms": 390.7,
         "ativo": true
       }
     ]
@@ -8555,7 +8555,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 67.0,
+        "latencia_ms": 69.5,
         "ativo": true
       },
       {
@@ -8564,7 +8564,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.7,
+        "latencia_ms": 148.1,
         "ativo": true
       },
       {
@@ -8573,7 +8573,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 358.7,
+        "latencia_ms": 421.8,
         "ativo": true
       },
       {
@@ -8582,7 +8582,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 671.9,
+        "latencia_ms": 1023.2,
         "ativo": true
       }
     ]
@@ -8599,7 +8599,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 149.6,
+        "latencia_ms": 132.6,
         "ativo": true
       },
       {
@@ -8608,7 +8608,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 151.4,
+        "latencia_ms": 133.2,
         "ativo": true
       }
     ]
@@ -8625,7 +8625,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 73.1,
+        "latencia_ms": 61.7,
         "ativo": true
       }
     ]
@@ -8642,7 +8642,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 153.6,
+        "latencia_ms": 167.4,
         "ativo": true
       }
     ]
@@ -8659,7 +8659,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.4,
+        "latencia_ms": 123.1,
         "ativo": true
       },
       {
@@ -8668,7 +8668,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.5,
+        "latencia_ms": 128.1,
         "ativo": true
       },
       {
@@ -8677,7 +8677,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 569.3,
+        "latencia_ms": 2777.6,
         "ativo": true
       }
     ]
@@ -8694,7 +8694,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.3,
+        "latencia_ms": 138.2,
         "ativo": true
       }
     ]
@@ -8706,12 +8706,21 @@
     "categoria": "Variedades",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 134.0,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 137.7,
+        "latencia_ms": 139.5,
         "ativo": true
       },
       {
@@ -8720,16 +8729,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 139.5,
-        "ativo": true
-      },
-      {
-        "url": "https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "",
-        "chave": "",
-        "latencia_ms": 152.0,
+        "latencia_ms": 142.5,
         "ativo": true
       },
       {
@@ -8738,7 +8738,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 516.3,
+        "latencia_ms": 368.8,
         "ativo": true
       },
       {
@@ -8747,7 +8747,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 673.2,
+        "latencia_ms": 858.7,
         "ativo": true
       }
     ]
@@ -8764,7 +8764,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 134.2,
+        "latencia_ms": 136.7,
         "ativo": true
       },
       {
@@ -8773,7 +8773,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 145.6,
+        "latencia_ms": 149.1,
         "ativo": true
       }
     ]
@@ -8790,7 +8790,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 159.4,
+        "latencia_ms": 151.3,
         "ativo": true
       }
     ]
@@ -8807,7 +8807,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 129.3,
+        "latencia_ms": 173.9,
         "ativo": true
       }
     ]
