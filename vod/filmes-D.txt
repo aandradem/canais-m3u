@@ -86,6 +86,7 @@ Danger on Party Island	dub=18:1262914	leg=18:1262914.mp4?lang=leg
 Dangerous (2022)	leg=20:154749
 Dangerous Snow Day	leg=18:914827.mp4?lang=leg
 Daniel e a Fornalha Ardente	dub=18:1706702
+Daniel e a Fornalha Ardente (2026)	dub=20:310515
 Daniel Isn't Real	dub=18:537788
 Daniel na Cova dos Leões	dub=18:152801
 Daniela Forever	dub=18:1084440,22:404289,22:404287,26:404289,26:404287,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806394.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806419.mp4	leg=18:1084440.mp4?lang=leg,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788028.mp4
@@ -876,6 +877,7 @@ Dia dos Mortos (2017)	dub=18:485415,20:152899
 Dia dos Namorados Macabro (2009)	dub=18:14435,20:152900,22:95909,26:95909,32:48526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783753.mp4
 Dia e Noite	dub=18:40619,22:333264,26:333264,32:9272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774261.mp4
 Dia Ruim	dub=18:1515392
+Dia Ruim (2026)	dub=20:310503
 Dia Sem Fim	dub=18:459073
 Diablo	dub=22:328509,22:45087,26:328509,26:45087,32:3282,32:70099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803574.mp4	leg=32:70099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788231.mp4
 Diablo (2016)	dub=18:362703

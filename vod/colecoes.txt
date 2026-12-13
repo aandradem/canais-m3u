@@ -11867,7 +11867,6 @@ f	Tudo de Novo, Mais Uma Vez (2023)	viagemtempo
 f	Tudo e Todas as Coisas (2017)	warner,livros
 f	Tudo em Familia (2005)	natal
 f	Tudo em Família	natal
-f	Tudo em Família (2024)	natal
 f	Tudo em Todo o Lugar ao Mesmo Tempo (2022)	a24,artesmarciais,lgbt
 f	Tudo ou Nada	policiais,lgbt
 f	Tudo ou Nada (2021)	policiais,lgbt
@@ -16146,6 +16145,7 @@ s	I Am Not Okay with This	netflix,superherois,quadrinhos,escola
 s	I Am the Night	fatosreais,serialkiller
 s	I Can Hear Your Voice	remakes
 s	I Have a Crush at Work	quadrinhos
+s	I Hear The Sunspot	quadrinhos
 s	I Know This Much Is True	hbo
 s	I Love LA	hbo
 s	I Love Paraisópolis	globoplay
@@ -19189,6 +19189,7 @@ s	Snack Basue	quadrinhos
 s	Sneakerheads	netflix
 s	Sneaky Pete	prime,assalto
 s	Snoopy e Sua Turma	superherois,quadrinhos
+s	Snoopy e sua turma	superherois,quadrinhos
 s	Snow White with the Red Hair	warner,quadrinhos
 s	Snowdrop	anos80
 s	Snowfall	fx,mafia,anos80
@@ -20374,6 +20375,7 @@ s	Wild Wild Country	netflix,truecrime,policiais
 s	Wilfred	fx
 s	Will Trent: Agente Especial	policiais
 s	Willow	disneyplus,lucasfilm
+s	Wintertime	mafia
 s	Wise Man&#039;s Grandchild	bruxaria,demonios,escola
 s	Wishing Upon the Shooting Stars	livros,lgbt
 s	Wisting	livros,serialkiller

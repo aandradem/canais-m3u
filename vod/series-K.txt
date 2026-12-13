@@ -40,7 +40,7 @@ Kamen Rider Fourze		0	17
 Kamen Rider Gavv		0	49
 KAMEN RIDER GEATS		0	49
 Kamen Rider Gotchard		0	50
-Kamen Rider MY-TH	2026	0	4
+Kamen Rider MY-TH	2026	0	6
 Kamen Rider Zero-One		0	46
 Kamen Rider ZEZTZ		0	49
 Kami Kuzu Idol		0	10

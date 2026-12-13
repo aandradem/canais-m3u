@@ -538,6 +538,7 @@ Virgin Forest	leg=18:985932.mp4?lang=leg
 Virgin Punk: Clockwork Girl	dub=18:1360829
 Virgínia e Adelaide (2025)	dub=18:1212113,20:274369,22:347363,22:347362,26:347363,26:347362,32:39599,32:95601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781528.mp4	leg=32:95601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793703.mp4
 Virtuosas	dub=18:1419806
+Virtuosas (2026)	dub=20:310512
 VIRUNGA (2014)	dub=18:263614
 Vírus	dub=32:33210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780321.mp4	leg=32:306412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799321.mp4
 Vírus [25769]	dub=18:25769,22:383385,22:383384,26:383385,26:383384,32:33210,32:306412

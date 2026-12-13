@@ -360,7 +360,7 @@ Horimiya: Piece	2023	3	13
 Horimiya: The Missing Pieces	2023	3	13
 Horóscopo do Amor		3	10
 Horóscopo do Amor	2022	3	7
-HORROR COLLECTOR		3	9
+HORROR COLLECTOR		3	10
 Hospital Marginal		3	11
 Hospital New Amsterdam		3	89
 Hospital Playlist		3	24

@@ -412,6 +412,7 @@ Natal na Realeza (2014)	dub=18:299582,20:71621,22:33391,26:33391,32:40018,http:/
 Natal nas Montanhas Rochosas	dub=18:491761,22:141550,26:141550,32:40023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781556.mp4
 Natal Negro	dub=18:9656
 Natal no Alasca	dub=22:406957,22:406954,26:406957,26:406954
+Natal no Chalé	dub=18:1173912
 Natal no Cine Drive-In (2022)	dub=18:1026941,20:209226,22:230298,22:230275,26:230298,26:230275,32:40027,32:80141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781590.mp4	leg=32:80141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790412.mp4
 Natal no Hotel Plaza	dub=18:630916,22:141427,22:140791,26:141427,26:140791,32:40032,32:80112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781608.mp4	leg=32:80112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790679.mp4
 Natal no Interior	dub=18:971503,22:230290,22:230280,26:230290,26:230280,32:40036,32:80102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781635.mp4	leg=32:80102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790612.mp4
@@ -761,6 +762,7 @@ Noelle (2019)	dub=20:40737
 Nóis por Nóis (2018)	dub=18:498989,20:283663,22:341798,26:341798,32:38694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781241.mp4
 Noitários de Arrepiar (2021)	dub=18:739990,20:64813.mkv,22:128629,22:128617,26:128629,26:128617,32:57206,32:34253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785369.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780686.mp4	leg=32:80507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790460.mp4
 Noitários de Arrepiar 4K	dub=22:190985,26:190985,32:57206
+Noite Ainda Mais Infeliz	dub=18:1078446
 NOITE ARDENTE, NO MEU ABRACO	dub=32:301539,32:302013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797707.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797796.mp4
 Noite Brutal (2026)	dub=18:1453407,20:308736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802559.mp4
 Noite Brutal 4K	dub=22:401234,26:401234

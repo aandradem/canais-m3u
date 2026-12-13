@@ -1092,6 +1092,7 @@ Sing 2 (2021)	dub=18:438695,20:113102,22:150717,22:150702,26:150717,26:150702,32
 Sing A Um Passo da Fama	dub=22:403837,22:403836,26:403837,26:403836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805990.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805971.mp4
 Sing Geetham	dub=22:389875,26:389875,32:310629	leg=32:310629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800741.mp4
 Sing: Holiday Dance-Off	dub=18:1866031
+Sing: Holiday Dance-Off (2026)	dub=20:310511
 Sing - Quem Canta Seus Males Espanta (2016)	dub=18:335797,20:2874,22:20449,26:20449,32:11278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774844.mp4
 Sing Sing	dub=22:317312,22:317311,26:317312,26:317311,32:58517,32:31654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785728.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779788.mp4	leg=32:89589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792848.mp4
 Sing Sing (2024)	dub=20:258512	leg=20:261393

@@ -1954,6 +1954,7 @@ Corrective Measures – Fuga da Prisão LEG (2022)	leg=20:145942
 Corredeira da Morte	dub=18:110570
 Corredor Assombrado	dub=22:22011,26:22011,32:48346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783502.mp4
 Corredora: A Rena que Mudou o Natal	dub=18:1817736
+Corredora: A Rena que Mudou o Natal (2026)	dub=20:310508
 Correndo Atrás	dub=18:499230,22:134039,26:134039,32:14153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775469.mp4
 Correndo Atrás de um Pai (2017)	dub=18:354861,20:2556,22:20566,26:20566,32:14149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775457.mp4
 Correndo Contra o Tempo (2019)	dub=18:539651,20:40647

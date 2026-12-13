@@ -1486,6 +1486,7 @@ Transação Perigosa	dub=22:282127,22:282126,26:282127,26:282126,32:7669,32:9256
 Transação Perigosa 2 (2025)	dub=18:1149167,20:309832,22:405164,22:405163,26:405164,26:405163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807025.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807116.mp4	leg=18:1149167.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807019.mp4
 Transação Perigosa (2024)	dub=20:247365
 Transação Perigosa 3	dub=18:1458215
+Transação Perigosa 3 (2026)	dub=20:310513
 Transamazonia	dub=32:39400,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781541.mp4
 Transamazonia [646980]	dub=18:646980,22:262186,26:262186,32:39400
 Transamérica	dub=18:546

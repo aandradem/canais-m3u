@@ -675,6 +675,7 @@ A Caixa de Pandora	f	A
 A Caixa de Pandora (1999)	f	A
 A Caixa de Pandora (2020)	f	A
 A Caixa do Demônio	f	A
+A Caixa do Demônio (2026)	f	A
 A Caixa dos Prazeres	f	A
 A Caminho De Casa	f	A
 A Caminho De Casa (2019)	f	A
@@ -6675,6 +6676,7 @@ Bolsista de Ouro Tudo é Negócio Menos a Beleza Dublado	f	B
 Bolsista de Ouro: Tudo é Negócio, Menos a Beleza	f	B
 Bolt - Supercão (2008)	f	B
 Bolão da Firma	f	B
+Bolão da Firma (2026)	f	B
 Bom Caminho	f	B
 Bom Comportamento (2017)	f	B
 Bom Dia Sem Companhia (2023)	f	B
@@ -8720,6 +8722,7 @@ Corrective Measures – Fuga da Prisão LEG (2022)	f	C
 Corredeira da Morte	f	C
 Corredor Assombrado	f	C
 Corredora: A Rena que Mudou o Natal	f	C
+Corredora: A Rena que Mudou o Natal (2026)	f	C
 Correndo Atrás	f	C
 Correndo Atrás de um Pai (2017)	f	C
 Correndo Contra o Tempo (2019)	f	C
@@ -9267,6 +9270,7 @@ Dangerous (2022)	f	D
 Dangerous Snow Day	f	D
 Daniel Isn't Real	f	D
 Daniel e a Fornalha Ardente	f	D
+Daniel e a Fornalha Ardente (2026)	f	D
 Daniel na Cova dos Leões	f	D
 Daniela Forever	f	D
 Danificado (2024)	f	D
@@ -9926,6 +9930,7 @@ Dhurandhar A Vinganca (2026)	f	D
 Dia D (2026)	f	D
 Dia Dos Mortos	f	D
 Dia Ruim	f	D
+Dia Ruim (2026)	f	D
 Dia Sem Fim	f	D
 Dia da Mentira	f	D
 Dia da Namorada	f	D
@@ -11029,6 +11034,7 @@ Em Nome da Honra (2023)	f	E
 Em Nome da Lei	f	E
 Em Nome de Deus	f	E
 Em Nome de Outro	f	E
+Em Nome de Outro (2026)	f	E
 Em Nome do Mal	f	E
 Em Nome do Pai	f	E
 Em Nome do Pai (1993)	f	E
@@ -14780,6 +14786,7 @@ Jay Kelly (2025)	f	J
 Je Suis Karl (2021)	f	J
 Jean Valjean	f	J
 Jean-Michel Basquiat	f	J
+Jean-Michel Basquiat (2026)	f	J
 Jeca Contra o Capeta (1976)	f	J
 Jeca Tatu (1960)	f	J
 Jeca e Seu Filho Preto (1978)	f	J
@@ -15425,6 +15432,7 @@ Kiss the Cook (2021)	f	K
 Kissufim	f	K
 Kite	f	K
 Klara e o Sol	f	K
+Klara e o Sol (2026)	f	K
 Klaus (2019)	f	K
 Klondike - A Guerra na Ucrânia	f	K
 Kneecap: Música e Liberdade (2024)	f	K
@@ -18749,6 +18757,7 @@ Natal na Fazenda	f	N
 Natal na Montanha Blue Ridge	f	N
 Natal na Realeza (2014)	f	N
 Natal nas Montanhas Rochosas	f	N
+Natal no Chalé	f	N
 Natal no Cine Drive-In (2022)	f	N
 Natal no Hotel Plaza	f	N
 Natal no Interior	f	N
@@ -19037,6 +19046,7 @@ Noel Frankenstein (2024)	f	N
 Noel Rosa, um Espírito Circulante	f	N
 Noelle	f	N
 Noelle (2019)	f	N
+Noite Ainda Mais Infeliz	f	N
 Noite Brutal (2026)	f	N
 Noite Escura da Alma	f	N
 Noite Infeliz	f	N
@@ -19585,6 +19595,8 @@ O Assassino do Central Park	f	O
 O Assassino do Mojave (2016)	f	O
 O Assassino em Série de Long Island	f	O
 O Assassino: O Primeiro Alvo (2017)	f	O
+O Assobiador	f	O
+O Assobiador (2026)	f	O
 O Astronauta (2024)	f	O
 O Ataque (2013)	f	O
 O Ataque a Newburgh (2014)	f	O
@@ -24268,6 +24280,7 @@ Perigosa Ambição	f	P
 Perigosas (2009)	f	P
 Perlimps (2023)	f	P
 Permafrost	f	P
+Permafrost (2026)	f	P
 Permanente	f	P
 Permanência (2014)	f	P
 Permissão (2018)	f	P
@@ -27480,6 +27493,7 @@ Sing Geetham	f	S
 Sing Sing	f	S
 Sing Sing (2024)	f	S
 Sing: Holiday Dance-Off	f	S
+Sing: Holiday Dance-Off (2026)	f	S
 Sing: Thriller (2024)	f	S
 Single8	f	S
 Sinhá Moça	f	S
@@ -29673,6 +29687,7 @@ Transação Perigosa	f	T
 Transação Perigosa (2024)	f	T
 Transação Perigosa 2 (2025)	f	T
 Transação Perigosa 3	f	T
+Transação Perigosa 3 (2026)	f	T
 Transcendence: A Revolução (2014)	f	T
 Transe	f	T
 Transformação de Natal (2026)	f	T
@@ -31819,6 +31834,7 @@ Virgin Forest	f	V
 Virgin Punk: Clockwork Girl	f	V
 Virgínia e Adelaide (2025)	f	V
 Virtuosas	f	V
+Virtuosas (2026)	f	V
 Virus (1996)	f	V
 Virus (1999)	f	V
 Virus X	f	V
@@ -33031,6 +33047,7 @@ A Disputa dos Confeiteiros: Natal	s	A
 A Disputa dos Confeiteiros: Primavera	s	A
 A Divisão	s	A
 A Dog and a Plane	s	A	2026
+A Domadora do Marido	s	A
 A Dona	s	A
 A Dona	s	A	2010
 A Dona Do Pedaço	s	A
@@ -38644,6 +38661,7 @@ I Can Hear Your Voice	s	I
 I Can Hear Your Voice	s	I	2013
 I Hate You Juliet	s	I
 I Have a Lover	s	I
+I Hear The Sunspot	s	I
 I Know This Much Is True	s	I
 I Love LA	s	I
 I Love LA	s	I	2025
@@ -42182,6 +42200,7 @@ Os Irmãos Esquizofrênicos	s	O	2024
 Os Irmãos Grimm e as Facetas do Horror	s	O
 Os Irmãos Kaulitz	s	O
 Os Irmãos Tagusari	s	O
+Os Irmãos Tate: Império Tóxico	s	O
 Os Irregulares de Baker Street	s	O
 Os Irregulares de Baker Street	s	O	2021
 Os Jetsons	s	O	1962
@@ -44142,6 +44161,7 @@ Sneaky Pete	s	S
 Snoopy Vai Acampar	s	S
 Snoopy Vai Acampar	s	S	2024
 Snoopy e Sua Turma	s	S	2021
+Snoopy e sua turma	s	S
 Snow White with the Red Hair	s	S
 Snowdrop	s	S
 Snowdrop	s	S	2021
@@ -46235,6 +46255,7 @@ Will Trent: Agente Especial	s	W	2023
 Will You Be My Manager	s	W
 Willow	s	W
 Willow	s	W	2022
+Wintertime	s	W
 Wise Man&#039;s Grandchild	s	W
 Wish You Sua Melodia Em Meu Coracao	s	W
 Wishing Upon the Shooting Stars	s	W
@@ -47389,13 +47410,13 @@ The Challenge UK	s	C
 The Challenge USA	s	C
 The Chelsea Detective	s	C
 The Circle: França (2020)	s	C
+The Classroom of a Black Cat and a Witch	s	C
 The Cold Sato-san is Only Sweet to Me (2026)	s	C
 The Copenhagen Test	s	C
 The Crazy Ones	s	C
 The Creep Tapes	s	C
 The Crime	s	C
 The Crow Princess of Fortune (2026)	s	C
-The Classroom of a Black Cat and a Witch	s	C
 Duna Parte Dois 4K	f	D
 A Dama E O Vagabundo 4K	f	D
 Darby A Jovem Sensitiva 4K	f	D
@@ -47538,7 +47559,6 @@ Duque Com Beneficios	f	D
 O Diário de um Banana no Natal: Apertem os Cintos 4K	f	D
 The Devil's Deception	f	D
 A Dinastia New England Patriots	s	D
-A Domadora do Marido (2026)	s	D
 Dad is a Hero Mom is a Spirit Im a Reincarnator	s	D
 Dadivas de Campanella	s	D
 Damien	s	D
@@ -47590,10 +47610,10 @@ Dragon Raja The Blazing Dawn	s	D
 Duna	s	D
 The Dark (2026)	s	D
 The Dark History of the Reincarnated Villainess	s	D
+The Demon Kings Daughter is Too Kind	s	D
 The Devil Between Us	s	D
 The Devil Judge	s	D
 The Drowning	s	D
-The Demon Kings Daughter is Too Kind	s	D
 Evangelion Death (True)²	f	E
 A Extorsão 4K	f	E
 A Extraordinária Garota Chamada Estrela 4K	f	E
@@ -49241,10 +49261,10 @@ Protocolo de Extermínio 4K	f	P
 PSY SUMMER SWAG 2022	f	P
 Puppet Master: Doktor Death	f	P
 The Prize Winner of Defiance, Ohio	f	P
-A Princesa Oferenda e o Rei das Feras	s	P
 A Parasite's Heart (2026)	s	P
 A Perfect Planet	s	P
 A Playthrough of a Certain Dudes VRMMO Life	s	P
+A Princesa Oferenda e o Rei das Feras	s	P
 A Promotora (2026)	s	P
 As Primas	s	P	2025
 O Pacto da Eternidade (2026)	s	P

@@ -241,6 +241,8 @@ O Assassino: O Primeiro Alvo (2017)	dub=18:415842,20:272601,22:20126,26:20126,32
 O Assassino Perfeito	dub=22:185188,22:185162,26:185188,26:185162,32:57307,32:5359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785730.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804083.mp4	leg=32:81100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790901.mp4
 O Assassino Perfeito (2022)	dub=18:846433	leg=20:158094
 O Assassino Perfeito (2023)	dub=20:148615
+O Assobiador	dub=18:1280300
+O Assobiador (2026)	dub=20:310506
 O Astronauta (2024)	dub=18:636706,20:239565,20:222644,22:251180,22:251179,26:251180,26:251179,32:57314,32:36165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785324.mp4	leg=32:81105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790481.mp4
 O Ataque (2013)	dub=18:117251,20:1975,22:316428,26:316428,32:5363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804148.mp4
 O Ataque à Maratona de Boston	dub=18:418693

@@ -937,6 +937,7 @@ Bola na Rede (2019)	dub=20:40619
 Bola pra Cima (2026)	dub=18:1084577,20:294437,22:374349,22:374348,26:374349,26:374348,32:253608,32:253620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795349.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795524.mp4	leg=32:253319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795218.mp4
 Bola pra Cima 4K	dub=22:374621,22:374482,26:374621,26:374482,32:253608,32:253620
 Bolão da Firma	dub=18:1614592
+Bolão da Firma (2026)	dub=20:310504
 Bolas em Pânico	leg=18:9750.mp4?lang=leg
 Bolden - A Sensação do Jazz	dub=22:35979,26:35979,32:24328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777798.mp4
 Bolden - A Sensação do Jazz (2019)	dub=20:40620

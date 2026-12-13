@@ -611,6 +611,7 @@ f	A Caixa de Pandora	905	/2UNGOBcLjFCkGQE73k1Veweohck.jpg	Drama,Crime,Romance
 f	A Caixa de Pandora (1999)	82401	/a23XMtL3AXzlzp436myKfE2iTpI.jpg	Comédia,Família,Ficção científica,TV
 f	A Caixa de Pandora (2020)	626020	/2jjXEF4loxfl6OnPeXhViCWTtim.jpg	Comédia,Drama
 f	A Caixa do Demônio		/sWvD8xyDX9JK85tWC96wLyHtToe.jpg	
+f	A Caixa do Demônio (2026)		/sWvD8xyDX9JK85tWC96wLyHtToe.jpg	
 f	A Caixa dos Prazeres	728144	/yHqQJurR2cIlQRYnAWOYdxCj7uc.jpg	Terror
 f	A Caixa Preta	505552	/mCWvsyV46YE63SPxYCkfMHIFODw.jpg	
 f	A Caminho da Fé (2018)	430446	/dTsZEzkvQZ1keK7V2EgbOurIlL9.jpg	Drama
@@ -5970,6 +5971,7 @@ f	Bolo de Limão com Sementes de Papoula (2021)	793157	/inesG5OdWAqXt7TLTdSXssP2
 f	Bolos e Amizades	936952	/98trDKdoX997KOF4i3xJL6vuXKl.jpg	Romance,Comédia,Drama
 f	Bolt - Supercão (2008)	13053	/puAIiFICbqLehrE8X884ZbNxI8N.jpg	Animação,Família,Aventura,Comédia
 f	Bolão da Firma		/3B4ZFKHIPWeTR33DgOVd8bBhd8a.jpg	
+f	Bolão da Firma (2026)		/3B4ZFKHIPWeTR33DgOVd8bBhd8a.jpg	
 f	Bom Caminho	1472638	/gYvlK73gKsJAaGjndyyiaZerEFb.jpg	Comédia,Família,Aventura
 f	Bom Comportamento (2017)	429200	/lbuGKMPrnFa0xxukS8gk9jfyqpY.jpg	Crime,Suspense,Drama
 f	Bom Dia Sem Companhia (2023)	874619	/tZudRpsCVjHkfdUgd7H9wmV0h08.jpg	Comédia,Música,Drama
@@ -7757,6 +7759,7 @@ f	Corrective Measures – Fuga da Prisão LEG (2022)		/mIus2B83moSdfIkD4wD7tOaG5
 f	Corredeira da Morte	110570	/zS2ypLnPtkJYUjSWj8woLIWybdP.jpg	Drama,Suspense,TV
 f	Corredor Assombrado	421792	/fvMXZHRrdPdvP9Z9l6eT9lJ7bVS.jpg	Terror,Mistério,Suspense,Fantasia,Drama
 f	Corredora: A Rena que Mudou o Natal		/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg	
+f	Corredora: A Rena que Mudou o Natal (2026)		/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg	
 f	Correndo Atrás	499230	/xzMKUJ5OsBr3GVAWlNsi8soA4Vu.jpg	Comédia
 f	Correndo Atrás de um Pai (2017)	354861	/q67ptsqjWgY3bbKVljvCOkcp6tJ.jpg	Comédia
 f	Correndo Contra o Tempo (2019)	539651	/vBFMSnjeRwZvdNilBoWMlCp0EoK.jpg	Terror,Mistério,Ficção científica,Suspense
@@ -8173,6 +8176,7 @@ f	Dange	1236671	/qyR4Axt25Ayee1luJgYnY1hE4M8.jpg	Ação,Drama,Suspense
 f	Danger on Party Island	1262914	/xUsgQa26c6b0y9RMVCt3GDGCdd7.jpg	Suspense,TV
 f	Dangerous Snow Day		/r9wi3ip1aSLYBlEiZ36xLytvGWV.jpg	
 f	Daniel e a Fornalha Ardente		/2fQXHnUdYYOykJ4yTfVCKXpvJ6y.jpg	
+f	Daniel e a Fornalha Ardente (2026)		/2fQXHnUdYYOykJ4yTfVCKXpvJ6y.jpg	
 f	Daniel Isn't Real	537788	/nKsbla5fNN2JSois55LEr1Nh6kq.jpg	Terror,Mistério
 f	Daniel na Cova dos Leões	152801	/xBM5Admq7tjDDZDVskcGlU8sa7Z.jpg	
 f	Daniela Forever	1084440	/sPTAz3frxpVxOnSyEwy3jmEtEHE.jpg	Ficção científica,Romance,Drama
@@ -8806,6 +8810,7 @@ f	Dia dos Mortos 2 - O Contágio	28522	/oTxeM5B1vMxayqoVVKq6ZIs3Lk9.jpg	Terror
 f	Dia dos Namorados Macabro (2009)	14435	/aQ8LON27775rBJKJ8nl4jEK2HUd.jpg	Terror,Suspense
 f	Dia e Noite	40619	/glsCbkXasT7CL2MYAVVtmZcZ5N.jpg	Animação,Família,Comédia,Fantasia
 f	Dia Ruim		/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg	
+f	Dia Ruim (2026)		/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg	
 f	Dia Sem Fim	459073	/lwR2Ct5IeyWChQSD6XgfR6UAc36.jpg	Mistério,Suspense,Drama
 f	Diablo		/6uAVDyWhkXfaMo09hNpyqR0xkFp.jpg	
 f	Diablo (2016)	362703	/6uAVDyWhkXfaMo09hNpyqR0xkFp.jpg	Ação,Aventura,Suspense,Faroeste
@@ -9731,6 +9736,7 @@ f	Em Nome da Honra (2023)	958219	/sDi26fw5cOqUzFE7RVtOro1KokZ.jpg	Drama
 f	Em Nome da Lei	359806	/gaPq2uwKxdHnInkGT9M1XA2Ytfz.jpg	Suspense,Ação,Drama,Mistério
 f	Em Nome de Deus	8094	/cuVc7Od1oEOUJlcD4ePhewCNWqB.jpg	Drama,História
 f	Em Nome de Outro		/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg	
+f	Em Nome de Outro (2026)		/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg	
 f	Em Nome do Mal	967027	/p3ZJo7pcPDFb3qwHP4TBJPPw5KY.jpg	Suspense
 f	Em Nome do Pai	471156	/rNqUVdZ64HuFxUe9TwUYwCNfQob.jpg	Drama
 f	Em Nome do Pai (1993)	7984	/g3WR2hCZ4vl5m4HW18gpoJF0CxE.jpg	Drama
@@ -13089,6 +13095,7 @@ f	JCVD: A Maior Luta de Sua Vida	13672	/g65MZXhaDrLVPo0uwxhgG6R0so6.jpg	Drama,A�
 f	Je Suis Karl (2021)	683641	/gQJcTlIfLJayp5TdlvFzwh9gtMp.jpg	Drama,Suspense
 f	Jean Valjean		/gKfStbHwDEJgLJutv6abBQ3P1M1.jpg	
 f	Jean-Michel Basquiat		/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg	
+f	Jean-Michel Basquiat (2026)		/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg	
 f	Jeca Contra o Capeta (1976)	147619	/w40eVyDa9C4U0F5QQSeDOqJ1SiC.jpg	Comédia,Terror
 f	Jeca e Seu Filho Preto (1978)	144050	/ppLs7HSS3s7O05D42HGiJyyGGVE.jpg	Comédia
 f	Jeca Tatu (1960)		/zFd1IzwexpicNpfndRYBALcC6Qn.jpg	
@@ -13697,6 +13704,7 @@ f	Kissufim	1225950	/5NUqMBnAmpZO7OQA9W5uBH6hCZv.jpg	Drama
 f	Kite		/6wu3fL8U1LXWWRwP6Bw3c2yxNxj.jpg	
 f	KIZUMONOGATARI -Koyomi Vamp-	1189199	/eu8sceq9lNS8JM3D52XCsNTgz49.jpg	Animação,Fantasia,Drama,Ação,Mistério
 f	Klara e o Sol		/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg	
+f	Klara e o Sol (2026)		/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg	
 f	Klaus (2019)	508965	/guyZW9AQdTMp2F4esttjyIMMK1k.jpg	Animação,Família,Comédia
 f	Klondike - A Guerra na Ucrânia		/5ydGC3cPSUHzFXx28wpjINFlAt0.jpg	
 f	KM17	1321549	/rmBAwMJRYF9K6BOVRe40bctBdtR.jpg	Drama,Suspense,Mistério
@@ -16507,6 +16515,7 @@ f	Natal na Montanha Blue Ridge	630898	/sLWT1KPBJ1gm5TAb3yIgOfpG9jv.jpg	TV,Romanc
 f	Natal na Realeza (2014)	299582	/rB7Pp0Cp3q2OzLNDFaX2SHopEyP.jpg	TV,Romance,Família
 f	Natal nas Montanhas Rochosas	491761	/aTH0VxNYeg5HFm7piT7I4raySiy.jpg	Drama,TV,Romance
 f	Natal Negro	9656	/bYjkj6bbtz1OO3Y62JubMU5dyAH.jpg	Terror,Mistério
+f	Natal no Chalé		/m9GivfCh53JVGQzCX868FtrWPQ0.jpg	
 f	Natal no Cine Drive-In (2022)	1026941	/aoa69mYwtpoaB5KT1hRrnLNAoGM.jpg	TV,Comédia,Romance
 f	Natal no Hotel Plaza	630916	/iNgQzpc1mDmt8j60FizkqwMOmv1.jpg	Romance,TV
 f	Natal no Interior	971503	/1QgIdZQCPwr8xw3ECgNh0xF42qw.jpg	TV,Comédia,Romance
@@ -16800,6 +16809,7 @@ f	Noel Frankenstein (2024)	1015539	/rbc7kf3AlRG5bYcVmupyzla3JMg.jpg	Terror,Comé
 f	Noel Rosa, um Espírito Circulante	1361303	/qXkXnyok6Aqxnm0yfmVOgzDge7H.jpg	Documentário,Música
 f	Noelle	454467	/18VK2h2TUQRTnWRMn9ecqFGXov0.jpg	Família,Comédia,Fantasia
 f	Noelle (2019)	454467	/18VK2h2TUQRTnWRMn9ecqFGXov0.jpg	Família,Comédia,Fantasia
+f	Noite Ainda Mais Infeliz		/e2olETeXHDasOr30feVU7JCxFJN.jpg	
 f	Noite Brutal (2026)	1453407	/jqUuc0hkNrrcmp2XWbi859RAwDb.jpg	Suspense,Crime
 f	Noite das Bruxas Macabra		/3Rhwy4Wp79OzgOdUyhz5IHIDzto.jpg	
 f	Noite das Vampiras	1146019	/rfL90K38rs84C7CB89wM92hPv68.jpg	Comédia,Terror
@@ -17298,6 +17308,8 @@ f	O Assassino Perfeito	846433	/62DJXEJbCazNo1woUU6Jr7l7rgQ.jpg	Ação,Crime,Dram
 f	O Assassino Perfeito (2022)	846433	/62DJXEJbCazNo1woUU6Jr7l7rgQ.jpg	Ação,Crime,Drama
 f	O Assassino Perfeito (2023)	846433	/62DJXEJbCazNo1woUU6Jr7l7rgQ.jpg	Ação,Crime,Drama
 f	O Assassino: O Primeiro Alvo (2017)	415842	/nvT6niwCAMf27E7YptujhAeE1vW.jpg	Ação,Aventura,Suspense
+f	O Assobiador		/3ZenPhplROw4li933qN3GxYRQ41.jpg	
+f	O Assobiador (2026)		/3ZenPhplROw4li933qN3GxYRQ41.jpg	
 f	O Astronauta (2024)	636706	/eESjSke7I1UtVs875my9F6xeKk9.jpg	Ficção científica,Aventura,Drama
 f	O Ataque (2013)	117251	/kNAF5z4W5NqV8hfkX5CfgPCX2Ur.jpg	Ação,Drama,Suspense
 f	O Ataque a Newburgh (2014)	261038	/wDWo2LUQmPqgxzbcHCLnK5f26D.jpg	Documentário
@@ -21597,6 +21609,7 @@ f	Perigos da Rede	159389	/ueu6IuH0J2tYrOuflPbwU9klQkI.jpg	Drama,TV
 f	Perigosa Ambição	80957	/32lz1Z26iuNTrdxK80K9y4DIE2d.jpg	Crime,Suspense
 f	Perlimps (2023)	829424	/fhb1IwiU2vO1MXMYRRIjF5NPAXt.jpg	Animação,Fantasia,Família
 f	Permafrost		/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg	
+f	Permafrost (2026)		/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg	
 f	Permanente	450438	/2d42CUTvjQuuqmCqADqFUohXJbP.jpg	Comédia
 f	Permanência (2014)	299071	/ftsxlgrPlnS05vRFRX9mVVkkSeM.jpg	Romance,Drama
 f	Permissão (2018)	390059	/oASzoTqt8LafgPIzfuzhgxV9SbJ.jpg	Comédia,Romance,Drama
@@ -24438,6 +24451,7 @@ f	Sing Geetham	1626170	/2UVWJ0zkPzuUlKHs7ZaTfQ2GLpk.jpg	Comédia,Música,Drama
 f	Sing Sing	335797	/rkPf3AH4DPJC1T26T8CwAjBHHvc.jpg	Animação,Comédia,Família,Música
 f	Sing Sing (2024)	335797	/rkPf3AH4DPJC1T26T8CwAjBHHvc.jpg	Animação,Comédia,Família,Música
 f	Sing: Holiday Dance-Off		/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg	
+f	Sing: Holiday Dance-Off (2026)		/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg	
 f	Sing: Thriller (2024)	1371727	/g0PZr8TYqIhSWq1EPmTisIqfr0K.jpg	Animação,Comédia,Fantasia,Música,Família
 f	Single8	1050319	/goBWQAaWpTBNIxhccmQbNruabYG.jpg	Comédia,Romance,Ficção científica,Drama
 f	Sinhá Moça	240854	/aLSdZ2mragzZ3As2XHTuEwRcx22.jpg	Aventura,Drama,Romance,História
@@ -26416,6 +26430,7 @@ f	Transação Perigosa	1116490	/c3HbWKdW86zuIVPoR79yEWxUMSH.jpg	Ação,Suspense
 f	Transação Perigosa (2024)	1116490	/c3HbWKdW86zuIVPoR79yEWxUMSH.jpg	Ação,Suspense
 f	Transação Perigosa 2 (2025)	1149167	/695gJKDC06f7Pd6Z3u37LzhSpaN.jpg	Ação,Crime,Suspense
 f	Transação Perigosa 3		/tOQyBO0EnQRRX6gcc2irU9MHDMR.jpg	
+f	Transação Perigosa 3 (2026)		/tOQyBO0EnQRRX6gcc2irU9MHDMR.jpg	
 f	Transcendence: A Revolução (2014)	157353	/2Y3F6z4W7f8yOqxNEZGbJg6xVJ9.jpg	Suspense,Ficção científica,Drama,Mistério
 f	Transe		/5eL8dufJ3QlVKPSoAwNqsMyObE4.jpg	
 f	Transformação de Natal (2026)	1757174	/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg	Romance,Comédia
@@ -26668,7 +26683,6 @@ f	Tudo de Novo, Mais Uma Vez (2023)	1100962	/iQ8nXd8L4aVNExq0RKjyl1EtA7A.jpg	Com
 f	Tudo e Todas as Coisas (2017)	417678	/24NQ87f9LI5Md9vSkSCtpRPiFAq.jpg	Drama,Romance
 f	Tudo em Familia (2005)	9043	/yyp4pckJtdkHvkapMBV9UzTOFue.jpg	Comédia,Drama,Romance
 f	Tudo em Família	9043	/yyp4pckJtdkHvkapMBV9UzTOFue.jpg	Comédia,Drama,Romance
-f	Tudo em Família (2024)	9043	/yyp4pckJtdkHvkapMBV9UzTOFue.jpg	Comédia,Drama,Romance
 f	Tudo em Todo o Lugar ao Mesmo Tempo (2022)	545611	/2dSZQGwijlXvMSyuGe0FSgrXnv0.jpg	Ação,Aventura,Ficção científica
 f	Tudo Isto é Fado	217796	/A1ZNWkmWeKajKRbTVlhfumauHzh.jpg	Comédia,Romance,Crime
 f	Tudo Menos Natal (2021)	852590	/rrK5pcnpVRE9ayKmyXNr03F1ul4.jpg	Comédia,Romance,Família
@@ -27180,7 +27194,6 @@ f	Um Lobisomem na Inglaterra (2020)	710217	/gcrx7Msv9BVueTqK9KT8jhsHdzS.jpg	Terr
 f	Um Lobo em Pele de Cordeiro (2016)	394759	/fCy1aWSMUm5dQpEzPfGJ4lPDNVe.jpg	Animação,Fantasia,Romance,Comédia,Família
 f	Um Lobo em Pele de Cordeiro 2	518755	/kettRut0IDbza6YrpiedssWbWxc.jpg	Animação,Aventura,Comédia,Família
 f	Um Lobo Entre Nós (2021)	800497	/i17UiQgqHatZxlfaFQsnvPhYhyi.jpg	Terror,Comédia
-f	Um Lobo entre Nós (2021) -		/i17UiQgqHatZxlfaFQsnvPhYhyi.jpg	
 f	Um Lobo entre os Cisnes (2025)	1256610	/jVr1JPUZctbksIRZH4CfabQbw5b.jpg	Drama
 f	Um Longo Caminho	14226	/juH4GmGQz4LjgWNAIQQQWMkGCeH.jpg	Drama
 f	Um Looop Eterno	783461	/b0cR03jYbO2hTrKnLVKQNRP8r6y.jpg	Ação,Comédia,Crime
@@ -28412,6 +28425,7 @@ f	Virgin Forest	985932	/6AnFbpUmxAjhInm04cl0sfCko6J.jpg	Suspense,Crime,Drama
 f	Virgin Punk: Clockwork Girl		/oARmiq6Lar4RNAlPzsuRf8cqL8j.jpg	
 f	Virgínia e Adelaide (2025)	1212113	/bpIkeP0Dv1NuSV2hHXo1oFikZbi.jpg	Drama
 f	Virtuosas		/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg	
+f	Virtuosas (2026)		/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg	
 f	VIRUNGA (2014)	263614	/7ULqkiqpxWfQxNHRq5PeZjJQ3f6.jpg	Documentário,Guerra
 f	Virus (1996)	119292	/rE0SZWyc1mYECI6dJ5djIXmhUQU.jpg	Ação,Suspense
 f	Virus (1999)	119292	/rE0SZWyc1mYECI6dJ5djIXmhUQU.jpg	Ação,Suspense
@@ -29460,6 +29474,7 @@ s	A Disputa dos Confeiteiros: Natal	68598	/xw9Fk0SdTHq6jotIAcRbBGFsUA5.jpg
 s	A Disputa dos Confeiteiros: Primavera	70728	/hs8lAFNPuW1UxS0z0hLRIpj3DZm.jpg	Reality
 s	A Divisão	91296	/An3TOHOWXIhAUnZ5O7pDzpnZTMz.jpg	Ação e aventura,Crime,Drama
 s	A Dog and a Plane	278168	/aqznHK3XnW9mo2BONDkY8SJNLbP.jpg	Drama,Comédia
+s	A Domadora do Marido	318349	/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg	
 s	A Dona	32218	/7SaInNqNCVvElZl3l2XIzFAl6Iz.jpg	Drama
 s	A Dona da Bola	244623	/pLQcjP9ttSsxdHGHpnbfbYvOoI9.jpg	Comédia
 s	A Dona Do Pedaço	90234	/4I7zrtDSbjuaxeIz9dNCsKgsZA.jpg	
@@ -33956,6 +33971,7 @@ s	I Am the Night	81239	/sPRGQlCcyNIIoH1HSVEkhJKME75.jpg	Crime,Drama,Mistério
 s	I Became a Legend After My 10 Year-Long Last Stand	302051	/v1qWtWt9sYOabDgzcztsYb9hH73.jpg	Animação,Ficção e fantasia,Ação e aventura
 s	I Can Hear Your Voice	94823	/vXGtfgUhYLbk4kCo93LjEh6GdIV.jpg	Ficção e fantasia,Drama
 s	I Have a Crush at Work	262141	/a6RVShj5Cef8t7kbuBPC2czjWVW.jpg	Animação,Comédia
+s	I Hear The Sunspot	255853	/zSnw3N7Bsc0FghUdnaIu1FjADVI.jpg	
 s	I Know This Much Is True	88166	/y6bjZiYZa1U8UJ2KxgJuU0B8M5K.jpg	Drama
 s	I Love LA	271053	/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg	Comédia
 s	I Love Paraisópolis	84840	/wU5YbME52iXPXbuOETiNfT6hccW.jpg	Novela,Drama
@@ -36860,6 +36876,7 @@ s	Os Irmãos Esquizofrênicos	255968	/kMTPltwLpDyKgf56xeiu99PEf9R.jpg	Documentá
 s	Os Irmãos Grimm e as Facetas do Horror	249812	/lmwK3t35OFht8zQQ1XvWWwgQn9P.jpg	
 s	Os Irmãos Kaulitz	254721	/kkEuki84F9VBK5uTChcCnXwmD5y.jpg	
 s	Os Irmãos Tagusari	311871	/m6UmAAt2X39j6KWeIsATEX2O5qu.jpg	Mistério,Crime
+s	Os Irmãos Tate: Império Tóxico	343245	/4C3R2RzyZTAKwHPq0A2cpKOg7qK.jpg	
 s	Os Irregulares de Baker Street	98187	/gP7bD2RpKdCAGmeu5W7fHgCeMrK.jpg	Drama,Mistério,Ficção e fantasia
 s	Os Jetsons	2362	/o0QVwZr7fDPQKF36HWt44mPrweL.jpg	Animação,Comédia,Família,Infantil
 s	Os Jovens Titãs	604	/bZS7cQL9cswzg6eqCuFEAlx3be7.jpg	
@@ -38445,6 +38462,7 @@ s	Sneakerheads	109616	/nyNFE30mDGiVBxebUS38nPmmc0j.jpg	Comédia
 s	Sneaky Pete	64199	/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg	Drama,Crime
 s	SNL50: Além da Noite de Sábado	279299	/iXlBEeqiO8kc6xE4mDQ0WdmFMK8.jpg	Documentário
 s	Snoopy e Sua Turma	110948	/ykWNLyjOIfEs8lxUZ8mXcMIl3ZR.jpg	
+s	Snoopy e sua turma	110948	/ykWNLyjOIfEs8lxUZ8mXcMIl3ZR.jpg	Animação
 s	Snoopy Vai Acampar	226745	/f5ZUsxpZZrH1UPGxt1zOkSY07jE.jpg	Animação,Infantil,Família
 s	Snow White with the Red Hair	63087	/YCjLfg2uSjMTSANFM80e3E92eO.jpg	Animação,Drama,Ficção e fantasia
 s	SNOWBALL EARTH	296232	/pJ74xJ9ydynAewijm2vhgpwumSf.jpg	Animação,Ação e aventura,Ficção e fantasia
@@ -40153,6 +40171,7 @@ s	Will Trent: Agente Especial	208569	/6Xgx6gO6nISLJfdsP2e5ougbdJa.jpg	Crime,Dram
 s	Will You Be My Manager	307674	/xJKF8yEFRNcdgqGbMMOIaRbHj9m.jpg	Drama
 s	Willow	111837	/lw4n5CBlLR62nogy46FyJaIFziH.jpg	Ficção e fantasia,Ação e aventura,Drama
 s	WIND BREAKER	223500	/c2wfIKUPcQY0tiyiOmY7ItHtNO9.jpg	
+s	Wintertime	322052	/yT3JE6hh8yxDAbfZcHSSl1qFPQG.jpg	
 s	Wise Man&#039;s Grandchild	85844	/q2C2vqq98TY84lhBgmzXKwrd0C2.jpg	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	Wish You Sua Melodia Em Meu Coracao	114195	/grdJIbG59M3msvuYHZvYSx0YRgs.jpg	Drama
 s	Wishing Upon the Shooting Stars	244189	/wMWznx8VFo2ru4438oCgy8o8m6o.jpg	Drama,Ficção e fantasia

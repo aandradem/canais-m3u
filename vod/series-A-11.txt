@@ -1,3 +1,10 @@
+@Alice and Steve
+1	1	dub	19:318203/1/1,23:382495,27:382495,33:304100,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032737.mp4
+1	2	dub	19:318203/1/2,23:382496,27:382496,33:304101,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032738.mp4
+1	3	dub	19:318203/1/3,23:382497,27:382497,33:304102,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032739.mp4
+1	4	dub	19:318203/1/4,23:382498,27:382498,33:304103,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032740.mp4
+1	5	dub	19:318203/1/5,23:382499,27:382499,33:304104,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032741.mp4
+1	6	dub	19:318203/1/6,23:382500,27:382500,33:304105,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032742.mp4
 @Alice e Lewis
 1	1	dub	23:229490,27:229490,33:95362
 1	2	dub	23:229491,27:229491,33:95363
@@ -3622,7 +3629,3 @@
 1	4	dub	19:30276/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032413.mp4
 1	5	dub	19:30276/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032414.mp4
 1	6	dub	19:30276/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032415.mp4
-@América do Sul: Animais Extraordinários
-1	1	dub	23:362169,27:362169,33:246825,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993327.mp4
-1	2	dub	23:362170,27:362170,33:246826,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993328.mp4
-1	3	dub	23:362171,27:362171,33:246827,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993329.mp4

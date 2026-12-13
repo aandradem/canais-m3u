@@ -242,7 +242,7 @@ Casamento à Moda Judaica		2	8
 Casamento Arranjado		2	10
 Casamento às Cegas		2	142
 Casamento às Cegas	2020	2	104
-Casamento às Cegas: África do Sul		2	6
+Casamento às Cegas: África do Sul		2	8
 Casamento às Cegas: África do Sul	2026	2	6
 Casamento às Cegas: Alemanha		2	20
 Casamento às Cegas: Alemanha	2025	2	10
@@ -511,7 +511,7 @@ Cidade Cruel - Cruel Istambul - Zalim Istanbul		5	140
 Cidade Cruel - Zalim Istanbul		5	39
 Cidade das Esmeraldas		5	10
 Cidade das Estrelas	2026	5	8
-Cidade de Deus: A Luta Não Para	2024	5	11
+Cidade de Deus: A Luta Não Para	2024	5	12
 Cidade de Fantasmas	2021	5	6
 Cidade de Sangue		5	8
 Cidade de Sangue	2026	5	8

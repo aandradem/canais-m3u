@@ -9,7 +9,7 @@ O Agente Divino		0	8
 O Agente Noturno	2023	0	30
 O Alienista	2018	0	18
 O Amanhã e Eu		0	4
-O Amante do Ceifador		0	2
+O Amante do Ceifador		0	3
 O Amor Comeca no Mundo do E Se		0	6
 O Amor da Minha Vida - Hayatimin Aski		0	17
 O Amor é Melhor na Segunda Vez		0	6
@@ -341,7 +341,7 @@ O Inferno das Mulheres		3	5
 O Inferno São as Pessoas		3	9
 O Inferno São as Pessoas	2019	3	10
 O Inocente		3	8
-O Instituto	2025	3	13
+O Instituto	2025	3	14
 O Internato: Las Cumbres	2021	3	22
 O Isqueiro e o vestido da Princesa		3	41
 O.J.: Made in America		3	5
@@ -1109,6 +1109,7 @@ Os Irmãos Esquizofrênicos	2024	11	4
 Os Irmãos Grimm e as Facetas do Horror		11	5
 Os Irmãos Kaulitz		11	24
 Os Irmãos Tagusari		11	10
+Os Irmãos Tate: Império Tóxico		11	1
 Os Irregulares de Baker Street		11	8
 Os Irregulares de Baker Street	2021	11	8
 Os Jetsons	1962	11	75
@@ -1197,7 +1198,7 @@ Os Sete Relógios de Agatha Christie	2026	11	3
 Os Simpsons	1989	11	813
 Os Smurfs		11	104
 Os Substitutos		11	21
-Os Suburbanos		11	130
+Os Suburbanos		12	130
 Os Super Patos	1996	12	26
 Os Supercães e Seus Extraordinários Trabalhos		12	5
 Os SUPERtontos	2026	12	8

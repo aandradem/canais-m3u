@@ -1,3 +1,12 @@
+@Ahsoka
+1	1	dub	19:114461/1/1,23:211041,27:211041,33:58177,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902181.mp4
+1	2	dub	19:114461/1/2,23:211042,27:211042,33:58178,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902182.mp4
+1	3	dub	19:114461/1/3,23:211043,27:211043,33:58180,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902183.mp4
+1	4	dub	19:114461/1/4,23:213617,27:213617,33:58181,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902184.mp4
+1	5	dub	19:114461/1/5,23:214198,27:214198,33:58182,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902185.mp4
+1	6	dub	19:114461/1/6,23:215471,27:215471,33:58183,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902186.mp4
+1	7	dub	19:114461/1/7,23:216881,27:216881,33:58185,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902187.mp4
+1	8	dub	19:114461/1/8,23:218244,27:218244,33:58186,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2902188.mp4
 @Ahsoka	2023
 1	1	dub	21:158017
 1	2	dub	21:158018
@@ -572,7 +581,7 @@
 2	12	leg	19:65292/2/12.mp4?lang=leg
 2	13	leg	19:65292/2/13.mp4?lang=leg
 @aka Charlie Sheen
-1	1	dub	23:343363,27:343363,33:132729,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2865861.mp4
+1	1	dub	23:343363,27:343363,33:132729
 1	2	dub	23:343364,27:343364,33:132730
 @aka Charlie Sheen	2025
 1	1	dub	21:272816
@@ -3294,10 +3303,3 @@
 1	4	dub	19:72615/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3035297.mp4
 1	5	dub	19:72615/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3035298.mp4
 1	6	dub	19:72615/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3035299.mp4
-@Alice and Steve
-1	1	dub	19:318203/1/1,23:382495,27:382495,33:304100,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032737.mp4
-1	2	dub	19:318203/1/2,23:382496,27:382496,33:304101,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032738.mp4
-1	3	dub	19:318203/1/3,23:382497,27:382497,33:304102,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032739.mp4
-1	4	dub	19:318203/1/4,23:382498,27:382498,33:304103,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032740.mp4
-1	5	dub	19:318203/1/5,23:382499,27:382499,33:304104,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032741.mp4
-1	6	dub	19:318203/1/6,23:382500,27:382500,33:304105,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032742.mp4

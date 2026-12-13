@@ -410,7 +410,7 @@ The Helpful Fox Senko-san		4	12
 The Hidden Dungeon Only I Can Enter		4	12
 The High School Heroes	2021	4	8
 The Holy Grail of Eris		4	12
-The Home Edit: A Arte de Organizar		4	17
+The Home Edit: A Arte de Organizar		4	16
 The Hot Zone		4	12
 The Hot Zone	2019	4	6
 The Hour		4	12
@@ -628,8 +628,8 @@ The Undoing		6	6
 The unseen		6	24
 The Unwanted Undead Adventurer		6	12
 The Vampire Dies in No Time		6	23
-The Vermilion Mask		6	9
-The Vermilion Mask (2026)		6	9
+The Vermilion Mask		6	10
+The Vermilion Mask (2026)		6	10
 The Villager of Level 999	2026	6	12
 The Villainess Is Adored by the Prince of the Neighbor Kingdom		6	6
 The Vince Staples Show		6	5

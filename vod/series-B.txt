@@ -362,7 +362,7 @@ Black Box		3	13
 Black Bullet		3	11
 Black Butler	2008	3	77
 Black Cat	2024	3	20
-Black Clover	2017	3	299
+Black Clover	2017	3	301
 Black Doves	2024	3	12
 Black Dynamite	2012	3	10
 Black Earth Rising		3	8

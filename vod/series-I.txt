@@ -11,6 +11,7 @@ I'd Do It All Over Again for You (2026)		0	23
 I Hate You Juliet		0	18
 I Have a Crush at Work		0	12
 I Have a Lover		0	50
+I Hear The Sunspot		0	12
 I Jack Wright		0	6
 I Know This Much Is True		0	6
 I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths		0	25
@@ -97,7 +98,7 @@ Iluminadas	2022	0	8
 Ilusão Mortal		0	6
 Ilusão Mortal	2026	0	6
 Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic		0	12
-Im Getting Married to a Girl I Hate in My Class		0	12
+Im Getting Married to a Girl I Hate in My Class		1	12
 Im Living with an Otaku NEET Kunoichi		1	21
 Im the Evil Lord of an Intergalactic Empire		1	12
 Imagineer That!		1	11
@@ -197,7 +198,7 @@ Inside EUA		1	9
 Inside Man		1	4
 Inside No 9		1	6
 Insider		1	16
-Insiders		1	14
+Insiders		2	14
 Insight BP		2	19
 Insight BP	2021	2	19
 Insomnia		2	6
@@ -297,7 +298,7 @@ Isa TKM	2008	2	110
 Isakapatnam		2	7
 Isekai Cheat Magician		2	11
 Isekai Izakaya: Japanese Food From Another World		2	18
-Isekai Kizoku ni Tensei suru		2	12
+Isekai Kizoku ni Tensei suru		3	12
 Isekai Nonbiri Nouka		3	23
 Isekai Office Worker: The Other World's Books Depend on the Bean Counter		3	12
 Isekai Office Worker The Other Worlds Books Depend on the Bean Counter		3	12

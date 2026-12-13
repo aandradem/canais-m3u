@@ -411,6 +411,7 @@ Em Nome da Razão	dub=22:340433,26:340433
 EM NOME DAS FICHAS	dub=32:302558	leg=32:302558,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798822.mp4
 Em Nome de Deus	dub=18:8094
 Em Nome de Outro	dub=18:1623160
+Em Nome de Outro (2026)	dub=20:310507
 Em Nome do Mal	dub=18:967027,22:399924,22:399922,26:399924,26:399922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802189.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802271.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801951.mp4
 Em Nome do Pai	dub=18:471156,22:128534,22:128505,26:128534,26:128505,32:3491,32:71194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803462.mp4	leg=32:71194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788692.mp4
 Em Nome do Pai (1993)	dub=18:7984

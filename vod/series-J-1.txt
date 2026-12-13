@@ -1217,7 +1217,8 @@
 2	73	dub	21:256718
 @Joia Sagrada
 1	1	dub	19:258862/1/1,23:408037,27:408037
-1	2	dub	23:408295,27:408295
+1	2	dub	19:258862/1/2,23:408295,27:408295
+1	3	dub	19:258862/1/3
 @Joias Sobre Rodas: O Sonho
 1	1	dub	23:292558,27:292558,33:11557,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2873267.mp4
 1	2	dub	23:292559,27:292559,33:11558,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2873268.mp4

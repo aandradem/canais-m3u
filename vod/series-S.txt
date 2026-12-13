@@ -622,7 +622,8 @@ Snack Basue		6	13
 Sneakerheads		6	6
 Sneaky Pete		6	30
 SNL50: Além da Noite de Sábado		6	4
-Snoopy e Sua Turma	2021	6	18
+Snoopy e sua turma		6	12
+Snoopy e Sua Turma	2021	6	12
 Snoopy Vai Acampar		6	13
 Snoopy Vai Acampar	2024	6	13
 Snow White with the Red Hair		6	21
@@ -697,7 +698,7 @@ Sol de Verao		6	8
 Sol do Mestre		6	17
 Sol Nascente	2016	6	175
 Sol Yanım - Meu Lado Esquerdo		6	40
-Solar Opposites	2020	6	63
+Solar Opposites	2020	7	63
 Solo Camping for Two		7	26
 Solo Leveling	2024	7	38
 Solos		7	7
@@ -797,7 +798,7 @@ Space Dandy		7	13
 Space Force		7	17
 Space Ghost	1966	7	59
 Space Ghost de Costa a Costa		7	89
-Space Nova: Uma Família Espacial		7	26
+Space Nova: Uma Família Espacial		8	26
 Spare Me Your Mercy		8	8
 SparkShorts		8	11
 Sparta	2018	8	8
@@ -897,7 +898,7 @@ Star Wars: Maul - Lorde das Sombras	2026	8	10
 Star Wars: Rebels	2014	8	73
 Star Wars: Skeleton Crew	2024	8	8
 Star Wars: The Bad Batch	2021	8	47
-Star Wars: The Clone Wars		8	133
+Star Wars: The Clone Wars		9	133
 Star Wars: Visions	2021	9	27
 Star Wars: Visions Apresenta — A Nona Jedi	2026	9	8
 Stardust Telepath		9	12
@@ -997,7 +998,7 @@ Summer Memories		9	40
 Summer Pockets		9	26
 Summertime	2026	9	10
 Sumomomo Momomo: Chijou Saikyou no Yome		9	22
-Sunderland Até Morrer		9	17
+Sunderland Até Morrer		10	17
 Sunny	2024	10	10
 Sunny entre Estrelas		10	47
 Sunset in Winter	2026	10	12
@@ -1097,7 +1098,7 @@ Swimming with Sharks		10	6
 Sword Art Online	2012	10	96
 Sword of the Demon Hunter Kijin Gentosho		10	24
 Sword Oratoria: Is it Wrong to Try to Pick Up Girls in a Dungeon? On the Side		10	12
-SWORDGAI: The Animation	2018	10	24
+SWORDGAI: The Animation	2018	11	24
 Synanon Reabilitacao e Culto		11	4
 Synanon - Reabilitação e Culto	2024	11	2
 SYNDUALITY Noir		11	24

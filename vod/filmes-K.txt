@@ -189,6 +189,7 @@ Kissufim	dub=22:282090,26:282090,32:76432	leg=18:1225950.mp4?lang=leg,32:76432,h
 Kite	leg=18:18881.mp4?lang=leg
 KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,22:299622,26:299622,32:76439	leg=32:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4
 Klara e o Sol	dub=18:858035
+Klara e o Sol (2026)	dub=20:310510
 Klaus (2019)	dub=18:508965,20:293847,22:30651,26:30651,32:9745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4
 Klondike - A Guerra na Ucrânia	leg=18:913760.mp4?lang=leg
 KM17	dub=18:1321549,22:311098,26:311098,32:76434	leg=32:76434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789625.mp4

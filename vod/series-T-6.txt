@@ -714,6 +714,8 @@
 1	8	leg	19:295420/1/8.mp4?lang=leg
 1	9	dub	19:295420/1/9
 1	9	leg	19:295420/1/9.mp4?lang=leg
+1	10	dub	19:295420/1/10
+1	10	leg	19:295420/1/10.mp4?lang=leg
 @The Vermilion Mask (2026)
 1	1	dub	19:295420/1/1,23:400344,27:400344
 1	2	dub	19:295420/1/2,23:400694,27:400694
@@ -726,6 +728,8 @@
 1	8	leg	19:295420/1/8.mp4?lang=leg
 1	9	dub	19:295420/1/9,23:407741,27:407741
 1	9	leg	19:295420/1/9.mp4?lang=leg
+1	10	dub	19:295420/1/10
+1	10	leg	19:295420/1/10.mp4?lang=leg
 @The Villager of Level 999	2026
 1	1	dub	23:385729,27:385729
 1	1	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/219037.mp4

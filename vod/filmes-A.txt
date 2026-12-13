@@ -258,6 +258,7 @@ A Caixa de Pandora	dub=18:905,22:95933,26:95933,32:12299,http://encontreaquix.or
 A Caixa de Pandora (1999)	dub=18:82401
 A Caixa de Pandora (2020)	dub=18:626020,20:42172
 A Caixa do Demônio	dub=18:1500890,22:401065,26:401065	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802466.mp4
+A Caixa do Demônio (2026)	dub=20:310514
 A Caixa dos Prazeres	dub=18:728144
 A Caixa Preta	dub=18:505552
 A Câmara do Medo (2018)	dub=18:514547,20:65003,22:67477,26:67477,32:22390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777550.mp4
