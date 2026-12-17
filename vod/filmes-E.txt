@@ -1192,7 +1192,7 @@ Eu Odeio o Orkut	dub=18:82761
 EU ODEIO VOCE EU QUERO VOCE	dub=32:301950	leg=32:301950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797753.mp4
 Eu os Declaro Marido e... Larry (2007)	dub=18:3563,20:2597,22:387048,22:387047,26:387048,26:387047,32:15086,32:308824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775632.mp4	leg=32:308824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799970.mp4
 EU POSSO INVOCAR OS DEUSES!	dub=32:302600	leg=32:302600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798620.mp4
-Eu Posso Ouvir o Oceano (1993)	dub=18:21057	leg=https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/59933?hash=240209c70f609f611149a5d1
+Eu Posso Ouvir o Oceano (1993)	dub=18:21057	leg=https://embedplayer2.xyz/cdn/hls/3f57e57fbecfdfaa94aec023946af2ce/master.txt,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/59933?hash=240209c70f609f611149a5d1
 Eu Posso Ouvir Sua Voz	dub=32:303403	leg=32:303403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799035.mp4
 Eu, Que Te Amei	leg=18:1383266.mp4?lang=leg
 EU QUERIA QUE FOSSE VOCE	dub=32:302229	leg=32:302229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798117.mp4
@@ -1282,6 +1282,7 @@ Eureka Seven Hi-Evolution 2: Anemone	dub=18:550080
 Eurotrip: Passaporte para a Confusão (2004)	dub=18:9352,20:285403,22:20616,26:20616,32:15095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775719.mp4
 Eva, um Novo Começo (2011)	dub=18:77561,20:282367,22:138846,26:138846
 Evanescence: Rock am Ring (2012)	dub=20:64798
+Evangelion: 3.0+1.0 A Esperança (2021)	dub=18:283566,https://embedplayer2.xyz/cdn/hls/c343d48954c19e1dd9a2f86e59cf61b0/master.txt
 Evangelion 3.0+1.01 A Esperança	dub=22:120678,22:120661,26:120678,26:120661,32:9491,32:72057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774154.mp4	leg=32:72057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788721.mp4
 Evangelion Death	dub=18:857862,32:9495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774188.mp4	leg=32:72068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788776.mp4
 Evangelion: Death	dub=18:857862,32:9495	leg=32:72068

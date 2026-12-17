@@ -130,7 +130,7 @@ Raqqa Spy vs. Spy	dub=22:391605,22:391604,26:391605,26:391604,32:311350,32:31135
 Raquel 1:1 (2023)	dub=18:789602,20:151726,22:193270,26:193270
 Raquel 11	dub=32:39175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781352.mp4
 Rascal Does Not Dream of a Knapsack Kid	dub=22:340979,26:340979,32:87674	leg=32:87674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792358.mp4
-Rascal Does Not Dream of a Sister Venturing Out	dub=18:1056803,22:340980,26:340980,32:87685	leg=32:87685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792412.mp4
+Rascal Does Not Dream of a Sister Venturing Out	dub=18:1056803,22:340980,26:340980,32:87685,https://embedplayer2.xyz/cdn/hls/b5cbb2e21348fe6df5ae7ea2fa99403f/master.txt	leg=32:87685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792412.mp4
 Rasga Coracao	dub=22:22080,26:22080,32:39184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781392.mp4
 Rasga Coração (2018)	dub=20:283667
 Rastos de Sangue (2022)	dub=18:1081055,20:151983,22:194455,22:194448,26:194455,26:194448,32:21828,32:87672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777486.mp4	leg=32:87672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792320.mp4
@@ -527,12 +527,12 @@ Resident Evil 4: Recomeço (2010)	dub=18:35791,20:864,22:108244,26:108244,32:516
 Resident Evil 4K	dub=22:402620,22:402277,26:402620,26:402277
 Resident Evil 5: Retribuição (2012)	dub=18:71679,20:865,22:108245,26:108245,32:51653,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784164.mp4
 Resident Evil 6: O Capítulo Final (2016)	dub=18:173897,20:866,22:108246,26:108246,32:51656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784189.mp4
-Resident Evil: A Vingança (2017)	dub=18:400136,22:108249,26:108249,32:11037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774631.mp4
+Resident Evil: A Vingança (2017)	dub=18:400136,22:108249,26:108249,32:11037,https://embedplayer2.xyz/cdn/hls/f31df4dbbcf2c00959452b95b2a96a64/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774631.mp4
 Resident Evil: Bem-Vindo a Raccoon City (2021)	dub=18:460458,20:76405,20:126631,22:144872,22:144868,26:144872,26:144868,32:58313,32:51662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785591.mp4	leg=32:88107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792454.mp4
 Resident Evil Bem-Vindo a Raccoon City 4K	dub=22:147458,26:147458,32:58313
 Resident Evil: Condenacao (2012)	dub=18:133121,22:108248,26:108248,32:11043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774699.mp4
 Resident Evil: Degeneração (2008)	dub=18:13648,22:108247,26:108247,32:11046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774733.mp4
-Resident Evil Ilha da Morte (2023)	dub=18:1083862,32:58318,32:11051	leg=32:88119
+Resident Evil Ilha da Morte (2023)	dub=18:1083862,32:58318,32:11051,https://embedplayer2.xyz/cdn/hls/57094d11676f208e2597b2ee8aa5bbbd/master.txt	leg=32:88119
 Resident Evil: Ilha da Morte (2023)	dub=18:1083862,20:154680,22:205547,22:204462,26:205547,26:204462,32:58318,32:11051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785624.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774767.mp4	leg=32:88119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792085.mp4
 Resident Evil Ilha da Morte 4K	dub=22:205920,26:205920,32:58318
 Resident Evil: O Hóspede Maldito (2002)	dub=18:1576,20:226206,22:383012,22:383011,26:383012,26:383011,32:51665,32:301235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784276.mp4	leg=32:301235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797178.mp4
@@ -601,7 +601,7 @@ Retro	dub=22:329340,26:329340,32:88177	leg=32:88177,http://encontreaquix.org:80/
 Retroceder Nunca, Render-se Jamais	dub=22:186672,26:186672
 Retrocesso	dub=18:537138
 Retrospectiva Band	dub=22:184043,22:144892,26:184043,26:144892
-Retrospectiva Globo (2025)	dub=22:359325,22:301802,26:359325,26:301802,32:1075
+Retrospectiva Globo 2025	dub=22:359325,22:301802,26:359325,26:301802,32:1075
 Retrospectiva Record	dub=22:184040,22:145229,26:184040,26:145229
 Retrospectiva Rede Globo	dub=22:144900,26:144900
 Retrospectiva SBT	dub=22:145231,26:145231
@@ -878,7 +878,7 @@ Rooney (2022)	dub=22:150124,26:150124,32:88488	leg=18:884361.mp4?lang=leg,32:884
 Root	dub=22:194173,26:194173
 Rory McIlroy The Masters Wait	dub=22:372121,26:372121,32:250592	leg=32:250592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795210.mp4
 Rosa Amarela (2020)	dub=18:593427,20:42505,22:106462,26:106462,32:31313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779758.mp4
-Rosa de Versalhes	dub=18:1021679,22:320089,22:320088,26:320089,26:320088,32:11107,32:88493	leg=32:88493
+Rosa de Versalhes	dub=18:1021679,22:320089,22:320088,26:320089,26:320088,32:11107,32:88493,https://embedplayer2.xyz/cdn/hls/cd93a7c46c14d61c06089b1e93a0cdd9/master.txt	leg=32:88493
 Rosa de Versalhes (2025)	dub=18:1021679,20:259450,32:11107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774728.mp4	leg=20:261424,32:88493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792402.mp4
 Rosa e Momo	dub=18:667869,22:88481,26:88481,32:31320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779395.mp4
 Rosa la Rose, Garota de Programa	leg=18:63153.mp4?lang=leg

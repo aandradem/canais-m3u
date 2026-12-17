@@ -526,7 +526,7 @@ A Corrida	dub=22:252190,22:252189,26:252190,26:252189,32:22367,32:60490,http://e
 A Corrida (2022)	dub=20:222997
 A Corrida da Superação	dub=22:77609,26:77609,32:22372,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777431.mp4
 A Corrida do Século	dub=18:11575,22:399612,26:399612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802133.mp4
-A Corrida dos 100 Metros (2025)	dub=18:1295026,20:281918,22:359259,22:359258,26:359259,26:359258,32:168,32:60481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795868.mp4	leg=32:60481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786276.mp4
+A Corrida dos 100 Metros (2025)	dub=18:1295026,20:281918,22:359259,22:359258,26:359259,26:359258,32:168,32:60481,https://embedplayer2.xyz/cdn/hls/72f4a0f48112cd5afb7b29761cd2cb90/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795868.mp4	leg=32:60481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786276.mp4
 A Corte Marcial Da Nave Da Revolta (2023)	dub=18:1018332,22:255983,22:255981,26:255983,26:255981,32:53990,32:36774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784677.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781084.mp4	leg=32:60500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786383.mp4
 A Costa do Mosquito (1986)	dub=18:11120
 A Costa Rican Wedding	dub=18:1310505,22:378713,26:378713,32:255739,32:255751,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796424.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796302.mp4
@@ -624,6 +624,7 @@ A Ditadura Perfeita	dub=18:264525
 A DIVA DA MAFIA RENASCE DAS CHAMAS - MAFIA DIVA REBORN FROM THE FLAMES	dub=32:301894	leg=32:301894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797925.mp4
 A Divina Comédia (1991)	dub=20:284268
 A Divina Comédia: Inferno	dub=18:1859695,22:408776,26:408776
+A Divina Comédia: Inferno (2026)	dub=20:310517
 A DIVINDADE IMBATIVEL DA FUGA DA PRISAO	dub=32:302253	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798232.mp4
 A Divisão (2020)	dub=18:651866,20:42019,22:41192,26:41192,32:1556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803358.mp4
 A DOCE E AMADA COZINHEIRINHA	dub=32:302073	leg=32:302073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797818.mp4
@@ -1464,7 +1465,7 @@ A Lenda do Cavaleiro Verde (2021) (2021)	leg=20:153867
 A Lenda do Cavalo Prateado	dub=22:20907,26:20907,32:22731,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777606.mp4
 A Lenda do Demônio	dub=18:48624
 A lenda do diamante	dub=18:388427
-A Lenda do Dragão Milenar	dub=22:376746,22:376745,26:376746,26:376745,32:253771,32:253809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795686.mp4	leg=32:253809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795555.mp4
+A Lenda do Dragão Milenar	dub=18:74842,22:376746,22:376745,26:376746,26:376745,32:253771,32:253809,https://embedplayer2.xyz/cdn/hls/1d64985f2eea2394c20169ff83b66ca2/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795686.mp4	leg=32:253809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795555.mp4
 A Lenda do Dragão Quebra-Ossos	leg=18:47626.mp4?lang=leg
 A Lenda do Guerreiro do Fogo	dub=18:24474
 A LENDA DO HEROI MARCIAL	dub=32:301492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797652.mp4
@@ -1713,6 +1714,7 @@ A MASCARA DO BILIONARIO	dub=32:302199,32:302866,http://encontreaquix.org:80/movi
 A MASCARA DO IRMAO O JOGO DA VERDADE	dub=32:302519	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798732.mp4
 A Máscara do Zorro (1998)	dub=18:9342,20:258603,22:355705,22:355704,26:355705,26:355704,32:1682,32:61782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802989.mp4	leg=32:61782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786596.mp4
 A Mata Negra (2018)	dub=18:525176,20:1806,20:152711
+A Match in Manhattan	dub=18:1180262
 A Matéria Noturna (2022)	dub=18:874929,20:125356
 A Matriarca	dub=32:47158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783045.mp4	leg=32:61636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786371.mp4
 A Matriarca [1024535]	dub=18:1024535,22:178834,22:178796,26:178834,26:178796,32:47158,32:61636
@@ -1778,8 +1780,7 @@ A Missão	dub=22:336965,22:336964,26:336965,26:336964,32:1669,32:61705,http://en
 A Missão (1986)	dub=32:300799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805111.mp4
 A Missão de Sandy Bochechas (2024)	dub=18:831815,20:245877,22:278670,22:278669,26:278670,26:278669,32:8462,32:61703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774398.mp4	leg=32:61703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786415.mp4
 A Missy Errada (2020)	dub=18:582596,20:42026,22:45076,26:45076,32:12616,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775216.mp4
-A Mistake	dub=22:297075,22:297074,26:297075,26:297074,32:22806,32:61722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777749.mp4	leg=32:61722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786576.mp4
-A Mistake (2024)	dub=20:251026	leg=20:250226
+A Mistake (2024)	dub=20:251026,22:297075,22:297074,26:297075,26:297074,32:22806,32:61722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777749.mp4	leg=20:250226,32:61722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786576.mp4
 A Misteriosa Morte de Pérola	dub=22:394478,26:394478,32:313965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801244.mp4
 A Misteriosa Tumba de Tutancâmon (2022)	dub=18:1040775,20:151404,22:189943,26:189943
 A Moça da Limpeza (2018)	dub=18:534271,22:344542,22:344541,26:344542,26:344541,32:47224,32:61756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783063.mp4	leg=32:61756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786386.mp4
@@ -2173,7 +2174,7 @@ A Princesa e a Plebeia: Nova Aventura (2020)	dub=18:643882,20:71551,22:88666,26:
 A Princesa e o Dragao	dub=22:30362,26:30362,32:8500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774304.mp4
 A Princesa e o Feitiço do Tempo (2022)	dub=18:1027604,20:225703,22:252896,22:252895,26:252896,26:252895,32:12705,32:62132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775394.mp4	leg=32:62132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786429.mp4
 A PRINCESA E O GENERAL	dub=32:302859	leg=32:302859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798497.mp4
-A Princesa e o Piloto	dub=18:93013
+A Princesa e o Piloto	dub=18:93013	leg=18:93013.mp4?lang=leg
 A princesa e o piloto (2011)	dub=18:93013,20:2751
 A Princesa e o Sapo (2009)	dub=18:10198,22:110805,26:110805,32:8502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774337.mp4
 A Princesa Encantada (1994)	dub=20:284280
@@ -2683,7 +2684,7 @@ A Via Láctea	dub=18:89271,22:349026,26:349026,32:23135,http://encontreaquix.org
 A Viagem	dub=22:388451,22:388450,26:388451,26:388450,32:23131,32:309822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777566.mp4	leg=32:309822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800212.mp4
 A Viagem (2011)	dub=18:129,20:2254
 A Viagem (2012)	dub=20:282340
-A Viagem de Chihiro (2001)	dub=18:129,22:317448,22:309898,26:317448,26:309898,32:8531,32:62579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796826.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774049.mp4	leg=32:62579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786547.mp4
+A Viagem de Chihiro (2001)	dub=18:129,22:317448,22:309898,26:317448,26:309898,32:8531,32:62579,https://embedplayer2.xyz/cdn/hls/17a06be21fa2d0787d7d4b720b3d3545/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796826.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774049.mp4	leg=32:62579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786547.mp4
 A Viagem de Ernesto e Celestine (2022)	dub=18:947219,20:245881,22:278084,22:278083,26:278084,26:278083,32:8528,32:62524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774014.mp4	leg=32:62524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786831.mp4
 A Viagem de Fanny	dub=18:384581
 A Viagem de Heidi e Cokeman	leg=18:659063.mp4?lang=leg
@@ -2876,7 +2877,7 @@ A Voz das Sombras (2024)	dub=18:1327881,20:282639
 A Voz de Hind Rajab (2025)	dub=18:1480382,22:370009,22:370008,26:370009,26:370008,32:99888,32:99481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794570.mp4	leg=32:99481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794694.mp4
 A Voz de Makayla Uma Carta ao Mundo	dub=18:1214685,22:298474,22:298473,26:298474,26:298473,32:62735	leg=32:62735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786822.mp4
 A Voz de uma Geração	dub=22:370880,22:370879,26:370880,26:370879,32:249852,32:249868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794877.mp4	leg=32:249868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794939.mp4
-A Voz do Silêncio (2016)	dub=18:378064,22:386784,22:386783,26:386784,26:386783,32:308622,32:308633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800205.mp4	leg=32:308633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800137.mp4
+A Voz do Silêncio (2016)	dub=18:378064,22:386784,22:386783,26:386784,26:386783,32:308622,32:308633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800205.mp4	leg=32:308633,https://embedplayer2.xyz/cdn/hls/e89330365d297f8cd1e9efa1a587fa18/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800137.mp4
 A Voz Suprema do Blues	dub=18:615667,22:90723,26:90723,32:23246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777879.mp4
 A Wedding for Belle (2025)	dub=18:1501192
 A Weekend to Forget	dub=22:246160,26:246160,32:62725	leg=18:1174928.mp4?lang=leg,32:62725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786768.mp4
@@ -3214,6 +3215,7 @@ Agente H - Missão Resgate	dub=18:147655
 Agente Infiltrada (2019)	dub=18:574207,22:79318,26:79318,32:23401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777632.mp4
 Agente Infiltrado (2023)	dub=18:1102776,20:151929,22:193428,22:193427,26:193428,26:193427,32:1876,32:63216,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802953.mp4	leg=32:63216,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786973.mp4
 Agente Infiltrado (2023) (2023)	leg=20:153987
+Agente Jack	leg=18:1241725.mp4?lang=leg
 Agente Mirim (2016)	dub=18:408670,20:284316,22:100133,26:100133,32:12898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775245.mp4
 Agente Oculto (2022)	dub=18:725201,20:127402,22:167504,22:167502,26:167504,26:167502,32:54382,32:1878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784821.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802986.mp4	leg=32:63212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786944.mp4
 Agente Oculto (2022) (2022)	leg=20:153985
@@ -5334,7 +5336,7 @@ Asteroid	dub=18:876502
 Asteroid-a-Geddon	dub=18:756499
 Asteroid City (2023)	dub=18:747188,20:159725,22:219655,22:219654,26:219655,26:219654,32:54740,32:13367,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784948.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775396.mp4	leg=32:65225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786999.mp4
 Asteroid City 4K	dub=22:219656,26:219656,32:54740
-Astro Boy (2009)	dub=18:16577
+Astro Boy (2009)	dub=18:16577,https://embedplayer2.xyz/cdn/hls/4f6a9cb858c69156cce6f80b0b5aaf1a/master.txt
 Astro Kid (2019)	dub=18:580600,20:40615,22:30374,26:30374,32:8772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774106.mp4
 Asu Mare: Os Amigos	leg=18:1046064.mp4?lang=leg
 Asylum	dub=18:201022
@@ -5536,9 +5538,10 @@ Através do Fogo	dub=18:484751
 Atraves do Universo (2007)	dub=18:4688
 Atravessa a Vida	dub=22:382357,26:382357,32:301293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797207.mp4
 Atrevida: A Paixão Não Tem Regras (2023)	dub=18:1057491,20:262783,22:341813,22:341812,26:341813,26:341812,32:24084,32:65339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777732.mp4	leg=18:1057491.mp4?lang=leg,32:65339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787381.mp4
-Atriz (2023)	dub=22:398669,26:398669,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801732.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802014.mp4
+Atriz (2023)	dub=18:1324371,22:398669,26:398669,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801732.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802014.mp4
 Atsuko Oktsuka Novas Descobertas	dub=22:378006,26:378006,32:254646	leg=32:254646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795735.mp4
-Attack on Titan: O ÚLTIMO ATAQUE (2024)	dub=18:1333100,32:8784,32:65344	leg=32:65344
+Attack on Titan: O Arco e Flecha Escarlate	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=379088&versao=dub
+Attack on Titan: O ÚLTIMO ATAQUE (2024)	dub=18:1333100,32:8784,32:65344,https://embedplayer2.xyz/cdn/hls/93c3f899a27b896cf49b1d35e732b513/master.txt	leg=32:65344
 Attack on Titan: O Último Ataque (2024)	dub=18:1333100,20:258705,22:318622,22:318591,26:318622,26:318591,32:8784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774209.mp4	leg=18:1333100.mp4?lang=leg,20:261407,32:65344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787408.mp4
 Attack on Titan Parte 2 Asas da Liberadade (2015)	dub=18:330081
 Attila	dub=18:594130

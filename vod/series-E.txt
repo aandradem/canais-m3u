@@ -278,6 +278,7 @@ Esmeralda	1997	2	194
 Esmeralda - Zumruduanka		2	26
 Espada e Amores		2	42
 Espada e Fada		2	36
+Espada e Silêncio		2	9
 Espadas e Poder	2020	2	20
 Espartanos Uma Historia Real		2	8
 Especial Papado		2	5
@@ -297,7 +298,7 @@ Esquadrão de Confeiteiros		2	16
 Esquadrão de Heróis	2009	2	52
 Esquadrão Especial Winspector		2	49
 Esquadrão Especial Winspector	1990	2	49
-Esquadrão Relâmpago Changeman		2	55
+Esquadrão Relâmpago Changeman		3	55
 Esquadrão Relâmpago Changeman	1985	3	55
 Esquadrao Resgate		3	84
 Esquadrão Suicida: Isekai	2024	3	10
@@ -359,7 +360,8 @@ Estudos Sociais Crescendo na Era Digital		3	5
 Eta Mundo Melhor		3	220
 Êta Mundo Melhor!	2025	3	218
 Eternal Yesterday		3	8
-Eternally Yours		3	3
+Eternally Yours		3	4
+Eternally Yours	2026	3	3
 Eternamente Apaixonados		3	120
 Ethan o Caminhão Basculante	2017	3	26
 Etiqueta pelo Mundo		3	6
@@ -396,8 +398,8 @@ Eu Serei o Amor de Alguém		3	12
 Eu Sou a Mae Dela - Ben Onun Annesiyim		3	4
 Eu Sou Aquele		3	8
 Eu Sou Aquele	2026	3	8
-Eu Sou Franky		3	160
-Eu Sou Groot		3	10
+Eu Sou Franky		4	160
+Eu Sou Groot		4	10
 Eu sou Mae - Sandık Kokusu		4	50
 Eu sou o Conde Mais Bonito	2025	4	13
 Eu Sou o Máximo	1997	4	9
@@ -418,6 +420,7 @@ Eva, a Coruja		4	9
 Eva Longoria: Em Busca da Espanha		4	8
 Eva Longoria Em busca do Mexico		4	6
 Even a Replica Can Fall in Love		4	13
+Even Given the Worthless		4	1
 Even Given the Worthless Appraiser Class Im Actually the Strongest		4	12
 Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé (2026)		4	1
 Everlasting Longing		4	30
@@ -433,7 +436,6 @@ Evil: Contatos Sobrenaturais	2019	4	50
 Evilside		4	6
 Ex-Arm		4	12
 Exagerado		4	33
-Exagerado	2026	4	32
 ExArm		4	3
 Exception		4	8
 exception	2022	4	8

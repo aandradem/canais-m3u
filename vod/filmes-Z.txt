@@ -4,6 +4,7 @@ Z-O-M-B-I-E-S	dub=18:483980,22:317462,22:317461,26:317462,26:317461,32:20966,32:
 Z-O-M-B-I-E-S 2 (2020)	dub=18:599521,20:71692,22:317464,22:317463,26:317464,26:317463,32:34844,32:96314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780570.mp4	leg=32:96314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794094.mp4
 Z-O-M-B-I-E-S 3 (2022)	dub=18:809107,20:127087,22:166232,22:166224,26:166232,26:166224,32:59391,32:34854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786193.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780659.mp4	leg=32:96333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793936.mp4
 Z-O-M-B-I-E-S 3 4K	dub=22:167512,26:167512,32:59391
+Zaatari – Memórias do Labirinto	dub=18:515510
 Zabumba, Orquestra Popular do Nordeste	dub=18:558070,22:341808,26:341808
 Zack e Cody O Filme	dub=18:60803,22:341810,22:341809,26:341810,26:341809,32:20964,32:96319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777076.mp4	leg=32:96319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794123.mp4
 Zambezia	dub=18:133931

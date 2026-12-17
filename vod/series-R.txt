@@ -52,6 +52,7 @@ Rainhas do Reino Animal	2024	0	7
 Raio Negro	2018	0	58
 Raio X Guerra do Ira		0	2
 Raio-X: Guerra do Irã	2026	0	2
+Raised by Demons Panda Li		0	18
 Raised by Wolves		0	18
 Raising Hope		0	88
 Raízes		0	8
@@ -97,7 +98,7 @@ Reação Nuclear		0	4
 Reacao - Reaksiyon		0	13
 Reacher	2022	0	32
 Real Madrid Ate o Fim		0	3
-Real Time with Bill Maher		0	8
+Real Time with Bill Maher		1	8
 Realeza		1	8
 Realeza	2025	1	8
 Reality Z		1	10
@@ -109,12 +110,13 @@ Rebelde	2022	1	6
 Rebelde Brasil		1	405
 Rebelde (Globoplay)		1	215
 Rebelião		1	6
+Rebelião	2026	1	6
 Reboot		1	8
 ReBoot	1994	1	8
 Reboot	2022	1	8
 Reborn		1	219
 Reborn as a Cat		1	36
-Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	10
+Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	11
 Reborn to Master the Blade: From Hero-King to Extraordinary Squire		1	12
 Rebus		1	6
 Receita da Boa		1	6
@@ -139,7 +141,7 @@ Red Eye		1	12
 Red Eye	2024	1	6
 Red Light		1	10
 Red Oaks		1	26
-Red River	2026	1	23
+Red River	2026	1	24
 Red Rose		1	8
 Rede de Escuridão		1	7
 Redescobrindo o Amor		1	12
@@ -196,8 +198,8 @@ Reinício		1	3
 Reino	2025	1	12
 Reino Animal	2016	1	75
 Reino da Conquista		1	16
-Reino Selvagem		1	6
-Reinos de Fogo		1	14
+Reino Selvagem		2	6
+Reinos de Fogo		2	14
 Reinos Ocultos da África		2	6
 Reis		2	377
 Reis	2022	2	294
@@ -296,8 +298,8 @@ RFDS: Royal Flying Doctor Service	2021	2	11
 Rhythm Flow France		2	8
 Rhythm Flow Italy		2	24
 Riacho Doce		2	40
-Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School		2	12
-Rick and Morty The Anime		2	10
+Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School		3	12
+Rick and Morty The Anime		3	10
 Rick e Morty		3	91
 Rick e Morty	2013	3	29
 Rick e Morty/Rick and Morty	2013	3	91
@@ -370,6 +372,7 @@ Rock Story		3	179
 Rock Story	2016	3	179
 Rocket Power		3	71
 Rocketeer		3	6
+Rocky &amp; Hudson: Os Caubóis Gays		3	12
 Rocky & Hudson: Os Caubóis Gays		3	12
 Rocky & Hudson Os Cowboys Gays		3	12
 Roda de Fogo		3	178
@@ -394,10 +397,11 @@ Românticos Anônimos		3	8
 Românticos Anônimos	2025	3	8
 Romário, O Cara	2024	3	6
 Romelia War Chronicle		3	11
-Romina Poderosa		3	65
-Romulus	2020	3	10
-Ron Kamonohashi's Forbidden Deductions		3	36
-Ron Kamonohashis Forbidden Deductions		3	26
+Romeo x Julieta		3	24
+Romina Poderosa		4	65
+Romulus	2020	4	10
+Ron Kamonohashi's Forbidden Deductions		4	36
+Ron Kamonohashis Forbidden Deductions		4	26
 Ronaldinho Gaúcho	2026	4	3
 Rooftop Prince		4	20
 Rookie Blue		4	74
@@ -443,7 +447,8 @@ Route 187	2026	4	4
 Royal Crackers		4	20
 Royal Crackers	2023	4	16
 Royal Pains	2009	4	105
-Rozen Maiden		4	12
+Rozen Maiden		4	24
+Rozen Maiden S2		4	21
 RPG Real Estate		4	12
 RU		4	8
 Rua Augusta		4	12
@@ -476,6 +481,7 @@ Run Coyote Run		4	13
 Run the World		4	15
 Run with the Wind		4	16
 Running man		4	48
+Runway de Waratte		4	12
 RuPaul's Drag Race: All Stars		4	89
 RuPaul's Drag Race Global All Stars	2024	4	12
 RuPauls Drag Race		4	233
@@ -492,7 +498,7 @@ Russell Howard: Lubrificante		4	2
 Rusty Rivets		4	52
 Ruyi		4	20
 Ruzgarlı Tepe		4	100
-RWBY		4	116
-RWBY: Ice Queendom		4	12
-Ryukendo		4	53
-The Responder		4	10
+RWBY		5	116
+RWBY: Ice Queendom		5	105
+Ryukendo		5	53
+The Responder		5	10

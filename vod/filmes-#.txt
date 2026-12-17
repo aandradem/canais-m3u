@@ -1,8 +1,16 @@
+???	dub=18:1520326
 Μινόρε	dub=32:53441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784945.mp4	leg=32:301288,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797083.mp4
 Вниз	dub=32:307263,32:307361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799577.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799809.mp4	leg=32:307321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799705.mp4
 Голосовой помощник	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801730.mp4
+Кукушка	dub=18:1308217
+Я был спутником солнца	dub=18:264652	leg=18:264652.mp4?lang=leg
+السرب	dub=18:799258
+الليل	dub=18:836250
 المجهولة	dub=32:311334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800440.mp4
 المهايطية	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801932.mp4
+سیصد و شانزده	dub=18:296492
+شعلوں میں	dub=18:1111867
+ماریا	dub=18:1186819
 धुरंधर	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804699.mp4
 ப்யார் ப்ரேமா கல்யாணம்	dub=32:313270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801131.mp4
 ఉస్తాద్ భగత్ సింగ్	dub=32:313905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805227.mp4
@@ -10,9 +18,28 @@
 దె కాల్ హిమ్ ఓజి	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794608.mp4
 మాస్ జాతర	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794577.mp4
 ഭ്രമയുഗം	leg=32:301289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797110.mp4
+വുൾഫ്	dub=18:819910
+ท่าแร่	dub=18:1410193
+スパイダーマン	dub=18:438561
+スラムダンク 全国制覇だ！桜木花道	leg=18:338380.mp4?lang=leg
+スラムダンク 湘北最大の危機! 燃えろ桜木花道	leg=18:338382.mp4?lang=leg
+ソクラテス	dub=18:1110082
+デッド・ウォーター	dub=18:1046572
+ヘルタースケルター	leg=18:104524.mp4?lang=leg
+东极岛	leg=18:1305653.mp4?lang=leg
+名探偵コナン- 工藤新一への挑戦状	dub=18:334118
+名探偵コナンドラマスペシャル「工藤新一の復活！黒の組織との対決」	dub=18:47338
+媽, 如果我是吸血鬼	leg=18:987546.mp4?lang=leg
 宇宙大戦争	dub=32:36756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780942.mp4	leg=32:301291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797160.mp4
+志愿军：存亡之战	dub=18:1298727
 映画 ギヴン 海へ	leg=32:301290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797136.mp4
-焚城	dub=22:408177,22:407879,26:408177,26:407879,32:36756,32:53441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796170.mp4
+木兰之巾帼英豪	dub=18:694228	leg=18:694228.mp4?lang=leg
+焚城	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796170.mp4
+燃冬	leg=18:923150.mp4?lang=leg
+维和防暴队	dub=18:881544
+过家家	leg=18:1305715.mp4?lang=leg
+齐天大圣·万妖之城	leg=18:580287.mp4?lang=leg
+버티고	dub=22:408177,22:407879,26:408177,26:407879,32:36756,32:53441	leg=18:598075.mp4?lang=leg
 000 A.C	dub=22:157949,26:157949,32:1409
 000 Espécies de Abelhas	dub=32:59493	leg=18:1053600.mp4?lang=leg,32:59493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785850.mp4
 20.000 Léguas Submarinas	dub=18:173,32:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
@@ -113,6 +140,7 @@
 119 Ataque ao Pentágono	dub=32:59584	leg=32:59584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785962.mp4
 12	dub=18:20714
 12 Anos de Escravidão (2013)	dub=18:76203,20:275840,22:352193,22:352192,26:352193,26:352192,32:22034,32:59589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777495.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777519.mp4	leg=32:59589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785992.mp4
+12 Encontros Antes do Natal	dub=18:1600653
 12 Encontros de Natal (2020)	dub=18:737778
 12 Feet Deep (2017)	dub=20:152625,22:218891,26:218891,32:59594	leg=18:459928.mp4?lang=leg,32:59594,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786025.mp4
 12 Heróis (2018)	dub=18:429351,20:677,22:20884,26:20884,32:22043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777580.mp4

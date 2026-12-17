@@ -2322,9 +2322,8 @@
 1	11	leg	19:61527/1/11.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/2700/11.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3006449.mp4
 1	12	dub	23:307996,27:307996
 1	12	leg	19:61527/1/12.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/2700/12.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3006450.mp4
-@GATE24 The Border	2026
+@GATE24 The Border (2026)
 1	1	dub	23:390585,27:390585,33:311169
-1	1	leg	33:311169
 @Gatilho
 1	1	dub	23:336591,27:336591,33:140775,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846822.mp4
 1	2	dub	23:336592,27:336592,33:140776,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846823.mp4

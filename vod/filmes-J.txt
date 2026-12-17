@@ -491,7 +491,7 @@ Juice WRLD: Into the Abyss (2021)	leg=18:888491.mp4?lang=leg,20:155891
 Juiz Arqueiro	dub=18:264518
 Juízo	dub=18:151401
 Juízo Final	dub=18:13460,22:406429,26:406429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085570.mp4
-Jujutsu Kaisen 0: O Filme (2021)	dub=18:810693,22:174618,22:174617,26:174618,26:174617,32:9718,32:76105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774459.mp4	leg=18:810693.mp4?lang=leg,32:76105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789478.mp4
+Jujutsu Kaisen 0: O Filme (2021)	dub=18:810693,22:174618,22:174617,26:174618,26:174617,32:9718,32:76105,https://embedplayer2.xyz/cdn/hls/274c0492fb72a1f142bb41e2ad8a560f/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774459.mp4	leg=18:810693.mp4?lang=leg,32:76105,https://embedplayer2.xyz/cdn/hls/bec00ddbed1a4e2ce5b006c47b1b3405/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789478.mp4
 JUJUTSU KAISEN: Execução	leg=18:1539104.mp4?lang=leg
 JUJUTSU KAISEN Hidden Inventory Premature Death - The Movie	dub=22:381788,26:381788,32:301123	leg=32:301123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796956.mp4
 Julgamento	dub=18:105516

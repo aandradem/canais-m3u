@@ -227,6 +227,7 @@ Um Cadáver para Sobreviver (2016)	dub=20:287170
 Um Caipira em Bariloche (1973)	dub=18:147607,20:62637
 Um Caminho de Luz	dub=18:17893	leg=18:17893.mp4?lang=leg
 um campo aberto	dub=18:1567975,22:406900,22:406899,26:406900,26:406899
+Um Candango na Belacap	dub=18:267313
 Um Canto de Esperança (1997)	dub=18:77223,22:141546,26:141546,32:32442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779803.mp4
 Um Cão Latindo Para a Lua	dub=22:367061,26:367061,32:98033	leg=32:98033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794363.mp4
 Um Cão Para Dois	dub=18:583724,22:152011,22:152010,26:152011,26:152010,32:43150,32:93321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782136.mp4	leg=32:93321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793460.mp4
@@ -391,6 +392,7 @@ Um Fantasma na Batalha (2025)	dub=18:1275151,20:275359,22:348843,22:348842,26:34
 Um Fantasma na Batalha 4K	dub=22:350383,26:350383,32:59017
 Um Fascinante Novo Mundo (2021)	dub=18:506281,20:284616,22:189334,22:189326,26:189334,26:189326,32:43168,32:93433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782262.mp4	leg=32:93433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793329.mp4
 Um Faz de Conta que Acontece (2008)	dub=18:10202,20:2715,22:103981,26:103981,32:34796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780495.mp4
+Um Feliz Natal Real	dub=18:1311850
 Um Fiasco de Férias (2024)	dub=18:1387866,20:252075,22:298901,22:298900,26:298901,26:298900,32:300945,32:20274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796789.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777051.mp4	leg=20:261250,32:93439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793365.mp4
 Um Filho (2022)	dub=18:806368,20:151705,22:192116,22:192092,26:192116,26:192092,32:32486,32:93445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780113.mp4	leg=32:93445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793420.mp4
 Um Filho Perigoso	dub=18:522773,22:281333,22:281332,26:281333,26:281332,32:93444	leg=32:93444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793394.mp4
@@ -601,6 +603,7 @@ Um Natal Cor-de-Rosa	dub=18:311218
 Um Natal de Cinderela	dub=18:426808
 Um Natal de Descobertas (2014)	dub=18:299584,20:71682,22:354283,22:354282,26:354283,26:354282,32:40402,32:93753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781685.mp4	leg=32:93753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793715.mp4
 Um Natal de União	dub=18:631402,22:144398,22:144388,26:144398,26:144388,32:40406,32:93758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781747.mp4	leg=32:93758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793252.mp4
+Um Natal Diferente	dub=18:1197662
 Um Natal em Biltmore (2023)	dub=18:1064137,20:279534,22:354001,22:354000,26:354001,26:354000,32:1243,32:93763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796000.mp4	leg=32:93763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793288.mp4
 Um Natal em Família	dub=22:362271,26:362271,32:53384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785061.mp4
 Um Natal em Família Diferente	dub=18:874194,22:185256,22:185255,26:185256,26:185255,32:53289,32:93772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784614.mp4	leg=32:93772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793353.mp4
@@ -753,6 +756,7 @@ Um Século em 43 Minutos	dub=22:385043,26:385043,32:307661,http://encontreaquix.
 UM SEGREDO CHAMADO VOCE	dub=32:302790	leg=32:302790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798680.mp4
 Um Segredo de Natal na Escócia	dub=18:1145635
 Um Segredo Entre Nós	dub=18:7353
+Um Segredo Mágico	dub=18:1358305
 Um Sem Juízo, Outro Sem Razão (1991)	dub=18:23303
 Um Semestre Épico para o Amor	dub=22:402043,26:402043	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802583.mp4
 Um Senhor Estagiário (2015)	dub=18:257211,20:260331,22:343061,22:343060,26:343061,26:343060,32:20434,32:93988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776892.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776935.mp4	leg=18:257211.mp4?lang=leg,32:93988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793861.mp4
@@ -923,6 +927,7 @@ Uma Cura de Outro Mundo	dub=18:510657,22:407061,22:407060,26:407061,26:407060	le
 Uma Dobra no Tempo	dub=22:21368,26:21368,32:59096,32:34806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785843.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780619.mp4
 Uma Dobra no Tempo 4K	dub=22:358165,26:358165,32:59096
 Uma Doce Revolução	dub=18:693730,22:193439,22:193438,26:193439,26:193438,32:32780,32:94242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779943.mp4	leg=32:94242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793511.mp4
+Uma Dragão Carente	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1359607&versao=dub
 Uma Dupla Quase Perfeita (1989)	dub=18:6951
 Uma e Haggen: Mitos (2024)	dub=18:580988,20:253125,22:301985,22:301984,26:301985,26:301984,32:11683,32:94253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774724.mp4	leg=32:94253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793619.mp4
 Uma Emboscada para o Rei (2022)	dub=18:991247,20:288760,32:251447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805002.mp4
@@ -1119,6 +1124,7 @@ Uma Nota para o Amor (2023)	dub=18:848987,20:289870,22:369223,22:369222,26:36922
 Uma Nova Chance (2017)	dub=18:503616,20:2729
 Uma Nova Educação	dub=22:254788,22:254787,26:254788,26:254787,32:20643,32:94596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776902.mp4	leg=32:94596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793787.mp4
 Uma Nova Educação (2022)	dub=20:227957
+Uma Nova Onda de Liberdade: A História do Madame Satã	dub=18:627553
 Uma Nova Paixão (2020)	dub=18:540414,22:286368,22:286367,26:286368,26:286367,32:43269,32:94601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782476.mp4	leg=32:94601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793819.mp4
 Uma Nova Tocaia	dub=18:9409,22:363927,26:363927,32:53705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784658.mp4
 Uma Nuvem no Ceu	dub=22:103149,26:103149,32:52516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784243.mp4
@@ -1396,6 +1402,7 @@ Utama (2022)	leg=20:158522
 UTI Zumbi (2019)	leg=20:158524
 Utopía	dub=18:1485122
 Utopia Distopia	dub=18:740842,22:284531,26:284531
+Utopia e Barbárie	dub=18:157291
 Utopia Muda	dub=18:1262577,22:385667,22:385666,26:385667,26:385666,32:53770,32:307699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784648.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800026.mp4	leg=32:307696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799952.mp4
 Utopia Tropical	dub=18:1174816,22:363190,26:363190,32:53489
 Uýra - A Retomada da Floresta	dub=18:967831,22:341773,26:341773

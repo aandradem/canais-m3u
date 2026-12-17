@@ -47,7 +47,8 @@ Bake Off Brasil - Cereja do Bolo		0	31
 Bake Off Brasil Mao na Massa		0	136
 BAKI-DOU: O Samurai Invencível	2026	0	25
 Baki Hanma	2021	0	39
-Baki - O Campeão	2018	0	37
+Baki - O Campeão	2018	0	39
+Baki the Grappler		0	24
 Bakuage Sentai Boonboomger		0	48
 Bakugan		0	48
 Bakugan 3.1	2023	0	13
@@ -97,7 +98,7 @@ Bar do Gogó		0	30
 Barakamon		0	12
 Barão 40		0	4
 Barbapapa Uma Grande Familia		0	50
-Bárbaros		0	38
+Bárbaros		1	38
 Barbearia do Pão		1	65
 Barbie: Dreamhouse Adventures	2018	1	26
 Barbie Dreamhouse Adventures: Go Team Roberts	2019	1	26
@@ -159,6 +160,7 @@ Batman: Os Bravos e Destemidos	2008	1	65
 Battle Camp		1	10
 Battle Creek		1	13
 Battle Game in 5 Seconds		1	12
+Battle Girl High School: Battle Girl Project		1	12
 Battle Spirits: Burning Soul		1	50
 Battle Spirits ZEKKAI NO KU (2026)		1	5
 Battlestar Galactica	2004	1	71
@@ -196,8 +198,8 @@ Bebes Assassinos Todos os Dias		1	12
 Bebês em Foco		1	6
 Bebidas, Apostas e Sexo		1	3
 Bebidas do Mundo com Shay Mitchell	2024	1	1
-Beckham		1	4
-Beckham: Salve Nosso Time		1	4
+Beckham		2	4
+Beckham: Salve Nosso Time		2	4
 Becoming Elizabeth		2	8
 Becoming Elizabeth	2022	2	8
 Bee e o Gatiorrinho	2014	2	16
@@ -242,6 +244,7 @@ Bem Juntinhos	2021	2	13
 Bem-vindo à Família: O Assassinato de Dan Markel (2026)		2	4
 Bem-vindo à Família Plath		2	68
 Bem-vindo a Utmark		2	8
+Bem-vindo ao consultório de Irabu		2	11
 Bem-Vindos à Austrália		2	6
 Bem-vindos à Terra	2021	2	6
 Bem-Vindos à Vizinhança		2	7
@@ -295,9 +298,9 @@ Between		2	12
 Between Lands		2	10
 Between the Sky and Sea		2	5
 Beyaz Yalan		2	6
-Beyblade	2001	2	51
-Beyblade Burst	2016	2	51
-Beyblade Burst Rise		2	26
+Beyblade	2001	3	51
+Beyblade Burst	2016	3	51
+Beyblade Burst Rise		3	26
 Beyblade Burst: Surge		3	26
 Beyblade Burst Turbo		3	51
 Beyblade: Metal Fusion		3	51
@@ -309,6 +312,7 @@ Bibi de A Força do Querer	2025	3	60
 Bicampeas		3	3
 Bicrossers	1985	3	34
 Biduzidos		3	1
+Big Ang		3	1
 Big Bang: A Teoria		3	279
 Big Blue	2021	3	52
 Big Blue: O Grande Oceano		3	52
@@ -362,7 +366,7 @@ Black Box		3	13
 Black Bullet		3	11
 Black Butler	2008	3	77
 Black Cat	2024	3	20
-Black Clover	2017	3	301
+Black Clover	2017	3	302
 Black Doves	2024	3	12
 Black Dynamite	2012	3	10
 Black Earth Rising		3	8
@@ -393,11 +397,12 @@ Blade of the Immortal		3	13
 Blade Runner	2099	3	8
 Blade Runner 2099	2099	3	8
 Blade Runner: Black Lotus		3	13
-Blades of the Guardians		3	15
-Blanca		3	12
-BlazBlue Alter Memory		3	8
-Blaze and the Monster Machines		3	20
-Blaze e os Monster Machines		3	20
+Bladedance of Elementalers		3	12
+Blades of the Guardians		4	15
+Blanca		4	12
+BlazBlue Alter Memory		4	8
+Blaze and the Monster Machines		4	20
+Blaze e os Monster Machines		4	20
 Bleach	2004	4	1058
 Bleach: Thousand-Year Blood War	2025	4	50
 Blend S		4	8
@@ -493,11 +498,11 @@ Bonnie e Clyde		4	2
 Bonnie e Clyde	2013	4	2
 Boo, Bitch		4	8
 Booba	2014	4	105
-Boogie Oogie		4	185
-Boogie Oogie	2014	4	185
-Boogiepop and Others		4	15
-Boogiepop wa Warawanai		4	18
-Boogye		4	13
+Boogie Oogie		5	185
+Boogie Oogie	2014	5	185
+Boogiepop and Others		5	15
+Boogiepop wa Warawanai		5	18
+Boogye		5	13
 Bookie		5	16
 Boom Box: Música e Traição		5	4
 Boondocks	2005	5	55
@@ -516,7 +521,7 @@ Bosé		5	6
 Bosques da Peni_nsula Iberica A Vida no Limite		5	2
 Bosques da Península Ibérica: A Vida no Limite	2021	5	2
 BOSS	2009	5	8
-Boston Blue	2025	5	22
+Boston Blue	2025	5	23
 Botan Kamiina Fully Blossoms When Drunk	2026	5	12
 Botched By Nature		5	8
 Botched By Nature	2016	5	7
@@ -593,11 +598,11 @@ Britannia	2018	5	27
 Broadchurch		5	21
 Brockmire		5	8
 Broken of Love		5	8
-Brooklyn Nine Nine		5	153
-Brooklyn Nine-Nine: Lei e Desordem		5	152
-Brotherhood		5	64
-Brotherhood	2006	5	29
-Brothers		5	4
+Brooklyn Nine Nine		6	153
+Brooklyn Nine-Nine: Lei e Desordem		6	152
+Brotherhood		6	64
+Brotherhood	2006	6	29
+Brothers		6	4
 Brothers	2026	6	8
 Bruce Lee: A Lenda		6	50
 Brutalt Broderskab: Bandidos		6	5
@@ -628,7 +633,7 @@ Bulletproof		6	6
 Bump		6	20
 Bungo and Alchemist -Gears of Judgement- (2020)		6	13
 Bungo Stray Dogs	2016	6	147
-Bungo Stray Dogs WAN!		6	12
+Bungo Stray Dogs WAN!		6	21
 Búnker		6	8
 Bunnicula, O Vampiro Coelho		6	104
 Buraco - Cukur		6	132
