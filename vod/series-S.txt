@@ -496,7 +496,7 @@ Silent Truth		4	9
 Silicon Valley		4	53
 Silly Sundays	2023	4	78
 Silo	2023	4	30
-Silver Spoon		4	17
+Silver Spoon		4	21
 SilverHawks	1986	4	63
 Silvio Santos: Vale Mais do que Dinheiro!	2024	5	8
 Silvio Santos Vale Mais Que Dinheiro		5	8
@@ -823,7 +823,6 @@ Steven Universo		8	180
 Steven Universo: Futuro	2019	8	20
 Stick	2025	8	17
 STM: Seja Você Mesma		8	15
-Stop!! Hibari-kun!		8	21
 Stories da Mansão	2024	8	16
 StoryBots: Hora da Resposta		8	22
 Strange Angel		8	10
@@ -837,7 +836,6 @@ Street Food- Ásia		8	9
 Strike		8	23
 Strike Back		8	80
 Strike the Blood		8	47
-Strike Witches		8	32
 Strip Law	2026	8	10
 Strobe Edge		8	12
 Strong Girl Nam soon		8	16
@@ -898,8 +896,8 @@ Super Amigos	1973	8	16
 Super Campeões	1983	8	53
 Super Campeoes Road To	2002	8	52
 Super Campeões: Rumo ao Sonho	2001	8	52
-Super Choque	2000	9	52
-Super Crooks		9	13
+Super Choque	2000	8	52
+Super Crooks		8	13
 Super Cubo	2025	9	12
 Super Dragon Ball Heroes	2018	9	119
 Super Drags	2018	9	5
@@ -961,7 +959,6 @@ Sutura	2024	9	8
 Sutura A Vida por um Fio		9	8
 Suzhal: Vórtice		9	8
 Suzuka		9	24
-Suzumiya Haruhi-chan no Yuuutsu		9	15
 Swagger	2021	9	18
 Swat Kats: O Esquadrão Radical	1993	9	26
 Sweet Home	2020	9	26

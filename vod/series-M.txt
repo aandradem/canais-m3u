@@ -338,7 +338,6 @@ Mecânica em Família		3	8
 Mechanical Marie		3	12
 Med Cezir Vidas Alheias		3	146
 Medabots	1999	3	129
-Medaka Box		3	23
 Medaka Kuroiwa is Impervious to My Charms		3	12
 Medalha de Honra		3	8
 Medalist	2025	3	22
@@ -398,7 +397,7 @@ Memórias do 11 de Setembro		3	6
 Memories Of The Alhambra		3	16
 Memory of a Killer		3	9
 Men in Kilts- A Roadtrip with Sam and Graham		3	8
-Menaces		4	26
+Menaces		3	26
 Mendirman Jaloliddin - Bozkır Arslanı Celaleddin		4	30
 Menem The President Show		4	6
 Menendez e Menudo: Boys Betrayed		4	3
@@ -498,7 +497,7 @@ Meu Nome é Farah	2023	4	130
 Meu Nome é Liberdade	2015	4	6
 Meu nome é Melek - Benim Adım Melek		4	50
 Meu Nome é Preta	2026	4	4
-Meu nome e Zehra - Adı Zehra		5	14
+Meu nome e Zehra - Adı Zehra		4	14
 Meu Pai é Inventor		5	16
 Meu Pai e Outros Vexames	2021	5	8
 Meu pai, o Assassino do Zodíaco	2020	5	4
@@ -598,7 +597,7 @@ Minha Juventude - Ai de Mim - Gencligim Eyvah		5	17
 Minha Lady Jane	2024	5	8
 Minha Mae Ancara - Annem Ankara		5	15
 Minha Mãe com seu Pai	2025	5	20
-Minha Mãe Cozinha Melhor Que a Sua		6	10
+Minha Mãe Cozinha Melhor Que a Sua		5	10
 Minha Mana Apelona		6	12
 Minha Menina	2018	6	92
 Minha Menina - Kizim		6	92
@@ -698,7 +697,7 @@ Mocro Maffia		6	8
 Modernos de Meia Idade		6	10
 Mohi El Deen Ibn Arabi		6	30
 Molang		6	130
-Molly McGee e o Fantasma		7	40
+Molly McGee e o Fantasma		6	40
 Mom	2013	7	170
 Momentary Lily		7	14
 Momentos de calma		7	6
@@ -789,7 +788,6 @@ MOURINHO		7	3
 Mouse		7	20
 Move		7	5
 Movidos a Diesel	2016	7	75
-Moyashimon		7	19
 Mr. Bean		7	14
 Mr. Bean A Série		7	14
 Mr. Bean: A Série Animada	2002	7	128
@@ -798,8 +796,8 @@ Mr Heart		7	9
 Mr. Iglesias		7	10
 Mr Inbetween		7	26
 Mr. Magoo	1960	7	59
-Mr McMahon		8	6
-Mr. Mercedes		8	30
+Mr McMahon		7	6
+Mr. Mercedes		7	30
 Mr. Mikami's Classroom		8	10
 Mr Mikamis Classroom		8	10
 Mr Osomatsu		8	95
@@ -898,8 +896,8 @@ My Dress-Up Darling	2022	8	36
 My Ex&#039;s Wedding		8	5
 My Ex's Wedding (2026)		8	6
 My Fellow Citizens		8	36
-My First Girlfriend is a Gal		9	10
-My Friends Little Sister Has It In for Me		9	12
+My First Girlfriend is a Gal		8	10
+My Friends Little Sister Has It In for Me		8	12
 My Gift Lvl 9999 Unlimited Gacha		9	12
 My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I&#039;m Out for Revenge!		9	2
 My Happy End		9	16

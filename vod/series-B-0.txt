@@ -2027,19 +2027,6 @@
 1	24	leg	https://nsrv.classotaku.app/file/classgg/5994/24.mp4
 1	25	leg	https://nsrv.classotaku.app/file/classgg/5994/25.mp4
 1	26	leg	https://nsrv.classotaku.app/file/classgg/5994/26.mp4
-@Bakuten!!
-1	1	leg	19:112601/1/1.mp4?lang=leg
-1	2	leg	19:112601/1/2.mp4?lang=leg
-1	3	leg	19:112601/1/3.mp4?lang=leg
-1	4	leg	19:112601/1/4.mp4?lang=leg
-1	5	leg	19:112601/1/5.mp4?lang=leg
-1	6	leg	19:112601/1/6.mp4?lang=leg
-1	7	leg	19:112601/1/7.mp4?lang=leg
-1	8	leg	19:112601/1/8.mp4?lang=leg
-1	9	leg	19:112601/1/9.mp4?lang=leg
-1	10	leg	19:112601/1/10.mp4?lang=leg
-1	11	leg	19:112601/1/11.mp4?lang=leg
-1	12	leg	19:112601/1/12.mp4?lang=leg
 @Balacobaco
 1	1	dub	19:45652/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3049058.mp4
 1	2	dub	19:45652/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3049059.mp4
@@ -4033,3 +4020,16 @@
 2	6	dub	23:381072,27:381072
 2	7	dub	23:381073,27:381073
 2	8	dub	23:381074,27:381074
+@Barracuda Queens	2023
+1	1	dub	19:225152/1/1,21:231946,23:197056,27:197056,33:134514,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841113.mp4
+1	2	dub	19:225152/1/2,21:231943,23:197057,27:197057,33:134515,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841114.mp4
+1	3	dub	19:225152/1/3,21:231955,23:197058,27:197058,33:134516,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841115.mp4
+1	4	dub	19:225152/1/4,21:231945,23:197059,27:197059,33:134517,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841116.mp4
+1	5	dub	19:225152/1/5,21:231944,23:197060,27:197060,33:134518,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841117.mp4
+1	6	dub	19:225152/1/6,21:231948,23:197061,27:197061,33:134519,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841118.mp4
+2	1	dub	19:225152/2/1
+2	2	dub	19:225152/2/2
+2	3	dub	19:225152/2/3
+2	4	dub	19:225152/2/4
+2	5	dub	19:225152/2/5
+2	6	dub	19:225152/2/6

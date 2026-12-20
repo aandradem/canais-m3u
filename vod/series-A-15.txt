@@ -1,13 +1,3 @@
-@Assassinato do Primeiro-Ministro
-1	1	dub	21:77988,23:137469,27:137469,33:134145,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840779.mp4
-1	2	dub	21:77989,23:137470,27:137470,33:134146,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840780.mp4
-1	3	dub	21:77990,23:137471,27:137471,33:134147,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840781.mp4
-1	4	dub	21:77991,23:137472,27:137472,33:134148,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840782.mp4
-1	5	dub	21:77992,23:137473,27:137473,33:134149,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840783.mp4
-@Assassinato em Boston Raizes Furia e Acerto de Contas
-1	1	dub	23:360236,27:360236
-1	2	dub	23:360237,27:360237
-1	3	dub	23:360238,27:360238
 @Assassinato em Middle Beach	2020
 1	1	dub	19:112111/1/1,21:237509,23:108902,27:108902,33:116933,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2959202.mp4
 1	2	dub	19:112111/1/2,21:237507,23:108903,27:108903,33:116934,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2959203.mp4
@@ -2770,3 +2760,17 @@
 @Os Amores de Anne
 1	1	dub	23:343611,27:343611
 1	2	dub	23:343612,27:343612
+@Os Assassinatos da Mandala
+1	1	dub	23:337824,27:337824
+1	2	dub	23:337825,27:337825
+1	3	dub	23:337826,27:337826
+1	4	dub	23:337827,27:337827
+1	5	dub	23:337828,27:337828
+1	6	dub	23:337829,27:337829
+1	7	dub	23:337830,27:337830
+1	8	dub	23:337831,27:337831
+@The Accident
+1	1	dub	23:283142,27:283142
+1	2	dub	23:283143,27:283143
+1	3	dub	23:283144,27:283144
+1	4	dub	23:283145,27:283145

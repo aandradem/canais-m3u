@@ -1,12 +1,3 @@
-@Clássico Americano	2026
-1	1	dub	19:283228/1/1,21:295850,23:373502,27:373502,33:251899,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026156.mp4
-1	2	dub	19:283228/1/2,21:295851,23:373503,27:373503,33:251900,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026157.mp4
-1	3	dub	19:283228/1/3,21:295852,23:375130,27:375130,33:252628,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026158.mp4
-1	4	dub	19:283228/1/4,21:296644,23:376056,27:376056,33:252629,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026159.mp4
-1	5	dub	19:283228/1/5,21:297578,23:376962,27:376962,33:254013,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026160.mp4
-1	6	dub	19:283228/1/6,21:297579,23:377749,27:377749,33:254389,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026161.mp4
-1	7	dub	19:283228/1/7,23:379673,27:379673,33:256289,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026162.mp4
-1	8	dub	23:379674,27:379674,33:256290,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026163.mp4
 @Classroom of the Elite
 1	1	dub	19:72517/1/1,23:238024,23:237999,27:238024,27:237999,33:36791,https://nsrv.classotaku.app/file/classgg/7070/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2883933.mp4
 1	1	leg	19:72517/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/1573/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3003259.mp4
@@ -3971,3 +3962,10 @@
 1	3	leg	33:264030
 1	4	dub	33:264031
 1	4	leg	33:264031
+@Como Se Tornar um Chefe do Crime
+1	1	dub	23:226192,27:226192,33:137408,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843553.mp4
+1	2	dub	23:226193,27:226193,33:137409,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843554.mp4
+1	3	dub	23:226194,27:226194,33:137410,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843555.mp4
+1	4	dub	23:226195,27:226195,33:137411,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843556.mp4
+1	5	dub	23:226196,27:226196,33:137412,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843557.mp4
+1	6	dub	23:226197,27:226197,33:137413,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843558.mp4

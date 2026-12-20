@@ -1,10 +1,3 @@
-@Como Se Tornar um Chefe do Crime
-1	1	dub	23:226192,27:226192,33:137408,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843553.mp4
-1	2	dub	23:226193,27:226193,33:137409,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843554.mp4
-1	3	dub	23:226194,27:226194,33:137410,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843555.mp4
-1	4	dub	23:226195,27:226195,33:137411,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843556.mp4
-1	5	dub	23:226196,27:226196,33:137412,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843557.mp4
-1	6	dub	23:226197,27:226197,33:137413,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843558.mp4
 @Como Se Tornar um Líder de Seita
 1	1	dub	23:204938,27:204938,33:137414,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843559.mp4
 1	2	dub	23:204939,27:204939,33:137415,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843560.mp4
@@ -2143,3 +2136,7 @@
 7	202	dub	23:242406,27:242406,33:100297,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2818434.mp4
 7	203	dub	23:242407,27:242407,33:100298,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2818435.mp4
 7	204	dub	23:242408,27:242408,33:100299,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2818436.mp4
+@Conversando com um serial killer A Mente de Charles Manson
+1	1	dub	19:330320/1/1,23:392343,27:392343,33:312484
+1	2	dub	19:330320/1/2,23:392344,27:392344,33:312485
+1	3	dub	19:330320/1/3,23:392345,27:392345,33:312486

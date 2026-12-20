@@ -49,7 +49,6 @@ Bakugan 3.1	2023	0	13
 Bakuman		0	75
 Bakumatsu Kikansetsu Irohanihoheto		0	3
 Bakuretsu Hunters		0	26
-Bakuten!!		0	12
 Balacobaco		0	163
 Balaraw: A Ilha de Sangue		0	6
 Ballard: Crimes Sem Resposta	2025	0	10
@@ -98,7 +97,7 @@ Barganha	2022	0	6
 Barra Brava		0	8
 Barra Bravas		0	8
 Barrabrava		0	16
-Barracuda Queens	2023	1	12
+Barracuda Queens	2023	0	12
 Barrados no Baile	1990	1	171
 Barrados no Baile: Nova Geração	2008	1	114
 Barras Invisiveis		1	16
@@ -198,7 +197,7 @@ Beleza Fatal	2025	1	40
 Beleza Impiedosa	2022	1	12
 Beleza Interior		1	16
 Beleza Plástica		1	8
-Beleza Pura	2008	2	258
+Beleza Pura	2008	1	258
 Beleza Sombrias		2	13
 Beleza Verdadeira	2020	2	16
 Belgravia	2020	2	6
@@ -298,7 +297,7 @@ Billy Joel And So It Goes		2	2
 Billy the Kid	2022	2	24
 Binbou Shimai Monogatari		2	10
 Binbougami Ga!		2	13
-Binchou-tan		3	3
+Binchou-tan		2	3
 Biohackers		3	12
 Biologia Avançada		3	34
 Bipolar		3	12
@@ -398,7 +397,7 @@ Boate Kiss: A Tragédia de Santa Maria	2023	3	5
 Bob Burnquist: A Lenda do Skate	2024	3	4
 Bob Esponja Calça Quadrada	1999	3	483
 Bob, o Construtor		3	52
-Bob's Burgers	2011	4	447
+Bob's Burgers	2011	3	447
 Bob Zoom	2012	4	22
 Bobby e Giada na Itália		4	4
 Bobby e Sophie: Delícias à Beira-Mar		4	3
@@ -498,7 +497,7 @@ Breeders	2020	4	30
 Breeze By The Sea		4	12
 Brega & Chique	1987	4	247
 Brene Brown Atlas do Coracao		4	5
-Briarpatch		5	10
+Briarpatch		4	10
 Brickleberry	2012	5	36
 Bridgerton	2020	5	32
 Brigada Costa del Sol		5	13

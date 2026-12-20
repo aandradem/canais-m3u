@@ -702,7 +702,7 @@ Acampamento Mágico	2026	7	22
 Acapulco	2021	7	40
 Acapulco Shore	2014	7	89
 Ace Attorney		7	47
-Ace of the Diamond		7	201
+Ace of the Diamond		7	200
 Aceleradas		7	10
 Acerto de Contas		7	79
 Acesso Total- Botafogo		7	8
@@ -762,7 +762,6 @@ After School Doctor		7	10
 After the Rain		7	12
 After War Gundam X		7	39
 Afterglow		7	7
-Afterschool Hanakokun		7	8
 Against the Current	2026	7	47
 Agarre Seu Amor		7	24
 Agate		7	30
@@ -798,7 +797,7 @@ Agora Muppets	2020	7	6
 Agora Terminamos		7	16
 Água Viva	1980	7	218
 Águas do Norte	2021	7	6
-Águas Impuras	2023	8	7
+Águas Impuras	2023	7	7
 Águia de Fogo	1984	8	19
 Ah, Meu Fantasma	2015	8	16
 Ah, o Natal...		8	6
@@ -810,7 +809,6 @@ Ahsoka	2023	8	8
 AI Girl (2026)		8	7
 Ai Yori Aoshi		8	24
 Aika		8	7
-AIKa ZERO		8	2
 Aikatsu!		8	26
 Aile: Laços De Paixão	2023	8	152
 Ainda Acordados	2023	8	8
@@ -898,8 +896,8 @@ Alice e Lewis		8	76
 Alice in Borderland	2020	8	22
 Alice na Doceria das Maravilhas		8	25
 Alice or Alice: Siscon Niisan to Futago no Imouto		8	12
-Alien: Earth	2025	9	8
-Alien TV		9	26
+Alien: Earth	2025	8	8
+Alien TV		8	26
 Alienígenas do Passado	2010	9	237
 Aliens entre Nós	2021	9	8
 Alif - Alif		9	19
@@ -998,8 +996,8 @@ Amigas para Sempre		9	26
 Amigas & Rivais	2007	9	185
 Amigas Unidas Contra o Peso		9	26
 Amigos da Faculdade	2017	9	16
-Amigos de Longa Data	2024	10	17
-Amigos Sexo e Jogos	2026	10	8
+Amigos de Longa Data	2024	9	17
+Amigos Sexo e Jogos	2026	9	8
 Amigos Sexo e Jogos (2026)	2026	10	8
 Amigos Sorridentes		10	27
 Amizade Dolorida		10	15
@@ -1098,8 +1096,8 @@ Amor Real		10	95
 Amor Rural		10	12
 Amor Sadico		10	24
 Amor Secreto		10	150
-Amor Sem Fim	2023	11	114
-Amor Sem Fim - Kara Sevda		11	74
+Amor Sem Fim	2023	10	114
+Amor Sem Fim - Kara Sevda		10	74
 Amor sem Idade	2024	11	8
 Amor sem Igual	2019	11	149
 Amor Sem Receita	2024	11	8
@@ -1198,8 +1196,8 @@ Anitore! EX		11	12
 Anitta: Made in Honório	2020	11	6
 Anjo da Morte	2020	11	28
 Anjo do Amor		11	16
-Anjo Loiro com Sangue no Cabelo	2021	12	5
-Anjo Mau		12	196
+Anjo Loiro com Sangue no Cabelo	2021	11	5
+Anjo Mau		11	196
 Anjos caem às vezes		12	24
 Anjos da Guarda		12	16
 Anjos Ignorantes	2022	12	8
@@ -1298,8 +1296,8 @@ Aqui Quem Fala é o Zodíaco	2024	12	3
 Ar Momentâneo		12	6
 ARA San Juan: O Submarino que Desapareceu	2024	12	8
 Araburu Kisetsu no Otome-domo yo.		12	11
-Araguaia		13	232
-Arakawa Under the Bridge		13	13
+Araguaia		12	232
+Arakawa Under the Bridge		12	13
 Arashis Diary Voyage		13	23
 Arata Kangatari		13	11
 Arcana Famiglia		13	13
@@ -1398,8 +1396,8 @@ As Canalhas	2013	13	13
 As Células de Yumi		13	36
 As Cheerleaders do Dallas Cowboys		13	21
 As Confissões de Gypsy Rose	2024	13	6
-As Criancas do Paraiso - Cennetin Cocuklari		14	34
-As Criancas Que Amamos		14	13
+As Criancas do Paraiso - Cennetin Cocuklari		13	34
+As Criancas Que Amamos		13	13
 As Crônicas de Evermoor	2014	14	24
 As Crônicas de Gumball		14	6
 As Crônicas de Shannara	2016	14	20
@@ -1498,8 +1496,8 @@ Assassímio da Marvel		14	20
 Assassinas		14	6
 Assassination Classroom	2015	14	47
 Assassinato de uma Sexta à Noite	2022	14	22
-Assassinato do Primeiro-Ministro		15	5
-Assassinato em Boston Raizes Furia e Acerto de Contas		15	3
+Assassinato do Primeiro-Ministro		14	5
+Assassinato em Boston Raizes Furia e Acerto de Contas		14	3
 Assassinato em Middle Beach	2020	15	4
 Assassinato na Casa Branca	2025	15	8
 Assassinato na Cidade da Bola de Espelhos		15	2
@@ -1598,8 +1596,8 @@ AZUR LANE		15	12
 AzurLane: Slow Ahead!	2021	15	24
 O Amor Não Espera (2024)		15	10
 Os Amores de Anne		15	2
-Os Assassinatos da Mandala		16	8
-The Accident		16	4
+Os Assassinatos da Mandala		15	8
+The Accident		15	4
 The Adventures of a Demon Kings Daughter		16	14
 The Alchemists Rise		16	13
 The All Devouring Whale Homecoming		16	12

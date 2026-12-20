@@ -393,12 +393,11 @@ Chitose Is in the Ramune Bottle		3	13
 Chivalry of a Failed Knight		3	12
 Chloe		3	6
 Chobits		3	25
-Choboraunyopomi Gekijou Ai Mai Mii		3	37
 Chocolate (2019)		3	16
 Chocolate com Pimenta	2003	3	318
 Choose Earth (2025)		3	4
 Chopped: Doce Desafio		3	26
-Chopped Junior		4	65
+Chopped Junior		3	65
 Chopped: Nova Geração	2021	4	5
 Choque de Cultura		4	34
 Choque de Cultura: A Série	2025	4	4
@@ -498,7 +497,7 @@ Classe dos Heróis Fracos	2022	4	16
 Classe Mortal		4	10
 Classes		4	8
 Classic Stars		4	13
-Clássico Americano	2026	5	8
+Clássico Americano	2026	4	8
 Classroom of the Elite		5	54
 Claws		5	40
 Claymore	2007	5	26
@@ -598,7 +597,7 @@ Como (Não) Se Livrar de Um Corpo		5	6
 Como Raeliana Foi Parar na Mansão do Duque		5	12
 Como Se Livrar de Um Corpo		5	6
 Como Se Não Houvesse Amanhã		5	4
-Como Se Tornar um Chefe do Crime		6	6
+Como Se Tornar um Chefe do Crime		5	6
 Como Se Tornar um Líder de Seita		6	6
 Como Se Tornar um Tirano	2021	6	6
 Como Se Tornar Uma Divindade na Flórida		6	10
@@ -698,7 +697,7 @@ Contratempos	1989	6	9
 Contrato de Casamento		6	16
 Control Z	2020	6	24
 Conversa com Bial		6	189
-Conversando com um serial killer A Mente de Charles Manson		7	3
+Conversando com um serial killer A Mente de Charles Manson		6	3
 Conversando com um Serial Killer: O Canibal de Milwaukee		7	3
 Conversando com um serial killer: O Filho de Sam		7	3
 Conversando com um serial killer: o Palhaço Assassino		7	3
@@ -798,7 +797,7 @@ Cracked		7	21
 Craftopia		7	12
 Crash Landing On You		7	16
 Crashing		7	16
-Crazy Delicious	2020	8	6
+Crazy Delicious	2020	7	6
 Crazy Ex-Girlfriend	2015	8	18
 Crazy Love	2022	8	16
 Creepshow		8	25
@@ -896,10 +895,9 @@ Cutie Honey		8	9
 Cyberchase: A Corrida do Espaço	2002	8	46
 Cyberpunk: Mercenários	2022	8	20
 Cycle of Sin		8	10
-Cyclops Shoujo Saipuu		8	12
 O Capelão do Aeroporto (2026)		8	8
-O Casamento Proibido		9	12
-O Caso Ashley Madison		9	3
+O Casamento Proibido		8	12
+O Caso Ashley Madison		8	3
 O Caso Iris		9	8
 O Caso Vallecas		9	3
 O Castelo de Takeshi Japao		9	8

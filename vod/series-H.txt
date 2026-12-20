@@ -69,7 +69,7 @@ Harry Potter: O Campeonato das Casas de Hogwarts		0	4
 Harry Quer Casar	2026	0	8
 Harukana Receive		0	12
 Harutora-kun	2026	0	5
-Hataraku Maou-sama!		0	33
+Hataraku Maou-sama!		0	48
 Hate Me Love Me		0	3
 Hatena☆Illusion		0	12
 Haters Back Off	2016	0	16
@@ -167,7 +167,6 @@ Hidan No Aria		1	12
 Hidan no Aria AA		1	12
 Hierarchy	2024	1	7
 Hierarquia		1	10
-Higashi No Eden		1	11
 HIGH CARD		1	37
 High: Confissões de uma Traficante		1	4
 High Fidelity		1	10
@@ -198,7 +197,7 @@ His Dark Materials - Fronteiras do Universo		1	8
 História de Amor	1995	1	318
 História de Amor: John F. Kennedy Jr. e Carolyn Bessette	2026	1	9
 História de Amor: John F. Kennedy Jr. e Caronlyn Bessette		1	9
-Historia de Amor nos Anos	1970	2	29
+Historia de Amor nos Anos	1970	1	29
 História de um Crime: Colmenares		2	8
 História: Direto ao Assunto		2	10
 História do Comunismo	2024	2	6
@@ -298,7 +297,7 @@ HOPE ON THE STREET	2024	2	6
 Hope Valley: 1874		2	8
 Hora da história	2022	2	16
 Hora da Morte - Olum Zamani - Death Time		2	8
-Hora de Aventura		3	291
+Hora de Aventura		2	291
 Hora de Aventura com Fionna e Cake	2023	3	20
 Hora de Aventura: Missões Secundárias	2026	3	20
 Hora de Aventura: Terras Distantes	2020	3	4

@@ -78,7 +78,6 @@ Larva Island		0	26
 Las Bravas F.C		0	16
 Las Bravas FC		0	16
 Last Chance U- Basketball		0	16
-Last Exile		0	12
 Last Light		0	5
 Last Train to North America		0	9
 Last Week Tonight with John Oliver	2014	0	86
@@ -98,7 +97,7 @@ Lazarus	2025	0	13
 LazyTown		0	78
 LBX Girls (2021)		0	12
 Le Chalet		0	6
-Leadale no Daichi nite		1	12
+Leadale no Daichi nite		0	12
 Leandro e Leonardo		1	9
 Leanne	2025	1	26
 Leão: A Alcateia Marsh de Masai Mara		1	4
@@ -198,7 +197,7 @@ Ligadas por um Serial Killer	2026	1	2
 Ligados pelo Pecado		1	20
 Ligados Pelo Tempo		1	30
 Light & Magic		1	6
-Light of My Lion		2	11
+Light of My Lion		1	11
 Light On Me		2	16
 Light Shop: Entre a Vida e a Morte	2024	2	8
 Like a Dragon: Yakuza	2024	2	6
@@ -298,7 +297,7 @@ Love All Play	2022	2	16
 Love Beyond Dreams	2026	2	7
 Love,Chunibyo & Other Delusions!		2	24
 Love, Death & Robots	2019	2	45
-Love e Translation		3	7
+Love e Translation		2	7
 Love in the Moonlight		3	18
 Love in the Time of Corona	2020	3	4
 Love Is Indivisible by Twins		3	12
