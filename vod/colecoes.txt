@@ -126,6 +126,10 @@ filtro	cachorros	Temas	Cachorros e animais
 filtro	princesas	Temas	Princesas e contos de fadas
 filtro	lgbt	Temas	LGBTQIA+
 filtro	anos80	Temas	Nostalgia anos 80
+f	#AMFAD All My Friends Are Dead	serialkiller,escola
+f	#Alive (2020)	zumbis,sobrevivencia
+f	#Alto Realidade (2017)	escola
+f	#REALITYHIGH	escola
 f	+Velozes +Furiosos (2003)	velozes,universal,esportes
 f	...E Frankenstein Criou a Mulher	halloweentema
 f	...E o Bravo Ficou Só (1967)	paramount,cachorros
@@ -155,6 +159,7 @@ f	007: Sem Tempo para Morrer (2021)	bond,livros,espionagem
 f	007: Somente para Seus Olhos (1981)	bond
 f	007: Um Novo Dia para Morrer (2002)	bond,espionagem
 f	1 - Harry Potter E A Pedra Filosofal	harrypotter,warner,livros,bruxaria
+f	10	velozes,universal,esportes
 f	10 000 A C (2008)	warner
 f	10 Coisas Que Eu Odeio em Você (1999)	escola
 f	10 Regras Para Um Relacionamento Aberto	lgbt
@@ -656,6 +661,7 @@ f	A Garota de Rosa Shocking (1986)	paramount,escola,anos80
 f	A Garota do Calendário (1993)	sony,escola
 f	A Garota no Trem (2013)	dreamworks,livros
 f	A Garota que Conquistou o Tempo	viagemtempo,escola
+f	A Gente	paramount,livros
 f	A Gente Se Vê Ontem (2019)	assalto,viagemtempo
 f	A Geração do Mal (2022)	serialkiller
 f	A Good Person (2023)	esportes
@@ -2233,6 +2239,7 @@ f	Batman: O Cavaleiro das Trevas (2008)	dc,warner,superherois,quadrinhos,mafia
 f	Batman: O Cavaleiro das Trevas Ressurge (2012)	dc,warner,superherois,quadrinhos
 f	Batman: O Misterio da Mulher Morcego (2003)	dc,warner,superherois,quadrinhos
 f	Batman: O Retorno (1992)	dc,warner,superherois,quadrinhos,natal
+f	Batman: O Retorno do Cavaleiro das Trevas	dc,warner,superherois,quadrinhos,distopia
 f	Batman: Sangue Ruim (2016)	dc,warner,superherois,quadrinhos
 f	Battleship: A Batalha dos Mares (2012)	universal
 f	Bau, Um Artista Na Guerra (2025)	fatosreais,guerra2
@@ -2523,6 +2530,7 @@ f	Byzantium: Uma Vida Eterna (2013)	vampiros
 f	C.I.C. - Central de Inteligência Cearense (2025)	globoplay,espionagem
 f	C.R.A.Z.Y.: Loucos de Amor	escola,lgbt
 f	CB4 - Uma História Sem Rap End	universal
+f	CHORUS	musicais,lgbt
 f	CHiPs: O Filme (2017)	warner,policiais
 f	CJ7 - O Brinquedo Mágico	sony,alienigenas
 f	CTRL	robos
@@ -3134,6 +3142,7 @@ f	Corrective Measures – Fuga da Prisão (2022)	superherois,quadrinhos
 f	Correndo Atrás	globoplay
 f	Correndo Atrás de um Pai (2017)	warner
 f	Correndo Contra o Tempo (2019)	blumhouse,viagemtempo
+f	Correntes	lgbt
 f	Corrida Contra o Destino	policiais
 f	Corrida Contra o Tempo (2026)	prime
 f	Corrida Maluca (2023)	esportes
@@ -3886,6 +3895,7 @@ f	Ela é o Cara (2006)	dreamworks,esportes,escola,lgbt
 f	Elas Contra o Serial Killer (2021)	serialkiller,policiais
 f	Ele Acredita em Papai Noel! (2022)	natal
 f	Ele Disse	globoplay
+f	Ele Disse, Ela Disse	globoplay
 f	Ele Está de Volta	livros
 f	Ele Nunca Morre (2015)	vampiros
 f	Ele Não Está Tão a Fim de Você (2009)	livros
@@ -4163,6 +4173,7 @@ f	Estranhos Visitantes (1989)	livros,natal,halloweentema,alienigenas
 f	Estrelas Além do Tempo (2016)	fatosreais
 f	Estrelas de Cinema Nunca Morrem	fatosreais
 f	Estrondo na Escuridão (2023)	livros
+f	Está Chegando	fatosreais
 f	Está Tudo Bem Comigo (2024)	lgbt
 f	Estão Todos Bem	medicos
 f	Estômago 2: O Poderoso Chef (2024)	warner
@@ -8800,6 +8811,7 @@ f	Parque do Inferno (2018)	halloweentema,serialkiller
 f	Parte 1	dc,warner,superherois,quadrinhos
 f	Parte 2	warner,bruxaria
 f	Partes Ignoradas	escola
+f	Partido	livros
 f	Parto Forcado (2020)	blumhouse,natal
 f	Party Monster	livros,policiais
 f	Passado Violento (2022)	mafia
@@ -9329,6 +9341,7 @@ f	Quanto Vale (2021)	fatosreais
 f	Quarentena (2008)	remakes,zumbis
 f	Quarentena 2 (2011)	zumbis
 f	Quarteto Fantastico 2	marvel,superherois,quadrinhos,espaco
+f	Quarteto Fantástico	marvel,superherois,quadrinhos,distopia
 f	Quarteto Fantástico (2005)	marvel,superherois,quadrinhos,espaco
 f	Quarteto Fantástico (2015)	marvel,superherois,quadrinhos,espaco
 f	Quarteto Fantástico e o Surfista Prateado (2007)	marvel,superherois,quadrinhos,espaco
@@ -9871,6 +9884,7 @@ f	Segredos de um Escândalo (2023)	fatosreais
 f	Segredos de uma Novela	paramount
 f	Segredos do Passado (2021)	livros,policiais
 f	Segredos na Noite	livros,medicos
+f	Segunda Chance	universal,livros
 f	Segunda Chance para o Primeiro Amor (2020)	livros,natal
 f	Segundas Intenções (1999)	livros
 f	Seguranca de Shopping 2	sony,assalto
@@ -13059,6 +13073,7 @@ s	Baki - O Campeão	netflix,quadrinhos,artesmarciais
 s	Baki Hanma	netflix,quadrinhos,artesmarciais
 s	Baki the Grappler	quadrinhos,artesmarciais
 s	Bakuman	quadrinhos
+s	Bakumatsu	games
 s	Balaraw: A Ilha de Sangue	netflix,lgbt
 s	Ballard: Crimes Sem Resposta	prime,livros
 s	Ballers	hbo,esportes
@@ -13613,6 +13628,7 @@ s	Cilada	netflix,livros
 s	Cinco Dias	hbo,bbc
 s	Cinco Dias no Hospital Memorial	fatosreais,livros,medicos
 s	Cinco Quartos	paramountplus
+s	Cinderella Chef	livros,viagemtempo
 s	Cinderella Closet	quadrinhos
 s	Cindy La Regia: Adolescência	netflix
 s	Cine Holliúdy	globoplay
@@ -14414,6 +14430,7 @@ s	Euphoria	hbo,a24,escola,lgbt
 s	Eva, a Coruja	livros
 s	Even Given the Worthless	bruxaria
 s	Even a Replica Can Fall in Love	escola
+s	Even the Student Council Has Its Holes!	quadrinhos,escola
 s	Everlasting Longing	livros
 s	Everwood: Uma Segunda Chance	warner,medicos
 s	Every Witch Way	nickelodeon,bruxaria,escola
@@ -14610,6 +14627,7 @@ s	Friendly Rivalry	quadrinhos,escola,policiais,lgbt
 s	Friendly Rivalry (Rivalidade Amigável)	quadrinhos,escola,policiais,lgbt
 s	Friends	warner
 s	Frieren e a Jornada para o Além	quadrinhos,bruxaria
+s	Frisco King	paramountplus
 s	From Bureaucrat to Villainess: Dad's Been Reincarnated!	superherois,quadrinhos,bruxaria
 s	From Far Away	quadrinhos
 s	From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage	bruxaria
@@ -15762,6 +15780,7 @@ s	MARRIAGETOXIN	quadrinhos,lgbt
 s	MASHLE: MAGIA E MÚSCULOS	quadrinhos,bruxaria,artesmarciais
 s	MC Daleste: Mataram o Pobre Loco	globoplay
 s	ME & ROBOCO	quadrinhos,robos
+s	MERGULHO!!	esportes
 s	MF GHOST	superherois,quadrinhos,esportes
 s	MOURINHO	netflix,esportes
 s	MUSHI-SHI	quadrinhos,policiais
@@ -16333,6 +16352,7 @@ s	Narcoworld: Histórias do Tráfico	netflix
 s	Narrativas Negras Não Contadas	hbo,warner
 s	Narue No Sekai	quadrinhos
 s	Naruto	naruto,superherois,quadrinhos,artesmarciais
+s	Naruto Clássico	naruto,superherois,quadrinhos,artesmarciais
 s	Naruto Shippuden	naruto,quadrinhos
 s	Nas Brechas da Lei	netflix,tribunal
 s	Nascar Racers: Os Super Pilotos	esportes
@@ -17614,6 +17634,7 @@ s	Rei dos Stonks	netflix
 s	Rei e Conquistador	bbc
 s	Reign	warner,fatosreais
 s	Reinado	warner,fatosreais
+s	Reincarnated as a Sword	bruxaria
 s	Reino Selvagem	bbc
 s	Reino da Conquista	espionagem
 s	Reis de Joanesburgo	netflix
@@ -19276,6 +19297,7 @@ s	Xógum: A Gloriosa Saga do Japão	fx,hulu,livros
 s	Y: O Último Homem	hulu,superherois,quadrinhos,distopia
 s	YAIBA: Samurai Legend	quadrinhos,remakes,escola
 s	YATAGARASU: The Raven Does Not Choose Its Master	livros
+s	YOHANE THE PARHELION -SUNSHINE in the MIRROR	quadrinhos,bruxaria
 s	YOLO	cartoon
 s	YOUR FORMA	robos,policiais
 s	YU-NO: A Girl Who Chants Love at the Bound of This World	remakes
@@ -19411,5 +19433,6 @@ s	Ōoku: Por Dentro do Castelo	netflix,quadrinhos
 s	คุณแฟนบ้านนอก	livros
 s	【OSHI NO KO】	superherois,quadrinhos
 s	坂本ですが？	quadrinhos
+s	絶愛	quadrinhos
 s	隠の王	superherois
 s	＜JUNG KOOK: I AM STILL＞ THE ORIGINAL	disneyplus
