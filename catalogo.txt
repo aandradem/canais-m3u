@@ -61,18 +61,18 @@ qualidade: HD
 canal: Band SP
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/band.png
-fonte: https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8
+fonte: https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/971ccf512e6b4f983dcf50c09e404487/error.txt
 qualidade: HD · 1280x720
-fonte: https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-qualidade: HD
 
 canal: Band Tribuna Recife
 categoria: TV Aberta
@@ -85,9 +85,9 @@ categoria: TV Aberta
 logo: https://i.imgur.com/OOB7nrS.png
 fonte: https://live.lixe.net/hls/g3/Canal%20Educacao%20TV/index.m3u8
 qualidade: HD
-fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
-qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event8/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+qualidade: HD · 1280x720
+fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
 qualidade: HD · 1280x720
 
 canal: Canal Futura
@@ -135,9 +135,9 @@ qualidade: HD
 canal: Globo CE
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globosp.png
-fonte: https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/8139b1b085c1156249787078631a441e/error.txt
 qualidade: HD · 1280x720
@@ -153,9 +153,9 @@ qualidade: HD · 1280x720
 canal: Globo EPTV Campinas
 categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
-fonte: https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20EPTV%20HD%20CAMPINAS%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
 qualidade: HD
 
 canal: Globo EPTV Central São Carlos
@@ -173,9 +173,9 @@ qualidade: HD
 canal: Globo EPTV Sul de Minas
 categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
-fonte: https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
 qualidade: HD
 
 canal: Globo ES
@@ -191,6 +191,8 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globosp.png
 fonte: https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/a74605f085dbe61b614eac0b81daccb6/error.txt
+qualidade: HD · 1280x720
 
 canal: Globo Inter TV Alto Litoral
 categoria: TV Aberta
@@ -221,12 +223,12 @@ qualidade: HD
 canal: Globo MG
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/1141dff847a305ebbb9669b6bbb7277c/error.txt
 qualidade: HD · 1280x720
 
@@ -255,9 +257,9 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globosp.png
 fonte: https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20RECIFE%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/dcb35539bcc2784d24e58139671c64f6/error.txt
 qualidade: HD · 1280x720
@@ -285,13 +287,11 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globorj.png
 fonte: https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/150b6ee63f8fb208532c19181bdda8c7/error.txt
 qualidade: HD · 1280x720
@@ -304,16 +304,12 @@ categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
 fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%20TV/index.m3u8
-qualidade: HD
-fonte: https://live.lixe.net/hls/g3/RPC%20Curitiba%20UHD%20TV/index.m3u8
-qualidade: FHD
 
 canal: Globo RPC Foz do Iguaçu
 categoria: TV Aberta
@@ -342,12 +338,12 @@ qualidade: HD · 1280x720
 canal: Globo SP
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/globosp.png
-fonte: https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
-qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/9e9e8c1875ec41c612c7f4c2ddc2effd/error.txt
 qualidade: HD · 1280x720
 
@@ -505,15 +501,17 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/record.png
 fonte: https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8
+qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/9205688787e4669c9003a1c64c1ec0d2/error.txt
 qualidade: HD · 1280x720
 
 canal: Record Recife
 categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png
-fonte: https://live.lixe.net/hls/g3/TV%20Guararapes%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Record%20Guararapes%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20Guararapes%20HD%20TV/index.m3u8
 qualidade: HD
 
 canal: Record RJ
@@ -535,12 +533,14 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/record.png
 fonte: https://live.lixe.net/hls/g3/Record%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/RECORD%20NACIONAL%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Record%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Record%20TV%20SP%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Record%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g6/Record%20TV%20SP%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/880e9e6d48e3b93d879871bf23cd5a24/error.txt
@@ -599,18 +599,16 @@ fonte: https://live.lixe.net/hls/g3/Rede%20TV!%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/Rede%20TV!%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/72945ab4de2cb2af28bfed0e130df568/error.txt
 qualidade: HD · 1280x720
 
 canal: SBT
 categoria: TV Aberta
 logo: https://mondrian.claro.com.br/channels/inverse/sbt.png
-fonte: https://aovivo.maissbt.com/indexMobile.m3u8
-qualidade: HD · 1280x720
 fonte: https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 qualidade: FHD · 1920x1080
+fonte: https://aovivo.maissbt.com/indexMobile.m3u8
+qualidade: HD · 1280x720
 
 canal: SBT Campinas
 categoria: TV Aberta
@@ -675,10 +673,12 @@ categoria: TV Aberta
 logo: https://img.faz-o-eli.online/sbt.png
 fonte: https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/bf2df788d3d2fba511dacb376c6bc0d5/error.txt
+qualidade: HD · 1280x720
 
 canal: SBT TV Alterosa Leste
 categoria: TV Aberta
@@ -689,9 +689,9 @@ qualidade: HD
 canal: SBT TV Alterosa MG
 categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff8002171452.19958932.png
-fonte: https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TV%20ALTEROSA%20INTERIOR%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8
 qualidade: HD
 
 canal: SBT TV Aratu Bahia
@@ -769,10 +769,10 @@ qualidade: HD
 canal: TV Diário Fortaleza
 categoria: TV Aberta
 logo: https://pixcdn.cfd/stella/img/Qtyeb2/logo.png
-fonte: https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/TV%20Diario%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 
 canal: TV Gazeta
 categoria: TV Aberta
@@ -876,6 +876,8 @@ fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stre
 qualidade: HD · 1280x720
 fonte: https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
 qualidade: HD
+fonte: https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+qualidade: HD · 1280x720
 
 canal: Canal Brasil
 categoria: Filmes e Séries
@@ -906,15 +908,15 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/globonovelas.prev.png
 fonte: https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Globoplay%20Novelas%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd
-qualidade: HD · 1280x720
+fonte: https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/7e9188612baf81579c00a6bf2edb9b66/error.txt
+qualidade: HD · 1280x720
+fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd
 qualidade: HD · 1280x720
 
 canal: HBO
@@ -934,14 +936,14 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbofamily.png
 fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-qualidade: HD
+fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/37031bd88589b763bfd9d7adf3120423/error.txt
 qualidade: HD · 1280x720
+fonte: https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+qualidade: HD
 fonte: https://eitvplay.appmembers.com.br/event90/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
 
@@ -950,10 +952,10 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbomundi.png
 fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/749bd19a297ee079540cac70703fb620/error.txt
 qualidade: HD · 1280x720
 fonte: https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
@@ -963,10 +965,10 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hboplus.png
 fonte: https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/4427bb012c8c76be6576e338bbe2ccb9/error.txt
 qualidade: HD · 1280x720
 fonte: https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
@@ -976,10 +978,10 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbopop.png
 fonte: https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/c657f75a324c208ef0536b31c82ddc86/error.txt
 qualidade: HD · 1280x720
 fonte: https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
@@ -987,9 +989,9 @@ fonte: https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq
 canal: HBO Signature
 categoria: Filmes e Séries
 logo: https://mondrian.claro.com.br/channels/inverse/hbo-signature.png
-fonte: https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8
 qualidade: HD
@@ -1004,9 +1006,9 @@ categoria: Filmes e Séries
 logo: https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png
 fonte: https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g0/HBO%20XTREME%20UHD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g0/HBO%20XTREME%20UHD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%2B%20TV/index.m3u8
 qualidade: FHD
@@ -1014,17 +1016,23 @@ qualidade: FHD
 canal: HBO2
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbo2.png
-fonte: https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/4b093e988e091cafcec4b62c95ba915a/error.txt
 qualidade: HD · 1280x720
 fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+
+canal: HTO Filmes
+categoria: Filmes e Séries
+logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoXfowZl0BZdJ_NX8DB2teKYv7qj2596G1pLKFOoAYqA&s=10
+fonte: https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
+qualidade: Full HD
 
 canal: Lifetime
 categoria: Filmes e Séries
@@ -1047,18 +1055,18 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/max.png
 fonte: https://live.lixe.net/hls/g3/HBO%20MAX%203%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/bf413d50b838b72a3eaced3919323177/error.txt
-qualidade: HD · 1280x720
 
 canal: Megapix
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/megapix.png
-fonte: https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/21ilsertww/out/v1/124c84cbafc745b6b2c47fc9be606727/cenc.mpd
 qualidade: HD · 1280x720
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/5565dc774d0b0f399ead1cb5a3a40fa5/error.txt
@@ -1149,11 +1157,11 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinecult.png
 fonte: https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Telecine%20Cult%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g5/Telecine%20Cult%20UHD%20TV/index.m3u8
-qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/a7b69cbe582a58ee36ec6e1da6308f62/error.txt
 qualidade: HD · 1280x720
@@ -1161,22 +1169,22 @@ qualidade: HD · 1280x720
 canal: Telecine Fun
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinefun.png
-fonte: https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8
-qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/b11befe63824219b7c5f66f394e872c6/error.txt
 qualidade: HD · 1280x720
 
 canal: Telecine Pipoca
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinepipoca.png
-fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g2/Telecine%20Pipoca%20UHD%20TV/index.m3u8
@@ -1187,11 +1195,13 @@ qualidade: HD · 1280x720
 canal: Telecine Premium
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinepremium.png
-fonte: https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g1/Telecine%20Premium%20UHD%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/08bbb37a96ccaa9b87f4d7e7e371b5c3/error.txt
 qualidade: HD · 1280x720
@@ -1201,9 +1211,9 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinetouch.png
 fonte: https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/2d477b8bd9c6e3af65cee627fe652497/error.txt
 qualidade: HD · 1280x720
@@ -1213,23 +1223,23 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/tnt.png
 fonte: https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/a699be84e3ec1b65318271611062c32e/error.txt
-qualidade: HD · 1280x720
+fonte: https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://grupoa.satlabscloud.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/a699be84e3ec1b65318271611062c32e/error.txt
+qualidade: HD · 1280x720
 fonte: https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: TNT Novelas
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/tntnovelas.png
-fonte: https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/156a24e247c02622fb0047b18d082c64/error.txt
 qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
@@ -1276,9 +1286,9 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/universaltv.png
 fonte: https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/Universal%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Universal%20UHD%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Universal%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/910d76ff2eb6826d1f1b5961444293b0/error.txt
 qualidade: HD · 1280x720
@@ -1292,11 +1302,11 @@ qualidade: HD
 canal: Warner
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/warnerchannel.png
-fonte: https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Warner%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Warner%20UHD%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/4f2eba45707035056fea317431c7ae01/error.txt
 qualidade: HD · 1280x720
@@ -1350,11 +1360,13 @@ fonte: https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/b58b29f6efa6bb49e91eaa082e9974af/error.txt
 qualidade: HD · 1280x720
-fonte: https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-qualidade: HD · 1280x720
 fonte: https://video41.mais.uol.com.br/live/290.mpd
+qualidade: HD · 1280x720
+fonte: https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
 
 canal: Canal GOAT
@@ -1366,10 +1378,10 @@ qualidade: HD
 canal: Canal OFF
 categoria: Esportes
 logo: https://img.faz-o-eli.online/off.png
-fonte: https://live.lixe.net/hls/g3/OFF%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/OFF%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/OFF%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/924e47b059b78cd70d57c08bcc49dbaa/error.txt
 qualidade: HD · 1280x720
 
@@ -1408,8 +1420,6 @@ fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stre
 qualidade: HD · 1280x720
 fonte: https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
-fonte: https://0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat/stream/acad6b12854a03082c4689d3399794bc/error.txt
-qualidade: HD · 1280x720
 
 canal: ESPN 2
 categoria: Esportes
@@ -1422,18 +1432,18 @@ qualidade: HD
 canal: ESPN 5
 categoria: Esportes
 logo: https://img.faz-o-eli.online/espn5.png
-fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/7b715d0400f29e4ea51ba385f864386b/error.txt
-qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event28/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+qualidade: HD · 1280x720
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/7b715d0400f29e4ea51ba385f864386b/error.txt
 qualidade: HD · 1280x720
 
 canal: ESPN 6
 categoria: Esportes
 logo: https://img.faz-o-eli.online/espn6.png
-fonte: https://grupoa.satlabscloud.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/c64677d157c58cfa1f78a7dab4de2552/error.txt
 qualidade: HD · 1280x720
+fonte: https://grupoa.satlabscloud.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+qualidade: HD
 
 canal: Esports TV
 categoria: Esportes
@@ -1540,9 +1550,9 @@ categoria: Esportes
 logo: https://img.faz-o-eli.online/premiere.png
 fonte: https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%202%20UHD%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/be1bdc84552531be884493ac95030767/error.txt
 qualidade: HD · 1280x720
@@ -1550,8 +1560,6 @@ qualidade: HD · 1280x720
 canal: Premiere 3
 categoria: Esportes
 logo: https://img.faz-o-eli.online/premiere.png
-fonte: https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
@@ -1569,6 +1577,8 @@ logo: https://img.faz-o-eli.online/premiere.png
 fonte: https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
 qualidade: HD · 1280x720
@@ -1594,12 +1604,12 @@ categoria: Esportes
 logo: https://mondrian.claro.com.br/channels/inverse/premiere.png
 fonte: https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%206%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/0bmtb2fxcj/out/v1/b5f50c3632264d32bf857652f631b0fb/cenc.mpd
 qualidade: HD · 1280x720
-fonte: https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8
-qualidade: FHD
 
 canal: Premiere 7
 categoria: Esportes
@@ -1620,10 +1630,10 @@ qualidade: HD · 1280x720
 canal: Premiere Clubes
 categoria: Esportes
 logo: https://img.faz-o-eli.online/premiere.png
-fonte: https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
@@ -1678,8 +1688,6 @@ categoria: Esportes
 logo: https://img.faz-o-eli.online/sportv.png
 fonte: https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8
@@ -1698,9 +1706,9 @@ fonte: https://live.lixe.net/hls/g3/SporTV2%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SporTV2%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
-qualidade: HD · 1280x720
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/7ddc4274c6be8a37d900d48ca485383e/error.txt
+qualidade: HD · 1280x720
+fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
 qualidade: HD · 1280x720
 
 canal: SporTV 3
@@ -1710,10 +1718,10 @@ fonte: https://live.lixe.net/hls/g3/SporTV3%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SporTV3%20TV/index.m3u8
 qualidade: HD
-fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
-qualidade: HD · 1280x720
 fonte: https://live.lixe.net/hls/g3/SporTV3%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
+qualidade: HD · 1280x720
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/c8e4a261e8542878d3a916b89996837f/error.txt
 qualidade: HD · 1280x720
 
@@ -1835,10 +1843,10 @@ qualidade: HD
 canal: Combate
 categoria: PPV
 logo: https://img.faz-o-eli.online/combate.png
-fonte: https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/143e442326c8edbff1e08874a1ed4377/error.txt
@@ -1909,8 +1917,6 @@ fonte: https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/CN%20Cartoon%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/d40d15cec40b0f44461b8e55ce67cd20/error.txt
 qualidade: HD · 1280x720
 
@@ -2071,14 +2077,16 @@ qualidade: HD · 1280x720
 canal: Discovery Theater
 categoria: Documentários
 logo: https://img.faz-o-eli.online/discoverytheater.png
-fonte: https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
+qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/f843774a27bdb1cad5006bc97e8f28e4/error.txt
+qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event40/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
 
@@ -2087,10 +2095,10 @@ categoria: Documentários
 logo: https://img.faz-o-eli.online/discoveryturbo.png
 fonte: https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/9e2cf546d4cfa698b85bc3702c67bf14/error.txt
-qualidade: HD · 1280x720
 fonte: https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
 qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/9e2cf546d4cfa698b85bc3702c67bf14/error.txt
+qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
 
@@ -2107,10 +2115,10 @@ categoria: Documentários
 logo: https://img.faz-o-eli.online/history.png
 fonte: https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/a53e13365d84ca46ca6605364753f901/error.txt
@@ -2119,11 +2127,11 @@ qualidade: HD · 1280x720
 canal: History 2
 categoria: Documentários
 logo: https://img.faz-o-eli.online/history2.png
-fonte: https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/3334e5c881ac5936456bf90f329bcf6e/error.txt
 qualidade: HD · 1280x720
@@ -2135,10 +2143,12 @@ fonte: https://live.lixe.net/hls/g4/BAND%20NEWS%20UHD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/BAND%20NEWS%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/BAND%20NEWS%2B%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/BAND%20NEWS%2B%20TV/index.m3u8
+qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/55ac960746a10db471b63e0399f3dcc4/error.txt
+qualidade: HD · 1280x720
 fonte: https://eitvplay.appmembers.com.br/event31/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
 
@@ -2157,10 +2167,10 @@ qualidade: HD
 canal: CNBC Brasil
 categoria: Notícias
 logo: https://pixcdn.cfd/stella/img/Ef9jxX/logo.png
-fonte: https://live.lixe.net/hls/g3/CNBC%20Brasil%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/CNBC%20Brasil%20UHD%20TV/index.m3u8
+qualidade: FHD
 
 canal: CNN Brasil
 categoria: Notícias
@@ -2187,10 +2197,10 @@ qualidade: HD · 1280x720
 canal: GloboNews
 categoria: Notícias
 logo: https://img.faz-o-eli.online/globonews.png
-fonte: https://live.lixe.net/hls/g3/GLOBO%20News%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/GLOBO%20News%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8
@@ -2220,31 +2230,29 @@ categoria: Notícias
 logo: https://mondrian.claro.com.br/channels/inverse/recordnews.png
 fonte: https://live.lixe.net/hls/g3/Record%20News%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
-qualidade: HD · 1280x720
 fonte: https://live.lixe.net/hls/g1/Record%20News%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/Record%20News%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
+qualidade: HD · 1280x720
 
 canal: SBT News
 categoria: Notícias
 logo: https://mondrian.claro.com.br/channels/inverse/sbt-news.png
 fonte: https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
-qualidade: HD
-fonte: https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://sbtnews.maissbt.com/index.m3u8
-qualidade: HD · 1280x720
 fonte: https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 qualidade: HD
 fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
+qualidade: HD
+fonte: https://sbtnews.maissbt.com/index.m3u8
+qualidade: HD · 1280x720
+fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 qualidade: HD
 fonte: https://sbtnews.maissbt.com/3.m3u8
 
@@ -2275,10 +2283,10 @@ qualidade: HD
 canal: Rede Vida
 categoria: Religiosos
 logo: https://img.faz-o-eli.online/redevida.png
-fonte: https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Rede%20Vida%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 fonte: http://186.219.52.187/rede_vida/index.m3u8
 qualidade: SD · 720x576
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/d13002d29c4ad2c2893074f6b7f08b8b/error.txt
@@ -2306,9 +2314,9 @@ qualidade: HD · 1280x720
 canal: TV Evangelizar
 categoria: Religiosos
 logo: https://i.imgur.com/IrYR7Kp.png
-fonte: https://live.lixe.net/hls/g6/TV%20EVANGELIZAR%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8
+qualidade: HD
+fonte: https://live.lixe.net/hls/g6/TV%20EVANGELIZAR%20TV/index.m3u8
 qualidade: HD
 
 canal: TV Novo Tempo
@@ -2342,14 +2350,16 @@ qualidade: HD
 canal: Multishow
 categoria: Músicas
 logo: https://img.faz-o-eli.online/multishow.png
-fonte: https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8
-qualidade: FHD
+fonte: https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://live.lixe.net/hls/g3/MULTISHOW%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8
+qualidade: FHD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/3a99ec41b83350d43eae7165fbfd34c2/error.txt
+qualidade: HD · 1280x720
 
 canal: Music Box Brazil
 categoria: Músicas
@@ -2388,8 +2398,6 @@ fonte: https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://grupoa.satlabscloud.com.br/ARTE_1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
-fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/28a951130edc682db986fbcd9adbfb68/error.txt
-qualidade: HD · 1280x720
 
 canal: Canal do Boi
 categoria: Variedades
@@ -2452,11 +2460,13 @@ categoria: Variedades
 logo: https://img.faz-o-eli.online/gnt.png
 fonte: https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
 qualidade: HD
-fonte: https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/GNT%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/h9c8z9m1dq/out/v1/9b1b1aa15b4f471ea19674290554499e/cenc.mpd
+qualidade: HD · 1280x720
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/d924bf558725d2f5f9dc479af0e8a035/error.txt
 qualidade: HD · 1280x720
 
 canal: HGTV
@@ -2464,6 +2474,8 @@ categoria: Variedades
 logo: https://img.faz-o-eli.online/hgtv.png
 fonte: https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8
+qualidade: FHD
 fonte: https://grupoa.satlabscloud.com.br/HGTV_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
 fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/58bd75560f8a0183123c68180ac08b04/error.txt
@@ -2472,10 +2484,10 @@ qualidade: HD · 1280x720
 canal: Modo Viagem
 categoria: Variedades
 logo: https://pixcdn.cfd/stella/img/t7eYc8/logo.png
-fonte: https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8
-qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8
+qualidade: FHD
 
 canal: Netflix Eventos 2026
 categoria: Variedades
@@ -2510,12 +2522,14 @@ categoria: Variedades
 logo: https://img.faz-o-eli.online/tlc.png
 fonte: https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8
 qualidade: FHD
-fonte: https://live.lixe.net/hls/g3/TLC%20HD%20TV/index.m3u8
-qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8
 qualidade: FHD
+fonte: https://live.lixe.net/hls/g3/TLC%20HD%20TV/index.m3u8
+qualidade: HD
 fonte: https://grupoa.satlabscloud.com.br/TLC_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
+fonte: https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/cdc6bd94ec5094cf5161fa2bbddf95a0/error.txt
+qualidade: HD · 1280x720
 
 canal: Travel Box Brazil
 categoria: Variedades
