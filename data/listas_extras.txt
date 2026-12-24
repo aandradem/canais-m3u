@@ -12,3 +12,4 @@
 http://4t75eg.cloud/get.php?username=enioromano22&password=Zmd65P&type=m3u_plus&output=m3u8
 http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&output=m3u8
 http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=m3u8
+http://zzzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=hls

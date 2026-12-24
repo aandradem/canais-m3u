@@ -1,15 +1,15 @@
 {
-  "data": "2026-11-23T00:21:03.435394+00:00",
+  "data": "2026-12-24T02:55:06.067542+00:00",
   "testadas": 1,
   "adicionadas": 1,
   "duplicadas": 0,
   "rejeitadas": 0,
   "detalhes": [
     {
-      "servidor": "http://4t75eg.cloud/get.php",
+      "servidor": "http://zzzip.lat:80/get.php",
       "status": "adicionada",
-      "detalhe": "Xtream ativo (872ms)",
-      "latencia_ms": 872.1
+      "detalhe": "Xtream ativo (434ms)",
+      "latencia_ms": 434.5
     }
   ]
 }
