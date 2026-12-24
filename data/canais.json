@@ -895,6 +895,15 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 198.5,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -950,7 +959,7 @@
       },
       {
         "url": "https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "Fonte 7",
+        "nome": "Fonte 6",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3089,7 +3098,7 @@
       },
       {
         "url": "https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "Fonte 5",
+        "nome": "Fonte 4",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3142,7 +3151,7 @@
       },
       {
         "url": "https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "Fonte 5",
+        "nome": "Fonte 4",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3195,7 +3204,7 @@
       },
       {
         "url": "https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "Fonte 5",
+        "nome": "Fonte 4",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3363,7 +3372,7 @@
       },
       {
         "url": "https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-        "nome": "Fonte 6",
+        "nome": "Fonte 5",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3912,8 +3921,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3970,7 +3979,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 209.3,
+        "latencia_ms": 210.4,
         "ativo": true
       },
       {
@@ -5143,6 +5152,15 @@
     "categoria": "Esportes",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 99.3,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
@@ -5196,8 +5214,8 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -5432,7 +5450,15 @@
         "chave": "",
         "latencia_ms": 305.7,
         "ativo": true
-      },
+      }
+    ]
+  },
+  {
+    "id": "sport_tv_1",
+    "nome": "Sport TV 1",
+    "logo": "https://pixcdn.cfd/stella/img/cGXq4c/logo.png",
+    "categoria": "Esportes",
+    "fontes": [
       {
         "url": "https://669eb8a221a90805eebf695c7dc38eb7.sv-nl-07-cloudfront-net.lat/stream/7d5b12d9eaac81ab6453991ef21bb48a/error.txt",
         "nome": "HD · 1280x720",
@@ -8142,7 +8168,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/GNT%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
