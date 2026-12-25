@@ -1,7 +1,8 @@
 A Noiva de Beirute - Bride of Beirut		0	219
 A Noiva de Istambul - Para Sempre no Meu Coracao - Istanbullu Gelin		0	296
 A Noiva - Gelin		0	477
-As Nove Emoções (2021)		0	9
+A Nova Vida de Ana		0	91
+As Nove Emoções		0	9
 Na Cama com Pitanda		0	10
 Na Cola dos Assassinos		0	8
 Na Corda Bamba	2019	0	189
@@ -44,7 +45,9 @@ Nahir: O Segredo de um Crime	2024	0	2
 Naked Attraction		0	53
 Naked Attraction Os Mais Atrevidos		0	5
 Naked Fireman		0	4
+Name That Tune		0	1
 Namib		0	12
+Namiuchigiwa no Muromi-san		0	13
 Namorado de Natal		0	20
 Namorado por Assinatura	2026	0	10
 Namorico	2026	0	6
@@ -95,11 +98,11 @@ Narcos: México	2018	0	30
 Narcosatânica	2023	0	3
 Narcoworld: Histórias do Tráfico		0	4
 Narenare -Cheer for you!		0	12
-Narrativas Negras Não Contadas	2024	0	9
-Narue No Sekai		0	12
-Naruto	2002	0	630
+Narrativas Negras Não Contadas	2024	1	9
+Narue No Sekai		1	12
+Naruto	2002	1	630
 Naruto Clássico		1	295
-Naruto Shippuden	2007	1	1024
+Naruto Shippuden	2007	1	1027
 Nas Brechas da Lei		1	16
 Nas Montanhas da Coruja		1	16
 Nascar Racers: Os Super Pilotos		1	8
@@ -134,7 +137,7 @@ Necaxa		1	10
 Necronomico and the Cosmic Horror Show		1	12
 Necrópolis	2019	1	8
 Needless		1	24
-NEEDY GIRL OVERDOSE	2026	1	13
+NEEDY GIRL OVERDOSE	2026	1	33
 Neemias	2024	1	7
 Negative Positive Angler		1	12
 Negociador	2023	1	8
@@ -150,7 +153,7 @@ Neon Genesis Evangelion	1995	1	26
 Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion		1	20
 Nerd of the Dead		1	4
 Nero	2025	1	8
-Nesha e Jaz Contra o Peso	2025	1	6
+Nesha e Jaz Contra o Peso	2025	1	8
 Neuland		1	6
 Nevasca de Natal		1	6
 New Girl	2011	1	146
@@ -163,6 +166,7 @@ News Anchor		1	10
 Newtopia	2025	1	8
 NeXt		1	10
 Next Door Witch J		1	12
+Next Gen NYC		1	3
 Next in Fashion		1	14
 Neymar: O Caos Perfeito		1	3
 Nian Wushuang		1	14
@@ -194,10 +198,10 @@ Ninguém nos Viu Partir	2025	1	5
 Ninguém Pode Ouvir Seu Grito		1	6
 Ninguém Pode Saber		1	8
 Ninguém Quer	2024	1	30
-Ninguém Tá Olhando		1	8
-Ninguém Vai Sentir Nossa Falta		1	16
-Ninin ga Shinobuden		1	12
-Ninja Collection		1	13
+Ninguém Tá Olhando		2	8
+Ninguém Vai Sentir Nossa Falta		2	16
+Ninin ga Shinobuden		2	12
+Ninja Collection		2	13
 Ninja Kamui	2024	2	13
 Ninja Slayer From Animation		2	7
 Ninja vs. Gokudo	2025	2	12
@@ -213,7 +217,7 @@ No.1 Sentai Gozyuge	2025	2	43
 No 1 Sentai Gozyuger		2	49
 No.6		2	11
 No Ano Que Vem	2024	2	5
-No Caminho	2024	2	8
+No Caminho	2024	2	14
 No Caminho com Irina Rimes	2022	2	7
 No Caminho da Vida - Hayat Yolunda		2	13
 No Corre Partiu Entrega		2	35
@@ -227,10 +231,10 @@ No Longer Allowed in Another World		2	12
 No Man's Land		2	8
 No Mans Land		2	8
 No Mundo da Luna		2	10
-No mundo inteiro, só você se conectou a mim (2026)		2	12
+No mundo inteiro, só você se conectou a mim		2	12
 No Mundo, Novamente		2	40
 No - Nó - Dugum		2	8
-No Olho da Tempestade	2024	2	16
+No Olho da Tempestade	2024	2	19
 No Olho da Tempestade: Caçadores de Tornados	2026	2	6
 No Rancho Fundo	2024	2	171
 No Ritmo		2	77
@@ -294,15 +298,16 @@ Nosso Universo		2	12
 Nossos Dias Deslumbrantes	2026	2	36
 Nossos Dias Dourados		2	50
 Nossos dias Felizes (2026)		2	122
-Nossos Momentos de Chocolate		2	2
-Nossos Oceanos		2	5
-Nossos Rastros no Vaticano - Vatikandaki Izlerimiz		2	8
-Nostradamus: Fim dos Dias		2	8
+Nossos Momentos de Chocolate		3	2
+Nossos Oceanos		3	5
+Nossos Rastros no Vaticano - Vatikandaki Izlerimiz		3	8
+Nostradamus: Fim dos Dias		3	8
+Not Going Out		3	6
 Not Others		3	12
 Not Yours		3	11
 Notas da Última Fila	2026	3	6
 Notre-Dame: Catedral em Chamas		3	6
-Noturno	2026	3	9
+Noturno	2026	3	10
 Noturnos		3	6
 NOUR	2026	3	10
 Nourin		3	12
@@ -315,6 +320,7 @@ Novamente Apaixonados		3	170
 Nove às Seis	2026	3	4
 Nove Corpos em um Necrotério Mexicano	2025	3	6
 Nove Desconhecidos	2021	3	16
+Nove Místicos		3	23
 Nove Peças	2025	3	11
 Novela	2023	3	8
 Novo Mundo	2017	3	220
@@ -345,5 +351,6 @@ Nyanko Days		3	9
 O Noivo Perfeito - Sahane Damat		3	8
 O Nome é Felicidade - Adı Mutluluk		3	17
 O Nome e Felicidade - Adi Mutluluk		3	30
+The Never Ending Murder		3	2
 The New Pope		3	9
 The North Water		3	4

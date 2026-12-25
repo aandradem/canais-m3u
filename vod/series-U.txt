@@ -1,5 +1,6 @@
 O Ultimo Guardiao - The Protector - Hakan Muhafiz		0	32
 O Ultimo Verao - Daai Crazy Somer - Son Yaz		0	26
+The Ultimate Fighter		0	1
 Übel Blatt	2025	0	12
 Uchi no Maid ga Uzasugiru!		0	12
 Uchi no Shishou wa Shippo ga Nai		0	8
@@ -26,6 +27,7 @@ Ultraman		0	31
 Ultraman Blazar		0	25
 Ultraman Omega		0	8
 Ultraman Teo		0	21
+Ultraman Trigger: New Generation Tiga		0	18
 Ultramarine Magmell		0	13
 Ultras: Paixão e Morte (2026)		0	3
 Ulysses: Jeanne d'Arc and the Alchemist Knight		0	12
@@ -44,7 +46,7 @@ Um Anjo Caiu do Céu	2001	0	180
 Um Anjo dos Infernos		0	13
 Um Arremesso Overtime Elite		0	12
 Um Artista Polêmico		0	6
-Um Assassino Entre Amigos		0	6
+Um Assassino Entre Amigos		0	7
 Um Assunto Privado	2022	0	8
 Um Beijo do Gordo		0	4
 Um Belo Dia		0	16
@@ -96,8 +98,8 @@ Um Litro de Lagrimas - Bir Litre Gözyaşı		0	15
 Um Lobo como Eu		0	13
 Um Lugar ao Sol	2021	0	138
 Um Maluco na TV		0	138
-Um Maluco no Pedaço	1990	0	148
-Um Menino Muito Maluquinho		0	26
+Um Maluco no Pedaço	1990	1	148
+Um Menino Muito Maluquinho		1	26
 Um Milagre	2019	1	197
 Um Milhão de Coisas	2018	1	87
 Um Milhao de Vezes Amor		1	10
@@ -127,6 +129,7 @@ Um Trilhão de Dólares		1	6
 Um Vento Louco - Bir Deli Ruzgar		1	6
 Um Yakuza Genial: Tatsu Imortal		1	10
 Uma Advogada Extraordinária		1	16
+Uma Alma, duas caras		1	129
 Uma Armadilha Chamada Desejo		1	71
 Uma Babá Milionária	2026	1	51
 Uma Bela Impostora		1	101
@@ -139,6 +142,7 @@ Uma Escolha do Coração		1	76
 Uma Esposa em Miniatura	2026	1	10
 Uma Estrela Mais Radiante Que o Sol	2025	1	12
 Uma Família da Pesada	1999	1	464
+Uma Família de Peso		1	14
 Uma Família Exemplar		1	10
 Uma Família Inusitada	2024	1	12
 Uma Família Perfeita	2025	1	8
@@ -172,7 +176,7 @@ Uma Seul Desconhecida	2025	1	12
 Uma Só Voz Cantando	2022	1	15
 Uma Turma Genial		1	10
 Uma Verdadeira Vida de Inseto	2024	1	10
-Uma Vida Nova		1	33
+Uma Vida Nova		1	65
 Uma Vizinha de Outro Mundo		1	12
 Umamusume: Cinderella Gray	2025	1	23
 Umamusume: Pretty Derby		1	39
@@ -191,13 +195,13 @@ Undead Unluck	2023	1	24
 Undefeated Bahamut Chronicle		1	12
 UNDER NINJA		1	12
 Under Salt Marsh		1	6
-Under The Dome		1	38
+Under The Dome		1	39
 Under The Gate		1	10
 Undercover High School		1	12
-Underdogs: Coadjuvantes Selvagens		1	5
-Underground - Uma História de Resistência		1	10
-Undone	2019	1	16
-Unfamiliar	2026	1	6
+Underdogs: Coadjuvantes Selvagens		2	5
+Underground - Uma História de Resistência		2	10
+Undone	2019	2	16
+Unfamiliar	2026	2	6
 Unforgettable	2011	2	61
 União de Sangue		2	4
 Unicorn: Warriors Eternal	2023	2	10
@@ -207,13 +211,14 @@ Unidade de Elite GIGN	2026	2	6
 Unidentified with Demi Lovato		2	4
 Unidos: Manchester City Tricampeão	2024	2	6
 Unidos pelo Destino - Purgatorio - Limbo - Arafta - Bound by Fate		2	97
-Unigata		2	103
+Unigata		2	104
 UniteUp!		2	25
 Unitopia		2	2
 Universal Basic Guys	2024	2	13
 Universo Ashley Garcia		2	8
 Universos Paralelos		2	6
 Unknown		2	12
+Unknown Serial Killers of America		2	3
 Unlucky Bae	2026	2	10
 Unmasked		2	3
 Unnamed Memory		2	36
@@ -241,6 +246,7 @@ Use Sua Voz		2	3
 Ushinawareta Mirai Wo Motomete		2	12
 Ushio e Tora		2	26
 Uta No Prince-Sama		2	13
+Utan filter – längdlandslaget mot OS		2	32
 Utawarerumono		2	47
 Utopia		2	8
 Uzak Sehir		2	57

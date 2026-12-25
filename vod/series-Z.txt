@@ -5,7 +5,7 @@ Zack & Cody: Gêmeos em Ação	2005	0	87
 Zack e Cody: Gêmeos a Bordo		0	86
 Zamanin Capilari - As Portas do Tempo		0	20
 Zankyou no Terror		0	11
-Zashiki Warashi no Tatami chan		0	12
+Zashiki Warashi no Tatami-chan		0	12
 Zatch Bell!	2003	0	142
 ZatsuTabi -That's Journey-		0	12
 ZatsuTabi Thats Journey		0	12
@@ -14,7 +14,7 @@ Zé Colmeia		0	70
 Zeke e Luther	2009	0	73
 Zenki		0	51
 ZENSHU	2025	0	12
-Zerhun		0	99
+Zerhun		0	100
 Zero	2010	0	8
 Zero kara Hajimeru Mahou no Sho		0	12
 Zero no Tsukaima		0	49
@@ -29,6 +29,7 @@ Zoe e Raven	2017	0	30
 Zoey 101		0	59
 Zoey e a Sua Fantástica Playlist		0	25
 Zoey e Sua Fantástica Playlist		0	25
+ZOMBIE LAND SAGA		0	12
 Zombie-Loan		0	13
 ZOMBIES: A Série Reanimada	2024	0	20
 ZOMBIES: O Mistério Monstruoso de Addison	2021	0	8

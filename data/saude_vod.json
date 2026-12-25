@@ -1,7 +1,7 @@
 {
-  "data": "2026-12-24T02:57:27.618241+00:00",
-  "servidores_testados": 6,
-  "servidores_ativos": 1,
+  "data": "2026-12-25T12:47:22.229907+00:00",
+  "servidores_testados": 7,
+  "servidores_ativos": 2,
   "servidores_caidos": 5,
   "hosts_caidos": [
     "4t75eg.cloud (enioromano22)",
@@ -30,6 +30,12 @@
       "status": "Expecting value: line 1 column 1 (char 0)"
     },
     {
+      "servidor": "zzzip.lat:80 (65689527)",
+      "ativo": true,
+      "ms": 609,
+      "status": "Active"
+    },
+    {
       "servidor": "telaplay93.top:80 (LuizDavi@)",
       "ativo": false,
       "ms": 99999,
@@ -44,7 +50,7 @@
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
       "ativo": true,
-      "ms": 423,
+      "ms": 137,
       "status": "Active"
     }
   ]

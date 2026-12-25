@@ -1,18 +1,21 @@
 A Vida Doce e Amarga - A Vida as Vezes e Doce - Hayat Bazen Tatlidir		0	26
-A Vida É Drama (2024)		0	24
+A Vida É Drama		0	24
 A Vida é Irada, Vamos Curtir!		0	4
 A Vida que Nos Une - Bizi Birlestiren Hayat		0	139
-A Vida Secreta das Esposas Mormons		0	43
+A Vida Secreta das Esposas Mormons		0	44
 A Vinganca - Can Kırıkları		0	16
 A Vingança de Kuzgun		0	21
 A Viuva Jovem - La Viuda Joven		0	136
 A Voragem		0	8
 O Verão de 1936	2026	0	6
-Os Vizinhos Green	2018	0	80
+Os Vizinhos Green		0	87
 The Vanishing Triangle		0	5
 The Vexations of a Shut In Vampire Princess		0	12
+The Viral Delusion		0	6
 The Virtues		0	4
+The Voice Brasil 2021		0	117
 The Voice Mais		0	22
+The Voice UK		0	3
 V - A Minisérie Original		0	2
 V: Os Extraterrestres no Planeta Terra		0	19
 V - Visitantes	2009	0	22
@@ -21,10 +24,10 @@ Vade Retro		0	11
 Vagalume - Ateşböceği		0	17
 Vagrant Queen	2020	0	10
 Vai!		0	12
-Vai Anitta	2018	0	6
+Vai Anitta	2018	0	12
 Vai, Cachorro. Vai!		0	26
 Vai Dar Tudo Certo		0	20
-Vai na Fé	2023	0	258
+Vai na Fé	2023	0	259
 Vai Processar		0	10
 Vai Que Cola	2013	0	524
 Val x Love		0	9
@@ -45,7 +48,7 @@ Vamos Curtir		0	4
 Vamos Ficar Bem	2026	0	8
 Vamos Rodar com Otis		0	18
 Vamos Tchecar!		0	8
-Vamos Terminar Nossa Amizade Agora		0	5
+Vamos Terminar Nossa Amizade Agora		0	7
 Vamos Volei de Praia Feminino		0	36
 Vamp		0	258
 Vampire Dormitory		0	12
@@ -84,8 +87,8 @@ Velozes e Furiosos: Espiões do Asfalto	2019	0	32
 Velozes & Furiosos – Espiões do Asfalto		0	32
 Vem kan slå Filip och Fredrik?		0	11
 Vencer na Vida		0	22
-Vencer o Desamor	2020	0	96
-Vencer o Medo		0	47
+Vencer o Desamor	2020	0	97
+Vencer o Medo		0	48
 Vencer o Passado		0	85
 Vendemos e Trocamos		0	12
 Veneno		0	8
@@ -95,9 +98,9 @@ Venus em Marte		0	6
 Venus Project Climax (2015)		0	6
 Vera e o Reino do Arco-Iris		0	19
 Verão 90	2019	0	208
-Verao Passado		0	12
-Verão Sem Fim	2026	0	29
-Verdade Oculta	2025	0	16
+Verao Passado		1	12
+Verão Sem Fim	2026	1	29
+Verdade Oculta	2025	1	16
 Verdades Não Ditas		1	33
 Verdades Ocultas - Yaz'in Oykusu - Story of Summer		1	31
 Verdades Secretas		1	115
@@ -127,18 +130,21 @@ Viagem A Qualquer Custo		1	6
 Viagem ao Centro da Terra		1	8
 Viagem ao Fundo do Mar		1	110
 Viagra: A Pílula que Mudou o Mundo		1	3
+Vicdansız		1	10
 Vice Principals	2016	1	18
 Viciadas Em Casamento	2021	1	6
 Vicky e a Musa	2023	1	26
 Victor		1	28
 Victoria	2007	1	17
 Victoria Beckham		1	3
-Victoria of Many Faces		1	8
+Victoria of Many Faces		1	9
 Vida		1	22
+Vida a Bordo: Mediterrâneo		1	1
 Vida Após a Morte		1	6
 Vida Após a Morte com Tyler Henry		1	9
 Vida de Casal	2022	1	6
 Vida de Escritório		1	204
+Vida de Escritório 2005		1	204
 Vida de Madeireiro		1	18
 Vida de Rodeio	2025	1	8
 Vida dos Suricatos		1	6
@@ -162,13 +168,15 @@ Vidas Opostas - Kardeş Çocukları		1	21
 Vidas Partidas - Paramparca		1	280
 Vidas Processadas	2025	1	10
 Vidas Roubadas A Saga de Isabella		1	5
-Vídeos Paranormais		1	42
+Video Girl Ai		1	7
+Vídeos Paranormais		1	44
 Vidrados		1	10
 Vidrados no Natal		1	4
 Vienna Blood		1	11
 Vietna A Guerra Que Mudou os EUA		1	6
 Viewtiful Joe	2004	1	51
 Vigarista Profissional		1	8
+Vigil		1	5
 Vigilante		1	8
 Vikings	2013	1	89
 Vikings: Valhalla	2022	1	24
@@ -176,7 +184,7 @@ Vikki RPM		1	60
 Viktor Delivers		1	9
 Vila Madalena		1	153
 Vilanesco		1	1
-Vilarejo Macabro		1	6
+Vilarejo Macabro		1	20
 Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord		1	12
 Villainess Level 99 I May Be the Hidden Boss But Im Not the Demon Lord		1	12
 Vilões de Valley View		1	12
@@ -186,18 +194,19 @@ Vincenzo		1	20
 Vingança: Dinheiro e Poder	2023	1	12
 Vingança Sabor Cereja		1	8
 VINLAND SAGA	2019	1	48
+Vinnie Jones in the Country		1	1
 Vintage Voltage		1	10
 Vinte e Cinco, Vinte e Um		1	16
 Vinte e Poucos Anos: Em Austin		1	12
-Vinte e Um		1	16
-Vinyl		1	10
-Violência Excessiva: O Que Aconteceu com Todd Stermer?		1	3
-Violet Evergarden		1	13
-Violeta como O Mar		1	12
-Violetta	2012	1	240
-Violetta Momentos Favoritos		1	72
-Vira Lata		1	90
-Viral Hit		1	12
+Vinte e Um		2	16
+Vinyl		2	10
+Violência Excessiva: O Que Aconteceu com Todd Stermer?		2	3
+Violet Evergarden		2	13
+Violeta como O Mar		2	12
+Violetta	2012	2	240
+Violetta Momentos Favoritos		2	72
+Vira Lata		2	90
+Viral Hit		2	12
 Virando o Jogo dos Campeões		2	20
 Virei Vampira	2023	2	16
 Virgens		2	6
@@ -205,7 +214,7 @@ Virgin River	2019	2	74
 Vis a Vis	2015	2	40
 Vis a Vis: El Oasis		2	8
 Vis a Vis: Oásis		2	8
-Visage and Soul (2026)		2	24
+Visage and Soul		2	24
 VisionQuest	2026	2	8
 Visitors		2	8
 Visual Prison		2	11
@@ -230,6 +239,7 @@ Vivy- Fluorite Eye’s Song		2	13
 Vizinhos		2	13
 Vladimir	2026	2	8
 Você	2018	2	50
+Voce Consegue ou Não?		2	8
 Você é a Batida do Meu Coração		2	20
 Você é Linda	2009	2	16
 Voce e Meu Amor - Sevdigim Sensin		2	14
@@ -251,6 +261,7 @@ Voices of Fire: Novas Vozes do Gospel	2020	2	6
 Volta para Casa - Retorno ao Lar - Eve Donus - Torn Apart		2	22
 Volta para Mim - Vuelve a Mi		2	95
 Volta por Cima	2024	2	180
+Volta Pra Mim		2	3
 Volta Priscila	2024	2	4
 Voltando a Ler Mafalda		2	4
 Voltando por Voce		2	8

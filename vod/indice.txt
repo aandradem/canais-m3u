@@ -26,36 +26,38 @@ base: 24 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
 base: 25 http://4t75eg.cloud/series/frc-561250/Yrwa1z/
 base: 26 http://4t75eg.cloud/movie/fernando935/mcPT62/
 base: 27 http://4t75eg.cloud/series/fernando935/mcPT62/
-base: 28 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
-base: 29 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
-base: 30 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 31 http://aponteiecair.lat:80/series/65689527/29278256/
-base: 32 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
-base: 33 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
-#	524	167	0
-A	5345	1584	0
-B	1247	592	0
-C	2172	949	0
-D	1608	675	0
-E	1354	417	0
-F	1094	390	0
-G	642	380	0
-H	684	397	0
-I	623	323	0
-J	595	196	0
-K	264	247	0
-L	921	401	0
-M	2148	972	0
-N	961	349	0
-O	4110	1043	0
-P	1603	604	0
-Q	360	123	0
-R	965	438	0
-S	1935	996	0
-T	1738	956	0
-U	1321	249	0
-V	747	274	0
-W	209	155	0
-X	47	15	0
-Y	45	101	0
-Z	114	46	0
+base: 28 http://zzzip.lat:80/movie/65689527/29278256/
+base: 29 http://zzzip.lat:80/series/65689527/29278256/
+base: 30 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
+base: 31 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
+base: 32 http://aponteiecair.lat:80/movie/65689527/29278256/
+base: 33 http://aponteiecair.lat:80/series/65689527/29278256/
+base: 34 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
+base: 35 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
+#	619	188	0
+A	5602	1613	0
+B	1447	625	0
+C	2492	1002	0
+D	1825	707	0
+E	1492	439	0
+F	1243	416	0
+G	758	402	0
+H	801	424	0
+I	703	340	0
+J	676	212	0
+K	300	262	0
+L	1049	426	0
+M	2415	1014	0
+N	1096	356	0
+O	4180	1055	0
+P	1812	623	0
+Q	405	126	0
+R	1096	464	0
+S	2222	1038	0
+T	1904	988	0
+U	1484	255	0
+V	849	285	0
+W	241	167	0
+X	52	15	0
+Y	54	108	0
+Z	124	47	0

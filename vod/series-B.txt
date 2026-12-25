@@ -10,17 +10,19 @@ B: The Beginning		0	14
 Ba Da Bean	2021	0	52
 Babanba Banban Vampire		0	12
 Babilônia	2015	0	186
-Baby		0	18
+Baby		0	24
 Baby Bandito	2024	0	8
 Baby Looney Tunes	2002	0	103
 Baby Vampire Blues		0	8
 BabyFirst: Sweet Dreams		0	7
 Babylon		0	8
 Babylon 5	1994	0	110
-Babylon Berlin	2017	0	28
+Babylon Berlin	2017	0	32
+Back Roads		0	1
 Back Street Girls Gokudolls	2018	0	10
 Back To The Island: Segredos da Ilha		0	36
 BackFlip		0	12
+Backstreet Rookie		0	16
 Bad Blood	2017	0	14
 Bad Boy	2024	0	8
 Bad Boys e Bilionários: Índia		0	3
@@ -28,9 +30,11 @@ Bad Buddy The Series		0	12
 Bad Genius The Series		0	12
 Bad Guys [209407]		0	12
 Bad Guys	2014	0	12
-Bad Monkey	2024	0	12
+Bad Monkey	2024	0	14
 Bad Prosecutor		0	12
 Bad Thoughts		0	12
+Baddies Gone Wild Dominican Republic: Reunion		0	1
+Baddies USA		0	6
 Badzaat - Badzaat		0	44
 Bagdá Central		0	12
 Bahar		0	304
@@ -42,8 +46,8 @@ Bake Off Brasil – Celebridades		0	18
 Bake Off Brasil - Cereja do Bolo		0	31
 Bake Off Brasil Mao na Massa		0	136
 BAKI-DOU: O Samurai Invencível	2026	0	25
-Baki Hanma	2021	0	39
-Baki - O Campeão	2018	0	39
+Baki Hanma	2021	0	40
+Baki - O Campeão	2018	0	64
 Baki the Grappler		0	24
 Bakuage Sentai Boonboomger		0	48
 Bakugan		0	48
@@ -70,6 +74,7 @@ Bandeira Vermelha - Al Sancak		0	19
 Bandi	2026	0	8
 Bandidagem	2024	0	14
 Bandidos		0	14
+Bandidos da Falange		0	20
 Bandidos na TV		0	7
 Bandidos nao podem governar o Mundo - Eşkıya Dünyaya Hükümdar Olmaz		0	181
 Bang Bang	2005	0	178
@@ -78,8 +83,9 @@ BanG Dream!		0	23
 BanG Dream! Garupa Pico S3		0	39
 BanG Dream! It's MyGO!!!!!		0	13
 BanG Dream! YUME∞MITA		0	13
+Bangers and Cash		0	1
 Bangkok Buddies		0	13
-Bangkok no Limite		0	6
+Bangkok no Limite		0	48
 Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside		0	25
 Banished from the Heros Party I Decided to Live a Quiet Life in the Countryside		0	25
 Banksters	2026	0	6
@@ -92,12 +98,12 @@ Barão 40		0	4
 Barbapapa Uma Grande Familia		0	50
 Bárbaros		0	38
 Barbearia do Pão		0	65
-Barbie: Dreamhouse Adventures	2018	0	26
-Barbie Dreamhouse Adventures: Go Team Roberts	2019	0	26
-Barbie: It Takes Two	2022	0	26
-Barbie: Life in the Dreamhouse	2012	0	12
-Barbie: Um Toque de Mágica	2023	0	26
-Barca de Palavras		0	10
+Barbie: Dreamhouse Adventures	2018	1	27
+Barbie Dreamhouse Adventures: Go Team Roberts	2019	1	26
+Barbie: It Takes Two	2022	1	26
+Barbie: Life in the Dreamhouse	2012	1	12
+Barbie: Um Toque de Mágica	2023	1	26
+Barca de Palavras		1	10
 Barganha	2022	1	6
 Barra Brava		1	8
 Barra Bravas		1	8
@@ -110,7 +116,7 @@ Barriga de Aluguel	1990	1	386
 Barry	2018	1	32
 BARTENDER Glass of God		1	12
 Baseado Numa História Real		1	16
-Basilisk		1	19
+Basilisk		1	20
 Başka Bir Gün		1	10
 Baskets	2016	1	40
 Bass ex Machina	2026	1	6
@@ -162,12 +168,13 @@ Beacon 23		1	15
 Beakman's World: O Mundo de Beakman		1	26
 BEARBRICK		1	13
 Beartown		1	5
-Beast Games	2024	1	20
+Beast Games	2024	1	25
 Beast Tamer		1	13
 Beast Wars II: Super Life-Form Transformers		1	42
-BEASTARS - O Lobo Bom		1	36
+BEASTARS - O Lobo Bom		1	37
 Beat Bugs		1	52
 BEAT RUNNERS		1	10
+Beat Shazam		1	3
 Beatless		1	20
 Beautiful Mind		1	14
 Beauty in Black	2024	1	40
@@ -191,13 +198,14 @@ Behind the Music	2021	1	29
 Behind Your Touch		1	16
 Beijar ou Morrer		1	6
 Beijo-Beijo		1	167
-Beijo Brincalhão	2010	1	16
-Beijo Explosivo	2025	1	14
-Bel-Air	2022	1	38
-Bela, a Feia	2009	1	334
-Bela, Recatada e do Lar	2016	1	103
-Bela Vida		1	11
-Belas Maldições	2019	1	13
+Beijo Brincalhão	2010	2	16
+Beijo Explosivo	2025	2	14
+Bel-Air	2022	2	38
+Bela, a Feia	2009	2	334
+Bela, Recatada e do Lar	2016	2	103
+Bela Vida		2	11
+Belas Maldições	2019	2	13
+Belaventura		2	134
 Beleza Fatal	2025	2	40
 Beleza Impiedosa	2022	2	12
 Beleza Interior		2	16
@@ -223,16 +231,17 @@ Bem-Vindos à Vizinhança		2	7
 Bem-Vindos ao Clube da Sedução	2022	2	8
 Bem-vindos ao Éden	2022	2	16
 Bem-Vindos ao El Bulli	2026	2	6
-Bem-vindos ao Wrexham	2022	2	18
+Bem-vindos ao Wrexham	2022	2	20
 Ben 10	2005	2	52
 Ben 10: Força Alienígena	2008	2	46
 Ben 10: Omniverse	2012	2	80
 Ben 10: Supremacia Alienígena	2010	2	72
 Ben Bu Cihana Sığmazam		2	33
 Ben Hur		2	2
-Ben-Hur: A Série	2026	2	31
+Ben-Hur: A Série	2026	2	38
 Ben Leman		2	13
 Ben-To		2	12
+Benidorm Is Murder		2	1
 Benjaman Kyle: O Homem Sem Identidade	2026	2	4
 Bento e Totó		2	13
 Beorne Show	2026	2	7
@@ -246,6 +255,7 @@ Berlim e a Dama com Arminho	2026	2	8
 Bernard-jou Iwaku.		2	12
 Bernie Madoff O Golpista de Wall Street		2	4
 Berserk		2	25
+Berserk: The Golden Age Arc - Memorial Edition		2	1
 Best Medicine		2	18
 Betaal	2020	2	4
 Betinho: No Fio da Navalha	2023	2	8
@@ -255,8 +265,9 @@ Betrothed to My Sister's Ex		2	11
 Betrothed to My Sisters Ex		2	12
 Better Call Saul		2	63
 Better Than Us	2018	2	16
-Better Things		2	10
-Betty, a Feia	1999	2	428
+Better Things		2	42
+Betting on Beloit		2	3
+Betty, a Feia	1999	2	471
 Betty, A Feia - A História Continua		2	30
 Betty em Nova York		2	123
 Between		2	12
@@ -269,10 +280,12 @@ Beyblade Burst Rise		2	26
 Beyblade Burst: Surge		2	26
 Beyblade Burst Turbo		2	51
 Beyblade: Metal Fusion	2009	2	51
-Beyblade X	2023	2	62
+Beyblade X	2023	2	100
 Beyond the Boundary		2	12
+Beyond the Gates		2	27
 BIA		2	120
 Bibi de A Força do Querer	2025	2	60
+Bibo Pai e Bobi Filho		2	7
 Bicampeas		2	3
 Bicrossers	1985	2	34
 Biduzidos		2	1
@@ -281,23 +294,26 @@ Big Bang: A Teoria		2	279
 Big Blue	2021	2	52
 Big Blue: O Grande Oceano		2	52
 Big Boys		2	6
+Big Brother		2	1
 Big Brother Brasil		2	300
 Big Brother Brasil A Eliminacao		2	16
-Big Dogs		2	8
-Big Girls Wanted Escaping Pearadise (2026)		2	3
-Big Little Brawlers		2	6
-Big Little Lies	2017	2	14
-Big Mouth	2017	2	81
-Big Mouth: De Vigarista a Vingador	2022	2	16
-Big Nate		2	36
-Big Shot: Treinador de Elite	2021	2	20
-Big Sky	2020	2	47
-Big Time Rush	2009	2	69
-Big Vape		2	4
-Big Vape The Rise and Fall of Juul		2	4
-Bikini Warriors		2	12
-Bilardo: O Doutor do Futebol		2	4
-Bill Russell: Lenda da NBA	2023	2	2
+Big Brother: The Group Chat		2	4
+Big Dogs		3	8
+Big Fat Quiz: Best Bits		3	1
+Big Girls Wanted Escaping Pearadise (2026)		3	3
+Big Little Brawlers		3	6
+Big Little Lies	2017	3	14
+Big Mouth	2017	3	81
+Big Mouth: De Vigarista a Vingador	2022	3	16
+Big Nate		3	36
+Big Shot: Treinador de Elite	2021	3	20
+Big Sky	2020	3	47
+Big Time Rush	2009	3	69
+Big Vape		3	4
+Big Vape The Rise and Fall of Juul		3	4
+Bikini Warriors		3	12
+Bilardo: O Doutor do Futebol		3	4
+Bill Russell: Lenda da NBA	2023	3	2
 Billions	2016	3	84
 Billy Joel And So It Goes		3	2
 Billy the Kid	2022	3	24
@@ -321,7 +337,7 @@ Black Box		3	13
 Black Bullet		3	11
 Black Butler	2008	3	77
 Black Cat	2024	3	20
-Black Clover	2017	3	303
+Black Clover	2017	3	304
 Black Doves	2024	3	12
 Black Dynamite	2012	3	10
 Black Earth Rising		3	8
@@ -356,24 +372,25 @@ Bladedance of Elementalers		3	12
 Blades of the Guardians		3	15
 Blanca		3	12
 BlazBlue Alter Memory		3	8
-Blaze and the Monster Machines		3	20
+Blaze and the Monster Machines		3	32
 Blaze e os Monster Machines		3	20
-Bleach	2004	3	1058
-Bleach: Thousand-Year Blood War	2025	3	50
+Bleach	2004	3	1336
+Bleach: Thousand-Year Blood War	2025	3	51
 Blend S		3	8
 Blindspotting	2021	3	16
 Bling Ring: A História por Trás dos Roubos	2022	3	3
 Blinky Bill		3	50
-Blippi e As Profissões		3	12
+Blippi e As Profissões		3	20
 Blippi Wonders		3	52
 Blockbuster		3	10
 Blogueirinha Entrevista	2026	3	10
 Blood		3	20
-Blood Blockade Battlefront		3	24
-Blood-C		3	11
+Blood 2015		3	20
+Blood Blockade Battlefront		3	25
+Blood-C		3	12
 Blood Lad		3	10
 Blood Machines		3	3
-Bloody Game		3	12
+Bloody Game		3	19
 Bloom Life	2026	3	8
 Blossom	1990	3	113
 Blossoms of power		3	29
@@ -381,23 +398,24 @@ Blossoms Shanghai (2023)		3	30
 Blue Archive The Animation		3	12
 Blue Box	2024	3	34
 Blue Canvas of Youthful Days		3	12
-Blue Dragon	2007	3	51
-Blue Exorcist	2011	3	73
-Blue Gender		3	26
-Blue Lights (2023)		3	17
-BLUE LOCK	2022	3	61
-Blue Miburo		3	38
-Blue Mountain State		3	39
-Blue Period		3	10
-Blue Ridge: A Série		3	6
-Blue Skies		3	9
-Blues de Madrasta e Enteada		3	10
-Bluey	2018	3	153
-Bluey Fancy Restaurant	2025	3	10
-Bluff City Law		3	10
-BMF	2021	3	38
-BMF (Black Mafia Family)		3	38
-BNA		3	9
+Blue Dragon	2007	4	51
+Blue Exorcist	2011	4	73
+Blue Gender		4	26
+Blue Lights (2023)		4	17
+BLUE LOCK	2022	4	61
+Blue Miburo		4	38
+Blue Mountain State		4	39
+Blue Period		4	10
+Blue Ridge: A Série		4	6
+Blue Skies		4	9
+Blue Submarine No 6		4	4
+Blues de Madrasta e Enteada		4	10
+Bluey	2018	4	153
+Bluey Fancy Restaurant	2025	4	10
+Bluff City Law		4	10
+BMF	2021	4	38
+BMF (Black Mafia Family)		4	38
+BNA		4	12
 Boa Noite, Mundo		4	12
 Boa Sorte, Charlie!	2010	4	100
 Boardwalk Empire: O Império do Contrabando		4	56
@@ -409,13 +427,14 @@ Bob's Burgers	2011	4	447
 Bob Zoom	2012	4	22
 Bobby e Giada na Itália		4	4
 Bobby e Sophie: Delícias à Beira-Mar		4	3
-Bobs Burgers		4	294
+Bobby Flay: Ameaça Tripla		4	1
+Bobs Burgers		4	312
 Boca a Boca		4	6
 Boca do Lixo		4	8
 BOCCHI THE ROCK!		4	12
 Bodkin		4	7
 Body By Beth	2024	4	10
-Bodycam - Registros Criminosos		4	50
+Bodycam - Registros Criminosos		4	51
 BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.		4	24
 BOFURI I Dont Want to Get Hurt so Ill Max Out My Defense		4	24
 Bogus Skill Fruitmaster		4	12
@@ -450,6 +469,7 @@ Boogiepop wa Warawanai		4	18
 Boogye		4	13
 Bookie		4	16
 Boom Box: Música e Traição		4	4
+Boomerang		4	18
 Boondocks	2005	4	55
 Boots		4	8
 Borboletas Negras		4	6
@@ -470,34 +490,36 @@ Boston Blue	2025	4	23
 Botan Kamiina Fully Blossoms When Drunk	2026	4	12
 Botched By Nature	2016	4	8
 Botched: Desastres do Bisturi		4	155
+Botched Homes		4	1
 Botched: Pesadelo na Bariátrica	2024	4	3
 Botched Presents: Plastic Surgery Rewind	2025	4	1
 Botões Vermelhos - Kızıl Goncalar		4	25
-Bottom-Tier Character Tomozaki		4	15
+Bottom-Tier Character Tomozaki		4	27
 Bounen No Xamdou		4	26
 Boybands: O Lado Sombrio da Fama		4	4
 Boys II Planet		4	3
-Boys: Prazer Sem Limites	2022	4	7
-Božena		4	4
-Bozo Show		4	100
-Branding in Seongsu		4	24
-Brasas		4	15
-Brasil	2050	4	13
-Brasil 70: A Saga do Tri	2026	4	5
-Brasil: A Última Cruzada	2022	4	5
-Brasil Imperial		4	10
-Brasil na Pista	2020	4	8
-Brasil Raiz	2023	4	5
-Brasil Visto de Cima		4	90
-Brasil Visto de Cima à Noite	2024	4	26
-Brave 10	2012	4	12
-Brave Bang Bravern!	2024	4	12
-Brave New World		4	9
-Bravos Guerreiros	2012	4	57
-Brawn Uma Historia Incrivel da F1		4	4
-Breadwinners		4	60
-Break Point		4	11
-Breaking Bad	2008	4	62
+Boys: Prazer Sem Limites	2022	5	7
+Božena		5	4
+Bozo Show		5	100
+Branding in Seongsu		5	24
+Brasas		5	15
+Brasil	2050	5	13
+Brasil 70: A Saga do Tri	2026	5	5
+Brasil: A Última Cruzada	2022	5	5
+Brasil Imperial		5	10
+Brasil na Pista	2020	5	8
+Brasil Raiz	2023	5	5
+Brasil Visto de Cima		5	90
+Brasil Visto de Cima à Noite	2024	5	26
+Brave 10	2012	5	12
+Brave Bang Bravern!	2024	5	12
+Brave New World		5	9
+Bravos Guerreiros	2012	5	57
+Brawn Uma Historia Incrivel da F1		5	4
+Breadwinners		5	60
+Break Clause		5	2
+Break Point		5	11
+Breaking Bad	2008	5	62
 Breaking Bad A Química do Mal		5	62
 Breakthrough: Bem-Vindo ao Futuro		5	6
 Breathe		5	8
@@ -524,11 +546,14 @@ Brincando com o Ursinho Pooh		5	15
 Brincando com Puppy Dog Pals		5	8
 Bring Back Alice		5	6
 Bring Me the Beauties A Model Cult (2026)		5	3
+Brinquedos & Cia Ilimitada		5	34
 Brinquedos que Marcam Época		5	12
 Brinquedos que Mudaram o Mundo		5	14
+Britain's Darkest Taboos		5	2
+Britain's Got Talent		5	2
 Britannia	2018	5	27
 Broadchurch		5	21
-Brockmire		5	8
+Brockmire		5	32
 Broken of Love		5	8
 Brooklyn Nine Nine		5	153
 Brooklyn Nine-Nine: Lei e Desordem		5	152
@@ -550,6 +575,8 @@ Buddy vs. Duff: O Duelo		5	15
 Buddy vs Duff: O Duelo - Especial de Natal		5	4
 Buffy: A Caça-Vampiros	1997	5	144
 Build Divide: Code Black		5	23
+Build for Off Road		5	1
+Building Ireland		5	1
 Bulgasal: Almas Imortais	2021	5	16
 Bull	2016	5	125
 BULLBUSTER		5	12
@@ -558,35 +585,41 @@ Bulletproof		5	6
 Bump		5	20
 Bungo and Alchemist -Gears of Judgement		5	13
 Bungo Stray Dogs	2016	5	147
-Bungo Stray Dogs WAN!		5	21
+Bungo Stray Dogs WAN!		5	24
 Búnker		5	8
 Bunnicula, O Vampiro Coelho		5	104
 Buraco - Cukur		5	132
-Burn Notice: Operacao Miami		5	99
+Burn Notice: Operacao Miami		5	110
 BURN THE WITCH		5	3
 Burn-Up! Excess		5	4
 Burning Bush		5	3
+Burning Kabaddi		5	12
 Burst Angel		5	24
 Busca de Jade		5	40
-Busca Imediata: Pessoas Desaparecidas	2023	5	4
+Busca Imediata: Pessoas Desaparecidas	2023	5	8
 Busca Implacável		5	26
-Buscando a Frida	2021	5	84
-Buscando a Lua Cheia		5	52
-Buscando Buskers		5	6
-Business as Usual		5	7
-Busou Renkin		5	26
-Busou Shinki		5	12
-Butareba -The Story of a Man Turned into a Pig-		5	12
-Butlers X Battlers		5	12
-Buttobi!! CPU		5	2
-Buuu - Um chamado para a aventura		5	26
-Buy My Boss		5	3
-Buzzer BeateR		5	13
-By the Grace of the Gods		5	24
-Bye Bye, Earth	2024	5	30
-The Banished Court Magician Aims to Become the Strongest		5	12
-The Black Dagger Brotherhood (2025)		5	6
-The Blame (2026)		5	4
-The Boy and I Who Will Break Up in 100 Days (2026)		5	6
-The Boy That Never Was		5	4
-The Boys from Brazil: Rise of the Bolsonaros		5	3
+Buscando a Frida	2021	6	84
+Buscando a Lua Cheia		6	52
+Buscando Buskers		6	6
+Business as Usual		6	7
+Busou Renkin		6	26
+Busou Shinki		6	12
+Butareba -The Story of a Man Turned into a Pig-		6	12
+Butlers X Battlers		6	12
+Buttobi!! CPU		6	2
+Buuu - Um chamado para a aventura		6	26
+Buy My Boss		6	3
+Buzzer BeateR		6	13
+Buzzfeed Unsolved: Supernatural		6	23
+By the Grace of the Gods		6	24
+Bye Bye, Earth	2024	6	30
+The Banished Court Magician Aims to Become the Strongest		6	12
+The Big Deal with Steph McGovern		6	1
+The Black Dagger Brotherhood (2025)		6	6
+The Blame		6	6
+The Block		6	9
+The Bodies on the Bridge		6	1
+The Box		6	4
+The Boy and I Who Will Break Up in 100 Days (2026)		6	6
+The Boy That Never Was		6	4
+The Boys from Brazil: Rise of the Bolsonaros		6	3
