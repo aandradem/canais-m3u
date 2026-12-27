@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-25T12:47:22.229907+00:00",
+  "data": "2026-12-27T12:17:18.044086+00:00",
   "servidores_testados": 7,
   "servidores_ativos": 2,
   "servidores_caidos": 5,
@@ -32,7 +32,7 @@
     {
       "servidor": "zzzip.lat:80 (65689527)",
       "ativo": true,
-      "ms": 609,
+      "ms": 400,
       "status": "Active"
     },
     {
@@ -50,7 +50,7 @@
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
       "ativo": true,
-      "ms": 137,
+      "ms": 214,
       "status": "Active"
     }
   ]
