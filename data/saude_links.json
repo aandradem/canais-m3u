@@ -1,9 +1,9 @@
 {
-  "data": "2026-12-27T12:15:51.655689+00:00",
+  "data": "2026-12-27T15:15:17.250078+00:00",
   "links_testados": 1344,
-  "links_ativos": 672,
-  "links_caidos": 672,
-  "canais_removidos": 204,
+  "links_ativos": 670,
+  "links_caidos": 674,
+  "canais_removidos": 205,
   "canais_24h_filtrados": 11,
   "removidos_amostra": [
     "[24H] 101 Dalmatas (24 Horas)",
